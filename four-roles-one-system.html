@@ -93,7 +93,7 @@ a:hover { color: #3E6FD9; }
   <section id="overview" style="max-width:820px; margin:0 auto; padding:160px 32px 0; container-type:inline-size" data-screen-label="Hero">
 
     <div class="hero-row">
-      <p data-reveal="" style="margin:0; font-size:12px; font-weight:300; letter-spacing:0.02em; color:#6B6560">03 &mdash; Sugar CRM &middot; 2024&ndash;25</p>
+      <p data-reveal="" style="margin:0; font-size:12px; font-weight:300; letter-spacing:0.02em; color:#6B6560">03 &mdash; Benefits CRM &middot; 2024&ndash;25</p>
       <h1 data-reveal="" style="margin:0; font-family:'Bodoni 72', 'Bodoni Moda', 'Bodoni MT', Didot, serif; font-weight:600; font-size:clamp(20px, 7.6cqw, 64px); white-space:nowrap; line-height:1.1; letter-spacing:-0.02em; color:#141414">Four Roles, One System</h1>
       <p data-reveal="" style="margin:0; font-size:13px; font-weight:300; color:#6B6560">(4 min read) &middot; <span style="color:#3E6FD9">(Shipped)</span></p>
     </div>
@@ -115,11 +115,11 @@ a:hover { color: #3E6FD9; }
       </div>
     </div>
 
-    <p data-reveal="" style="margin:56px 0 0; max-width:40em; font-family:'Geist', sans-serif; font-size:16.5px; line-height:1.75; color:#141414; text-wrap:pretty">In Sugar, everyone could edit everything. So work got silently undone, and nothing had an owner. This is the companion to the architecture rebuild: the layer no screenshot shows, where five teams stopped colliding and started running a relay.</p>
+    <p data-reveal="" style="margin:56px 0 0; max-width:40em; font-family:'Geist', sans-serif; font-size:16.5px; line-height:1.75; color:#141414; text-wrap:pretty">In Benefits CRM, everyone could edit everything. So work got silently undone, and nothing had an owner. This is the companion to the architecture rebuild: the layer no screenshot shows, where five teams stopped colliding and started running a relay.</p>
 
     <div data-reveal="" style="height:1px; background:#E3DED6; margin:56px 0 32px"></div>
     <div class="meta-grid" style="display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:32px 40px">
-      <div><p style="margin:0 0 8px; font-size:13px; color:#6B6560">(Product)</p><p style="margin:0; font-size:16px; color:#141414">Sugar CRM</p></div>
+      <div><p style="margin:0 0 8px; font-size:13px; color:#6B6560">(Product)</p><p style="margin:0; font-size:16px; color:#141414">Benefits CRM</p></div>
       <div><p style="margin:0 0 8px; font-size:13px; color:#6B6560">(My role)</p><p style="margin:0; font-size:16px; color:#141414">Product Designer</p></div>
       <div><p style="margin:0 0 8px; font-size:13px; color:#6B6560">(Timeline)</p><p style="margin:0; font-size:16px; color:#141414">2024 – 2025</p></div>
       <div><p style="margin:0 0 8px; font-size:13px; color:#6B6560">(Scope)</p><p style="margin:0; font-size:16px; color:#141414">Role-based workflows · <a href="a-crm-worth-navigating.html" style="color:#3E6FD9">companion project</a></p></div>
@@ -190,7 +190,7 @@ a:hover { color: #3E6FD9; }
     <div data-reveal="" class="breakout" style="margin-top:44px">
       <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin-bottom:18px">
         <p style="margin:0; font-size:11px; letter-spacing:0.02em; color:#6B6560">Claim pipeline · 18 statuses, four owners</p>
-        <p style="margin:0; font-size:11px; letter-spacing:0.02em; color:#6B6560">Dotted = handled outside Sugar</p>
+        <p style="margin:0; font-size:11px; letter-spacing:0.02em; color:#6B6560">Dotted = handled outside Benefits CRM</p>
       </div>
       <div style="display:grid; grid-template-columns:126px repeat(4, 1fr); gap:1px; background:#E3DED6; border:1px solid #E3DED6">
         <div style="background:#FAF7F2"></div>
@@ -241,7 +241,7 @@ a:hover { color: #3E6FD9; }
         </div>
         <div style="background:#FAF7F2; padding:12px; display:flex; align-items:center; justify-content:center"><span style="font-size:11px; color:#6B6560">·</span></div>
 
-        <div style="background:#FAF7F2; padding:14px; display:flex; flex-direction:column; gap:6px"><span style="width:22px; height:3px; background:#6B6560"></span><p style="margin:0; font-size:12px; font-weight:600; line-height:1.3; color:#6B6560">Outside Sugar</p><p style="margin:0; font-size:10.5px; line-height:1.35; color:#6B6560">Network Support · Mail Clerk</p></div>
+        <div style="background:#FAF7F2; padding:14px; display:flex; flex-direction:column; gap:6px"><span style="width:22px; height:3px; background:#6B6560"></span><p style="margin:0; font-size:12px; font-weight:600; line-height:1.3; color:#6B6560">Outside Benefits CRM</p><p style="margin:0; font-size:10.5px; line-height:1.35; color:#6B6560">Network Support · Mail Clerk</p></div>
         <div style="background:#FAF7F2; padding:12px; display:flex; align-items:center; justify-content:center"><span style="font-size:11px; color:#6B6560">·</span></div>
         <div style="background:#FAF7F2; padding:12px; display:flex; align-items:center; justify-content:center"><span style="font-size:11px; color:#6B6560">·</span></div>
         <div style="background:#FAF7F2; padding:12px; display:flex; flex-direction:column; gap:6px">
@@ -571,7 +571,27 @@ class Component extends DCLogic {
             f.style.height = sh + 'px';
             f.parentElement.style.aspectRatio = inner + ' / ' + sh;
             const pwi = f.parentElement.clientWidth;
-            if (pwi) f.style.transform = 'scale(' + (pwi / inner) + ') translateX(' + (-off) + 'px)';
+            if (pwi) {
+              const clipped = getComputedStyle(f.parentElement).overflowX !== 'visible';
+              if (clipped) {
+                const scc = pwi / stage[0];
+                f.parentElement.style.aspectRatio = 'auto';
+                f.parentElement.style.height = Math.ceil(sh * scc) + 'px';
+                f.style.transform = 'scale(' + scc + ')';
+                return;
+              }
+              const vw = document.documentElement.clientWidth;
+              let sc = pwi / inner;
+              const full = sc;
+              sc = Math.min(sc, (vw - 16) / stage[0]);
+              const L = f.parentElement.getBoundingClientRect().left;
+              let ls = L + (pwi - inner * sc) / 2 - off * sc;
+              ls = Math.max(8, Math.min(ls, vw - 8 - stage[0] * sc));
+              const X = ls - L + off * sc;
+              f.parentElement.style.aspectRatio = sc < full ? 'auto' : inner + ' / ' + sh;
+              f.parentElement.style.height = sc < full ? Math.ceil(sh * sc) + 'px' : '';
+              f.style.transform = 'translateX(' + X + 'px) scale(' + sc + ') translateX(' + (-off) + 'px)';
+            }
             return;
           }
           f.style.width = stage[0] + 'px';
