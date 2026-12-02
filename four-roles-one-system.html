@@ -348,11 +348,6 @@ a:hover { color: #3E6FD9; }
       <p data-reveal="" style="margin:0 0 32px; font-family:'Geist', sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#3E6FD9">(Impact · Outcome)</p>
       <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(200px,100%), 1fr)); gap:16px">
       <div data-reveal="" style="padding:6px 0; display:flex; flex-direction:column; gap:14px">
-        <span style="font-size:12px; font-weight:300; letter-spacing:0.08em; color:#6B6560">(submissions)</span>
-        <p data-fit-metric="1" style="margin:0; font-family:'Geist', sans-serif; font-weight:500; font-size:clamp(40px,4.4vw,60px); line-height:1.05; overflow-wrap:break-word; color:#3E6FD9">2×</p>
-        <p style="margin:0; font-size:15px; line-height:1.55; color:#141414">claim submissions within one month of launch</p>
-      </div>
-      <div data-reveal="" style="padding:6px 0 6px 28px; border-left:1px solid #E3DED6; display:flex; flex-direction:column; gap:14px">
         <span style="font-size:12px; font-weight:300; letter-spacing:0.08em; color:#6B6560">(data integrity)</span>
         <p data-fit-metric="1" style="margin:0; font-family:'Geist', sans-serif; font-weight:500; font-size:clamp(40px,4.4vw,60px); line-height:1.05; overflow-wrap:break-word; color:#3E6FD9">Fewer errors</p>
         <p style="margin:0; font-size:15px; line-height:1.55; color:#141414">accidental changes by the wrong teams ended once access followed roles</p>
@@ -398,7 +393,7 @@ class Component extends DCLogic {
         const w = r.getBoundingClientRect().width;
         if (w) size = Math.min(size, (avail / w) * 100);
       });
-      const px = Math.max(18, Math.min(size, 68)) + 'px';
+      const px = Math.max(18, Math.min(size, 40)) + 'px';
       els.forEach((el) => { el.style.fontSize = isFinite(size) ? px : ''; });
     };
     fit();
