@@ -8,12 +8,12 @@
 <body>
 <x-dc>
 <helmet>
-<title>Four Roles, One System · Yunlei Shen</title>
+<title>One Case, One Owner · Yunlei Shen</title>
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script src="./image-slot.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&amp;family=Geist:wght@300;400;500;600&amp;family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;1,400;1,600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&amp;family=Geist:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,600&amp;display=swap" rel="stylesheet">
 <style>
 html { scroll-behavior: smooth; }
 body { margin: 0; background: #FAF7F2; -webkit-font-smoothing: antialiased; }
@@ -65,23 +65,325 @@ a:hover { color: #3E6FD9; }
   .site-main [style*="grid-template-columns: 1fr 1fr"], .site-main [style*="grid-template-columns:1fr 1fr"] { grid-template-columns: 1fr !important; }
   .site-main [style*="1fr auto 1fr auto 1fr"] { grid-template-columns: 1fr !important; }
 }
+
+.cm-p{margin:0 0 18px;font-size:16.5px;line-height:1.75;color:#141414;text-wrap:pretty}
+.cm-lab{margin:0 0 16px;font-family:'Geist',sans-serif;font-weight:300;font-size:12px;letter-spacing:0.02em;color:#2F7E68}
+.cm-h2{margin:0 0 24px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:clamp(22px,2.6vw,32px);line-height:1.25;letter-spacing:-0.01em}
+.cm-h3{margin:0 0 18px;font-family:'Geist',sans-serif;letter-spacing:-0.005em;font-weight:600;font-size:20px;line-height:1.25}
+.cm-wp{margin:0 0 10px;font-family:'Geist',sans-serif;font-weight:500;font-size:10px;letter-spacing:0.02em;color:#6B6560}
+.cm-sec{max-width:820px;margin:0 auto;padding:200px 32px 0}
+.cm-sec#reflection{padding-bottom:200px}
+.cm-fig{margin:0;background:transparent;border:0}
+.cm-cap{padding:14px 20px;border-bottom:1px solid #E3DED6;font-family:'Geist',sans-serif;font-weight:500;font-size:10.5px;letter-spacing:0.02em;color:#6B6560}
+.cm-note{margin:0;padding:10px 22px 20px;font-size:13.5px;line-height:1.6;color:#6B6560}
+.cm-scroll{overflow-x:auto}
+.cm-tag{font-family:'Geist',sans-serif;font-weight:600;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#55504A}
+.cm-rl{margin:0;font-size:12px;font-weight:500;letter-spacing:0.02em;color:#6B6560}
+.cm-rv{margin:0;font-size:14.5px;line-height:1.65;color:#141414}
+.cm-chip{display:inline-block;padding:7px 14px;border:1px solid #CFC9C0;background:#FFFFFF;font-size:14px;color:#141414}
+.cm-lp{margin:0 0 8px;font-size:15.5px;line-height:1.45}
+.cm-sortcol{min-width:0;border:1px solid #E3DED6;background:#FFFFFF;border-radius:12px;padding:14px 12px 16px}
+.cm-sorttitle{margin:0 0 12px;font-weight:600;font-size:10.5px;letter-spacing:0.1em;text-transform:uppercase;color:#141414}
+.cm-idrow{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.cm-idcard{display:block;padding:8px 2px;border:1.6px solid #2F7E68;background:#E8F3EE;border-radius:6px;text-align:center;font-size:9.5px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#2F7E68;line-height:1.35}
+.cm-ghosts{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:12px}
+.cm-ghost{display:block;height:34px;border:1px solid #D6D0C6;border-radius:5px;background:#FFFFFF;box-shadow:2px 2px 0 -1px #FFFFFF,3px 3px 0 0 #E3DED6}
+.cm-inputs{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:26px 0 22px;font-weight:600;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#141414}
+.cm-inputs i{flex:0 0 4px;height:4px;border-radius:50%;background:#6B6560}
+.cm-route{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:20px 0;border-top:1px solid #E3DED6}
+.cm-route:first-child{border-top:none}
+.cm-seg{display:inline-flex;align-items:center;gap:8px}
+.cm-chips{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.cm-step{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid #CFC9C0;background:#FFFFFF;font-size:13.5px;line-height:1.3;color:#141414}
+.cm-step b{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:#141414;color:#FAF7F2;font-size:11px;font-weight:600;flex:none}
+.cm-step-end{border:1.8px solid #2F7E68;background:#E8F3EE;color:#2F7E68;font-weight:600}
+.cm-arr{color:#6B6560;font-size:16px}
+.cm-chain{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.cm-cp{display:inline-flex;align-items:center;gap:9px;padding:12px 13px;border:2px solid #B9B3A9;border-radius:12px;background:#ECE8E0}
+.cm-cp b{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#8A857C;color:#FAF7F2;font-size:13px;font-weight:600;flex:none}
+.cm-cp em{font-style:normal;font-weight:600;font-size:11.5px;letter-spacing:0.1em;text-transform:uppercase;color:#141414}
+.cm-cp-good{border-color:#2F7E68;background:#E8F3EE}
+.cm-cp-good b{background:#2F7E68}
+.cm-cp-good em{color:#2F7E68}
+.cm-user{display:inline-block;width:34px;height:34px;border-radius:50%;background:#E3DED6;border:1.5px solid #141414}
+.cm-navwrap{position:relative;border:1px solid #D6D0C6;background:#fff}
+.cm-hl{position:absolute;box-sizing:border-box;border:2.5px solid #2F7E68;border-radius:8px;background:rgba(47,126,104,0.08);pointer-events:none}
+@media (max-width: 1024px) {
+  .cm-route{grid-template-columns:1fr;gap:12px}
+  .cm-logic,.cm-loopgrid,.cm-rulegrid,.cm-speed,.cm-stats,.cm-solved{grid-template-columns:1fr !important}
+  .cm-logic > div:last-child,.cm-loopgrid > div:last-child,.cm-rulegrid > div:last-child,.cm-speed > div:last-child{border-left:none !important;border-top:1px solid #E3DED6}
+  .cm-stats > div:last-child{border-left:none !important;border-top:1px solid #E3DED6;padding-left:0 !important}
+  .cm-testgrid{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+  .cm-testgrid2{grid-template-columns:1fr !important}
+  
+  .cm-logic > div:last-child{padding-top:26px !important}
+  .cm-inputs{flex-direction:column;align-items:flex-start;gap:6px}
+  .cm-inputs i{display:none}
+}
+
+.cm-m{display:none}
+.cm-ep-stack{display:none}
+.cm-epst{display:block;width:100%;height:auto}
+.cm-crow{display:flex;justify-content:space-between;padding:7px 0;border-top:1px solid #E3DED6;font-size:14.5px}
+.cm-crow b{font-weight:600;white-space:nowrap}
+.cm-cmod{margin-bottom:18px}
+.cm-dg{border:1px solid #E3DED6;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:10px}
+.cm-dga{border-color:#2F7E68;background:#E8F3EE}
+.cm-dg span{display:inline-block;margin:0 8px 6px 0;padding:5px 10px;border:1px solid #D6D0C6;background:#fff;border-radius:6px;font-size:14px;white-space:nowrap}
+.cm-ocard{border:1px solid #D6D0C6;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:10px}
+.cm-ohl{border:2px solid #2F7E68}
+.cm-ebox{border:1.8px solid #141414;background:#fff;border-radius:10px;padding:12px 14px;margin-bottom:8px}
+.cm-epanel{display:block;padding:8px 10px;border:1px solid #B9B3A9;border-radius:6px;background:#E8E6E2;font-size:11.5px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#55504A;white-space:nowrap}
+.cm-eone{margin-top:10px;padding:14px 16px;border:2.4px solid #2F7E68;background:#E8F3EE;border-radius:14px;text-align:center}
+.cm-eone span{display:block;font-size:22px;color:#2F7E68;margin-bottom:4px}
+.cm-idcard{white-space:nowrap}
+.cm-pair{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.cm-pair > div + div{border-left:1px solid #E3DED6}
+.cm-flowimg{min-width:0}
+@media (max-width: 900px) { .cm-pair{grid-template-columns:1fr} .cm-pair > div + div{border-left:0;border-top:1px solid #E3DED6} }
+.cm-sortgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.cm-hint{display:none;margin:8px 0 0;font-size:12px;color:#6B6560}
+@media (max-width: 1024px) { .cm-sortgrid{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width: 900px) { .cm-ep-full{display:none} .cm-ep-stack{display:block} .cm-wide{min-width:720px}
+.cm-scroll{-webkit-overflow-scrolling:touch}
+.cm-d{display:none} .cm-m{display:block} .cm-sortgrid{grid-template-columns:1fr 1fr} .cm-hint{display:block} }
+@media (max-width: 600px) { .cm-wide{min-width:620px} .cm-map{min-width:780px !important} .cm-sortgrid{grid-template-columns:1fr} .cm-step{font-size:13px;padding:8px 10px} .cm-logic svg text{font-size:13px !important} }
+/* ---- type + spacing system: desktop / tablet (<=1024) / mobile (<=600) ---- */
+.cm-h1{margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:52px;line-height:1.1;letter-spacing:-0.02em;color:#141414}
+.cm-sub{margin:0;font-size:18px;line-height:1.5;color:#6B6560}
+.cm-p{font-size:17px;line-height:1.75}
+.cm-fine{font-size:13.5px;line-height:1.65;color:#6B6560}
+.cm-h2{font-size:32px;line-height:1.25;margin-bottom:24px}
+.cm-h3{font-size:20px;line-height:1.3}
+.cm-lab,.cm-wp{font-size:12px;line-height:1.3}
+.cm-disp{margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:28px}
+.cm-concl{margin-top:30px;padding:4px 0 4px 20px;border-left:3px solid #2F7E68}
+.cm-lead{font-family:'Playfair Display',Georgia,serif;font-size:26px}
+.cm-bar{border-left:3px solid #2F7E68;padding:3px 0 3px 20px}
+.cm-bar-mute{border-left-color:#CFC9C0}
+a.cm-lead{font-family:'Geist',sans-serif}
+.cm-ft{margin:0 0 14px;font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:22px;line-height:1.25}
+.cm-ftq{font-family:'Playfair Display',Georgia,serif;font-size:24px;line-height:1.25}
+.cm-subhead{margin-top:120px}
+.cm-figgap{margin-top:44px}
+@media (max-width: 1024px) {
+  #overview .hero-row h1.cm-h1{font-size:44px !important;line-height:1.12}
+  .cm-sub{font-size:17px}
+  .cm-p{font-size:16.5px;line-height:1.7}
+  .cm-h2{font-size:28px;margin-bottom:22px}
+  .cm-h3{font-size:19px}
+  .cm-disp{font-size:24px}
+  .cm-lead{font-size:22px}
+  .cm-ft{font-size:20px}
+  .cm-ftq{font-size:22px}
+  .cm-fine{font-size:13px}
+  .cm-subhead{margin-top:88px}
+  .cm-figgap{margin-top:36px}
+  .site-main section#context, .site-main section#problem, .site-main section#discovery, .site-main section#options, .site-main section#model, .site-main section#handoffs, .site-main section#impact, .site-main section#reflection{padding-top:120px !important;padding-left:32px !important;padding-right:32px !important}
+  .site-main section#overview{padding-left:32px !important;padding-right:32px !important}
+  .site-main section#overview{padding-top:104px !important}
+  .site-main section#reflection{padding-bottom:120px !important}
+  .site-main .breakout{width:calc(100vw - 64px) !important;margin-left:calc((100% - (100vw - 64px)) / 2) !important}
+}
+@media (max-width: 900px) { .cm-hint{font-size:13px} }
+@media (max-width: 600px) {
+  #overview .hero-row h1.cm-h1{font-size:32px !important;line-height:1.15}
+  .cm-sub{font-size:16px}
+  .cm-p{font-size:16px;line-height:1.65}
+  .cm-h2{font-size:24px;line-height:1.3;margin-bottom:18px}
+  .cm-h3{font-size:18px}
+  .cm-disp{font-size:20px}
+  .cm-lead{font-size:20px}
+  .cm-bar{padding-left:16px}
+  .cm-ft{font-size:18px}
+  .cm-ftq{font-size:20px}
+  .cm-fine{font-size:12.5px}
+  .cm-subhead{margin-top:64px}
+  .cm-figgap{margin-top:28px}
+  .site-main section#context, .site-main section#problem, .site-main section#discovery, .site-main section#options, .site-main section#model, .site-main section#handoffs, .site-main section#impact, .site-main section#reflection{padding-top:80px !important;padding-left:20px !important;padding-right:20px !important}
+  .site-main section#overview{padding-left:20px !important;padding-right:20px !important}
+  .site-main section[data-screen-label="Next project"] > div{padding-left:20px !important;padding-right:20px !important;padding-top:72px !important;padding-bottom:72px !important}
+  .site-main section#overview{padding-top:72px !important}
+  .site-main section#reflection{padding-bottom:80px !important}
+  .site-main .breakout{width:calc(100vw - 40px) !important;margin-left:calc((100% - (100vw - 40px)) / 2) !important}
+}
+
+
+@media (min-width:1025px){.cm-pair.p3-stack img{width:60% !important}}
+.p3-prob{display:grid;grid-template-columns:minmax(150px,1fr) minmax(0,2.6fr) minmax(150px,1fr);gap:0 14px;align-items:stretch}
+.p3-pcol{display:flex;flex-direction:column;justify-content:space-around;gap:40px}
+.p3-pi{display:flex;align-items:center;gap:10px}
+.p3-pi-l{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.p3-pir{justify-content:flex-end}.p3-pir .p3-pi-l{align-items:flex-end}
+.p3-ar2{flex:1;min-width:22px;height:3px;background:#B23A2B;position:relative}
+.p3-ar2::after{content:"";position:absolute;right:-1px;top:-5px;border-left:11px solid #B23A2B;border-top:6.5px solid transparent;border-bottom:6.5px solid transparent}
+.p3-pir .p3-ar2::after{right:auto;left:-1px;border-left:0;border-right:11px solid #B23A2B}
+@media (max-width:760px){.p3-prob{grid-template-columns:1fr 1fr;gap:18px 14px}.p3-prob img{grid-column:1/-1;grid-row:1}.p3-pcol{grid-row:2;gap:18px}.p3-ar2{display:none}.p3-pir{justify-content:flex-start}.p3-pir .p3-pi-l{align-items:flex-start}}
+.cm-pair.p3-stack{grid-template-columns:1fr}.cm-pair.p3-stack > div + div{border-left:0;border-top:1px solid #E3DED6}
+
+.p3-wrap{padding:26px 24px 28px}
+.p3-k{margin:0 0 12px;font-family:'Geist',sans-serif;font-weight:600;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#55504A}
+.p3-small{margin:0;font-size:13.5px;line-height:1.6;color:#6B6560}
+.p3-sub{margin:0 0 12px;font-size:13.5px;color:#6B6560}
+.p3-mt{margin:0;font-size:14.5px;line-height:1.5;color:#141414}
+.p3-minw{min-width:760px}
+.p3-minw2{min-width:720px}
+.p3-role{display:inline-block;padding:8px 14px;border:1.6px solid var(--c);background:var(--b);color:var(--c);font-weight:600;font-size:15.5px;line-height:1.25;border-radius:8px}
+.p3-tag{font-weight:600;font-size:11.5px;letter-spacing:0.1em;color:var(--c)}
+.p3-g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.p3-card4{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:14px;border:1px solid #D6D0C6;background:#fff;border-radius:10px}
+.p3-edit{display:inline-block;padding:3px 10px;border:1.6px solid #B23A2B;color:#B23A2B;border-radius:99px;font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase}
+.p3-bracket{height:34px;margin:0 12.5%;border:2px solid #B9B3A9;border-top:0;border-radius:0 0 10px 10px;position:relative}
+.p3-bracket i{position:absolute;left:50%;bottom:-16px;width:2px;height:16px;background:#B9B3A9}
+.p3-claim{margin-top:16px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:20px 22px;border:2px solid #B23A2B;border-radius:12px;background:#F8ECE9}
+.p3-claim .p3-k{margin:0 0 6px}
+.p3-claim .p3-v{margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:22px;line-height:1.3;color:#141414}
+.p3-owner-none{display:inline-block;padding:6px 14px;background:#B23A2B;color:#FAF7F2;border-radius:99px;font-weight:600;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;white-space:nowrap}
+.p3-roles{display:grid;grid-template-columns:1.5fr 1fr;gap:16px}
+.p3-panel{padding:20px;border-radius:12px}
+.p3-in{border:2px solid #141414;background:#fff}
+.p3-out{border:1.6px dashed #B9B3A9;background:#F4F1EB}
+.p3-chipgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.p3-chipgrid .p3-role{text-align:center}
+.p3-chipcol{display:flex;flex-direction:column;gap:10px}
+.p3-gray{display:block;padding:8px 14px;border:1.6px solid #B9B3A9;color:#6B6560;border-radius:8px;font-weight:400;font-size:14px;text-align:center;background:#ECE8E0}
+.p3-found{display:grid;grid-template-columns:1.9fr 1fr;gap:14px 18px;align-items:center}
+.p3-fl{padding:22px 20px;border:1.8px solid #141414;background:#fff;border-radius:12px;font-size:16.5px;line-height:1.45;font-weight:400;color:#141414}
+.p3-fl span{font-weight:400;color:#6B6560;font-size:15.5px}
+.p3-f3{background:#141414;color:#FAF7F2;padding:30px 20px}
+.p3-f3 span{color:#CFC9C0}
+.p3-lead-box{display:block;padding:18px;border:1.8px dashed #8A6A2F;background:#F3EBDC;border-radius:12px;font-size:15.5px;font-weight:400;line-height:1.4;color:#141414}
+.p3-f2r{font-style:italic;font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:22px;color:#B23A2B;line-height:1.3}
+.p3-f3r{font-weight:600;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#2F7E68}
+.p3-optgrid{display:grid;grid-template-columns:1fr;gap:16px}
+.p3-opt{padding:20px;border:1.6px solid #D6D0C6;background:#fff;border-radius:12px}
+.p3-good{margin:0 0 14px;font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:22px;line-height:1.3;color:#141414}
+.p3-catch{margin:0;padding-top:14px;border-top:1px solid #E3DED6;font-size:14.5px;line-height:1.5;color:#B23A2B}
+.p3-catch span{display:block;margin-bottom:4px;font-weight:600;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#6B6560}
+.p3-cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.p3-cc{padding:18px;border:1.6px solid #D6D0C6;background:#fff;border-radius:12px;border-top:2px solid #B9B3A9}
+.p3-cc .p3-good{font-size:22px;margin:0 0 12px}
+.p3-win{border-color:#2F7E68;border-top:6px solid #2F7E68;background:#E8F3EE}
+.p3-ct{margin:0 0 14px;font-weight:600;font-size:15.5px;color:#141414;display:flex;align-items:center;gap:8px}
+.p3-mk{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;font-size:12px;color:#FAF7F2;flex:none}
+.p3-no{background:#8A857C}
+.p3-ok{background:#2F7E68}
+.p3-gnote{margin:0;font-size:14px;font-weight:400;color:#6B6560}
+.p3-win .p3-gnote{color:#2F7E68;font-weight:400}
+.p3-relay{display:flex;flex-wrap:wrap;gap:10px}
+.p3-hold{display:inline-block;padding:4px;border:1.6px dashed #CFC9C0;border-radius:12px}
+.p3-hold.p3-on{border:2px solid #141414}
+.p3-leadrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:32px}
+.p3-ls{display:inline-block;padding:10px 14px;border:1.6px solid #8A6A2F;background:#F3EBDC;border-radius:8px;font-weight:600;font-size:15.5px;color:#141414}
+.p3-ar{font-style:normal;color:#6B6560;font-size:16px}
+.p3-lblrow{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.p3-lblrow .p3-k{margin:0}
+.p3-stgrid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px}
+.p3-st{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:12px 10px 12px;border:1.8px solid var(--c);background:var(--b);border-radius:10px;min-height:112px}
+.p3-st b{font-weight:600;font-size:13px;color:#141414}
+.p3-st span{font-size:13px;line-height:1.3;font-weight:400;color:#141414;flex:1}
+.p3-st em{font-style:normal;display:inline-block;padding:3px 9px;border-radius:99px;font-weight:600;font-size:11px;letter-spacing:0.08em}
+.p3-st em.p3-ph{visibility:hidden}
+.p3-dim{--c:#CFC9C0;--b:#F1EEE8;border-style:solid}
+.p3-dim b,.p3-dim span{color:#8A857C}
+.p3-dim em{background:#E3DED6;color:#6B6560}
+.p3-leads{padding:16px 18px;border:2px solid #2F7E68;background:#E8F3EE;border-radius:12px;margin-bottom:22px}
+.p3-leadtxt{margin:6px 0 0;font-weight:400;font-size:16px;color:#141414}
+.p3-matrix{display:grid;grid-template-columns:minmax(150px,1.6fr) repeat(4,minmax(0,1fr));align-items:stretch}
+.p3-mh{padding:12px 6px;text-align:center;font-weight:600;font-size:11px;letter-spacing:0.14em;color:#55504A;border-bottom:2px solid #141414}
+.p3-ml{padding:16px 10px 16px 0;border-bottom:1px solid #E3DED6}
+.p3-mc{display:flex;align-items:center;justify-content:center;border-bottom:1px solid #E3DED6}
+.p3-mh.p3-cmcol,.p3-mc.p3-cmcol{background:#EFEBE4}
+.p3-dot{display:block;width:24px;height:24px;border-radius:50%;border:2px solid #B9B3A9;box-sizing:border-box}
+.p3-dot.p3-don{background:#2F7E68;border-color:#2F7E68}
+.p3-brow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}
+.p3-bs{position:relative;padding:14px 14px 16px;border:1.8px solid #141414;background:#fff;border-radius:12px;min-height:106px}
+.p3-bs::after{content:"\2192";position:absolute;right:-22px;top:50%;transform:translateY(-50%);color:#6B6560;font-size:16px;line-height:1}
+.p3-bs:last-child::after{display:none}
+.p3-bn{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:#141414;color:#FAF7F2;font-size:11px;font-weight:600;margin-bottom:8px}
+.p3-bw{margin:0 0 4px;font-weight:600;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:#6B6560}
+.p3-bt{margin:0;font-size:15.5px;line-height:1.4;font-weight:400;color:#141414}
+.p3-warn{border-color:#B23A2B;background:#F8ECE9}
+.p3-warn .p3-bn{background:#B23A2B}
+.p3-fill{background:#2F7E68;border-color:#2F7E68}
+.p3-fill .p3-bt,.p3-fill .p3-bw{color:#FAF7F2}
+.p3-fill .p3-bn{background:#FAF7F2;color:#2F7E68}
+.p3-soft{background:#F4F1EB;border-color:#B9B3A9}
+.p3-soft .p3-bn{background:#8A857C}
+.p3-kb{color:#B23A2B}
+.p3-ka{color:#2F7E68}
+.p3-pg{padding:0}
+.p3-pgh{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.p3-btn{display:inline-block;padding:8px 14px;border-radius:8px;font-weight:600;font-size:13px;white-space:nowrap}
+.p3-btn-on{background:#3F6E96;color:#fff}
+.p3-btn-off{border:1.6px dashed #B9B3A9;color:#8A857C}
+.p3-bar{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:4px;position:relative;padding-top:2px}
+.p3-bst{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px}
+.p3-bst::before{content:"";position:absolute;top:15px;left:-50%;width:100%;height:2px;background:#E3DED6;z-index:0}
+.p3-bst:first-child::before{display:none}
+.p3-bc{position:relative;z-index:1;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;border:2px solid #3F6E96;background:#fff;color:#3F6E96;font-weight:600;font-size:13px;box-sizing:border-box}
+.p3-bc.p3-cur{background:#3F6E96;color:#fff;box-shadow:0 0 0 5px #D9E4EE}
+.p3-bc.p3-done{background:#B9C5D4;border-color:#B9C5D4;color:#fff}
+.p3-bo{font-weight:600;font-size:12px;letter-spacing:0.06em;color:#3F6E96}
+.p3-bnm{font-size:12px;line-height:1.3;font-weight:500;color:#141414}
+.p3-bk .p3-bc{border-color:#B23A2B;color:#B23A2B;box-shadow:0 0 0 4px #F3D9D4}
+.p3-bk .p3-bo,.p3-bk .p3-bnm{color:#B23A2B}
+.p3-kpill{white-space:nowrap;display:inline-block;margin-top:2px;padding:2px 9px;border:1.4px solid #B23A2B;background:#F8ECE9;color:#B23A2B;border-radius:99px;font-size:11px;font-weight:600}
+.p3-gdim .p3-bc{border-color:#D9D4CB;color:#B9B3A9}
+.p3-gdim .p3-bo,.p3-gdim .p3-bnm{color:#B9B3A9}
+.p3-g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 24px}
+.p3-g3 img{max-width:100%}
+.p3-scr > div + div{border-top:1px solid #E3DED6}
+.p3-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:30px;padding-top:24px;border-top:1px solid #E3DED6}
+.p3-sp{position:relative;display:flex;align-items:center;gap:8px;padding:11px 13px;border:1.6px solid #CFC9C0;background:#fff;border-radius:8px;font-weight:400;font-size:14px;color:#141414}
+.p3-sp b{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:#141414;color:#FAF7F2;font-size:11px;font-weight:600}
+.p3-sp::after{content:"\2192";position:absolute;right:-18px;top:50%;transform:translateY(-50%);color:#6B6560;font-size:16px;line-height:1}
+.p3-sp.p3-spend::after{display:none}
+.p3-spend{border-color:#2F7E68;background:#E8F3EE;color:#2F7E68;font-weight:600;font-size:15.5px}
+.p3-spend b{background:#2F7E68}
+.p3-chips{display:flex;flex-wrap:wrap;gap:8px}
+.p3-chip{display:inline-block;padding:6px 12px;border:1px solid #CFC9C0;background:#fff;font-size:13.5px;color:#141414;border-radius:6px}
+@media (max-width:600px){ .p3-g3{grid-template-columns:1fr} }
+@media (max-width:1024px){
+  .p3-stgrid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .p3-bs::after,.p3-sp::after{display:none}
+  .p3-steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .p3-brow{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .p3-cols3,.p3-optgrid{grid-template-columns:1fr !important}
+  .p3-g3{gap:18px 14px}
+  .p3-found{grid-template-columns:1fr}
+  .p3-f2r,.p3-f3r{margin:-4px 0 8px}
+  .p3-roles{grid-template-columns:1fr !important}
+}
+@media (max-width:600px){
+  .p3-wrap{padding:20px 16px 22px}
+  .p3-g4{grid-template-columns:1fr 1fr}
+  .p3-stgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .p3-brow,.p3-steps{grid-template-columns:1fr}
+  .p3-bs{min-height:0}
+  .p3-matrix{grid-template-columns:minmax(110px,1.5fr) repeat(4,minmax(0,1fr))}
+  .p3-mh{font-size:11px;letter-spacing:0.06em;padding:12px 2px}
+  .p3-dot{width:20px;height:20px}
+  .p3-chipgrid{grid-template-columns:1fr}
+}
 </style>
 </helmet>
 
-<div style="background:#FAF7F2; color:#141414; font-family:'Geist', sans-serif; min-height:100vh" data-screen-label="Case Study — Four Roles, One System">
+<div style="background:#FAF7F2; color:#141414; font-family:'Geist', sans-serif; min-height:100vh" data-screen-label="Case Study — One Case, One Owner">
 
   <aside class="site-rail" style="position:fixed; top:0; left:0; bottom:0; width:224px; box-sizing:border-box; z-index:50; background:#FAF7F2; border-right:1px solid #E3DED6; padding:36px 32px; display:flex; flex-direction:column; justify-content:space-between">
     <div>
-      <a href="index.html" style="display:inline-flex; align-items:center; gap:8px; color:#141414; text-decoration:none; font-size:13px; font-weight:400" style-hover="color:#3E6FD9; text-decoration:underline; text-underline-offset:6px; text-decoration-thickness:1.5px">← (Home)</a>
+      <a href="home.html" style="display:inline-flex; align-items:center; gap:8px; color:#141414; text-decoration:none; font-size:13px; font-weight:400" style-hover="color:#3E6FD9; text-decoration:underline; text-underline-offset:6px; text-decoration-thickness:1.5px">← (Home)</a>
       <div class="rail-links" style="display:flex; flex-direction:column; align-items:flex-start; gap:2px; margin-top:44px">
         <a data-toc="overview" href="#overview" style="display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span style="font-size:11px; letter-spacing:0">⁽¹⁾</span>Overview</a>
         <a data-toc="context" href="#context" style="display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span style="font-size:11px; letter-spacing:0">⁽²⁾</span>Context</a>
         <a data-toc="problem" href="#problem" style="display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span style="font-size:11px; letter-spacing:0">⁽³⁾</span>Problem</a>
-        <a data-toc="strategy" href="#strategy" style="display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span style="font-size:11px; letter-spacing:0">⁽⁴⁾</span>Strategy</a>
-        <a data-toc="process" href="#process" style="display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span style="font-size:11px; letter-spacing:0">⁽⁵⁾</span>Solution</a>
-        <a data-toc="final" href="#final" style="display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span style="font-size:11px; letter-spacing:0">⁽⁶⁾</span>Shipped</a>
-        <a data-toc="impact" href="#impact" style="display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span style="font-size:11px; letter-spacing:0">⁽⁷⁾</span>Impact</a>
-        <a data-toc="reflection" href="#reflection" style="display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span style="font-size:11px; letter-spacing:0">⁽⁸⁾</span>Reflection</a>
+        <a data-toc="discovery" href="#discovery" style="display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span style="font-size:11px; letter-spacing:0">⁽⁴⁾</span>Discovery</a>
+        <a data-toc="options" href="#options" style="display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span style="font-size:11px; letter-spacing:0">⁽⁵⁾</span>Options</a>
+        <a data-toc="model" href="#model" style="display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span style="font-size:11px; letter-spacing:0">⁽⁶⁾</span>Model</a>
+        <a data-toc="handoffs" href="#handoffs" style="display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span style="font-size:11px; letter-spacing:0">⁽⁷⁾</span>Handoffs</a>
+        <a data-toc="impact" href="#impact" style="display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span style="font-size:11px; letter-spacing:0">⁽⁸⁾</span>Impact</a>
+        <a data-toc="reflection" href="#reflection" style="display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span style="font-size:11px; letter-spacing:0">⁽⁹⁾</span>Reflection</a>
       </div>
     </div>
     
@@ -90,279 +392,111 @@ a:hover { color: #3E6FD9; }
 
   <div style="position:relative; z-index:1; background:#FAF7F2">
 
-  <section id="overview" style="max-width:820px; margin:0 auto; padding:160px 32px 0; container-type:inline-size" data-screen-label="Hero">
-
-    <div class="hero-row">
-      <p data-reveal="" style="margin:0; font-size:12px; font-weight:300; letter-spacing:0.02em; color:#6B6560">03 &mdash; Benefits CRM &middot; 2024&ndash;25</p>
-      <h1 data-reveal="" style="margin:0; font-family:'Bodoni 72', 'Bodoni Moda', 'Bodoni MT', Didot, serif; font-weight:600; font-size:clamp(20px, 7.6cqw, 64px); white-space:nowrap; line-height:1.1; letter-spacing:-0.02em; color:#141414">Four Roles, One System</h1>
-      <p data-reveal="" style="margin:0; font-size:13px; font-weight:300; color:#6B6560">(4 min read) &middot; <span style="color:#3E6FD9">(Shipped)</span></p>
-    </div>
-
-    <div data-reveal="" style="margin-top:56px; overflow:hidden; background:#FFFFFF">
-      <div style="position:relative; width:100%; aspect-ratio:2400/1440">
-        <div style="position:absolute; left:19.583%; top:15.972%; width:65%; height:81.111%; overflow:hidden; background:#fff">
-          <img src="assets/hero-roles-claim.png" alt="Claim details" style="display:block; width:100%; height:auto">
-        </div>
-        <div style="position:absolute; left:2%; top:4.306%; width:51.25%; overflow:hidden; background:#fff">
-          <img src="assets/hero-roles-workflow.png" alt="Claim workflow progress" style="display:block; width:100%; height:auto">
-        </div>
-        <div style="position:absolute; left:70.417%; top:9.167%; width:28%; padding:0.833%; box-sizing:border-box; background:#F4F5F9">
-          <img src="assets/hero-roles-docs.png" alt="Document review panel" style="display:block; width:100%; height:auto">
-        </div>
-        <div style="position:absolute; left:2.333%; top:52.778%; width:42.917%; height:43.056%; overflow:hidden; background:#fff">
-          <img src="assets/hero-roles-lead.png" alt="Lead details" style="display:block; width:141.75%; height:auto; margin:-2.14% 0 0 -2.72%">
-        </div>
-      </div>
-    </div>
-
-    <p data-reveal="" style="margin:56px 0 0; max-width:40em; font-family:'Geist', sans-serif; font-size:16.5px; line-height:1.75; color:#141414; text-wrap:pretty">In Benefits CRM, everyone could edit everything. So work got silently undone, and nothing had an owner. This is the companion to the architecture rebuild: the layer no screenshot shows, where five teams stopped colliding and started running a relay.</p>
-
-    <div data-reveal="" style="height:1px; background:#E3DED6; margin:56px 0 32px"></div>
-    <div class="meta-grid" style="display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:32px 40px">
-      <div><p style="margin:0 0 8px; font-size:13px; color:#6B6560">(Product)</p><p style="margin:0; font-size:16px; color:#141414">Benefits CRM</p></div>
-      <div><p style="margin:0 0 8px; font-size:13px; color:#6B6560">(My role)</p><p style="margin:0; font-size:16px; color:#141414">Product Designer</p></div>
-      <div><p style="margin:0 0 8px; font-size:13px; color:#6B6560">(Timeline)</p><p style="margin:0; font-size:16px; color:#141414">2024 – 2025</p></div>
-      <div><p style="margin:0 0 8px; font-size:13px; color:#6B6560">(Scope)</p><p style="margin:0; font-size:16px; color:#141414">Role-based workflows · <a href="a-crm-worth-navigating.html" style="color:#3E6FD9">companion project</a></p></div>
-    </div>
-  </section>
-
-  
-
-  
-
-  <section id="context" style="max-width:820px; margin:0 auto; padding:160px 32px 0" data-screen-label="Context">
-    <div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
-    <p data-reveal="" style="margin:0 0 16px; font-family:'Geist', sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#3E6FD9">(Context)</p>
-    <h2 data-reveal="" style="margin:0 0 24px; font-family:'Bodoni 72', 'Bodoni Moda', 'Bodoni MT', Didot, serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">The layer you cannot screenshot</h2>
-    <div data-reveal="" style="margin:0 0 18px; font-size:16.5px; line-height:1.75; color:#141414"><div>Rebuilding where things live (A CRM Worth Navigating) fixed the finding. It did nothing about the deeper failure: with no permissions and no sequence, five teams worked the same records at the same time, and every collision was invisible until someone noticed their morning had been erased.</div><div><br></div><div>So the subject here isn't a screen. It's the working agreement between five teams — who may touch what, in what order, and whose name goes on it — and the interface is only where that agreement gets installed.</div></div>
-    <div data-reveal="" style="margin-top:44px; border-top:1px solid #141414">
-      
-      <div class="lbl-row" style="padding:18px 0; border-bottom:1px solid #E3DED6">
-        <p style="margin:0; font-size:10.5px; font-weight:500; letter-spacing:0.02em; color:#6B6560">(Owned)</p>
-        <p style="margin:0; font-size:14.5px; line-height:1.65; color:#141414">Role model &middot; Permission logic &middot; Status pipeline &middot; Role workflows &amp; UI</p>
-      </div>
-      <div class="lbl-row" style="padding:18px 0; border-bottom:1px solid #E3DED6">
-        <p style="margin:0; font-size:10.5px; font-weight:500; letter-spacing:0.02em; color:#6B6560">(Partnered on)</p>
-        <p style="margin:0; font-size:14.5px; line-height:1.65; color:#6B6560">Engineers &middot; Product Manager &middot; Final role definitions — ops leadership</p>
-      </div>
-      <div class="lbl-row" style="padding:18px 0 0">
-        <p style="margin:0; font-size:10.5px; font-weight:500; letter-spacing:0.02em; color:#6B6560">(Constraint)</p>
-        <p style="margin:0; font-size:14.5px; line-height:1.65; color:#6B6560">My job was turning the org chart into a system that enforces itself.</p>
-      </div>
-    </div>
-    
-    
-  </section><section id="problem" style="max-width:820px; margin:0 auto; padding:200px 32px 0" data-screen-label="Problem">
-    <div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
-    <p data-reveal="" style="margin:0 0 16px; font-family:'Geist', sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#3E6FD9">(Problem)</p>
-    <h2 data-reveal="" style="margin:0 0 24px; font-family:'Bodoni 72', 'Bodoni Moda', 'Bodoni MT', Didot, serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">No permissions, no ownership, no order</h2>
-    
-    <div data-reveal="" style="font-size:16.5px; line-height:1.75; color:#141414"><div data-reveal="" style="transition: background-color 0.6s, color 0.6s, border-color 0.6s; color: #141414; margin: 0px 0px 28px; border-width: 1px; border-style: solid; border-color: #E3DED6 #E3DED6 #E3DED6 #3E6FD9; border-image: none; background: #FAF7F2; padding: 24px 28px;"><p style="transition: background-color 0.6s, color 0.6s, border-color 0.6s; margin: 0px 0px 10px; font-size: 10.5px; letter-spacing:0.02em; color: #3E6FD9;">The incident that made it undeniable</p><p style="transition: background-color 0.6s, color 0.6s, border-color 0.6s; margin: 0px; font-size: 15.5px; line-height: 1.7; color: #141414;">A case manager spent a morning rebuilding a packet a colleague had “corrected” overnight — who was fixing what a third person changed the day before. Three people, one record, zero owners. Multiply by five teams and eighteen statuses: submissions dropping was arithmetic, not mystery.</p></div><p data-reveal="" style="transition: background-color 0.6s, color 0.6s, border-color 0.6s; margin: 0px; font-size: 16.5px; line-height: 1.75;">The first design act was subtraction. Team-lead interviews mapped the workflow: two of six roles did their real work in a third-party platform, and screens for them would be screens for an audience that was not there. Scoped out, the system got simpler before anything changed. The four roles that remained:</p></div>
-    <div data-reveal="" class="breakout" style="margin-top:28px; display:grid; grid-template-columns:1fr auto 1fr auto 1fr auto 1fr; gap:0; align-items:stretch">
-      <div style="border:1px solid #E3DED6; background:#FAF7F2; padding:20px 22px; display:flex; flex-direction:column; gap:10px">
-        <p style="margin:0; font-family:'Geist', sans-serif; font-weight:500; font-size:26px; color:#3E6FD9">01</p>
-        <p style="margin:0; font-size:11px; letter-spacing:0.02em; color:#6B6560">Brings leads in</p>
-        <p style="margin:0; font-size:16px; font-weight:600; color:#141414">Lead Conversion Specialist</p>
-        
-      </div>
-      <div style="display:flex; align-items:center; padding:0 10px; color:#3E6FD9; font-size:18px">→</div>
-      <div style="border:1px solid #E3DED6; background:#FAF7F2; padding:20px 22px; display:flex; flex-direction:column; gap:10px">
-        <p style="margin:0; font-family:'Geist', sans-serif; font-weight:500; font-size:26px; color:#3E6FD9">02</p>
-        <p style="margin:0; font-size:11px; letter-spacing:0.02em; color:#6B6560">Runs initial review</p>
-        <p style="margin:0; font-size:16px; font-weight:600; color:#141414">Case Manager</p>
-        
-      </div>
-      <div style="display:flex; align-items:center; padding:0 10px; color:#3E6FD9; font-size:18px">→</div>
-      <div style="border:1px solid #E3DED6; background:#FAF7F2; padding:20px 22px; display:flex; flex-direction:column; gap:10px">
-        <p style="margin:0; font-family:'Geist', sans-serif; font-weight:500; font-size:26px; color:#3E6FD9">03</p>
-        <p style="margin:0; font-size:11px; letter-spacing:0.02em; color:#6B6560">Checks the documents</p>
-        <p style="margin:0; font-size:16px; font-weight:600; color:#141414">Underwriter</p>
-        
-      </div>
-      <div style="display:flex; align-items:center; padding:0 10px; color:#3E6FD9; font-size:18px">→</div>
-      <div style="border:1px solid #E3DED6; background:#FAF7F2; padding:20px 22px; display:flex; flex-direction:column; gap:10px">
-        <p style="margin:0; font-family:'Geist', sans-serif; font-weight:500; font-size:26px; color:#3E6FD9">04</p>
-        <p style="margin:0; font-size:11px; letter-spacing:0.02em; color:#6B6560">Signs off</p>
-        <p style="margin:0; font-size:16px; font-weight:600; color:#141414">Case Review Specialist</p>
-        
-      </div>
-    </div>
-    <div data-reveal="" class="breakout" style="margin-top:44px">
-      <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin-bottom:18px">
-        <p style="margin:0; font-size:11px; letter-spacing:0.02em; color:#6B6560">Claim pipeline · 18 statuses, four owners</p>
-        <p style="margin:0; font-size:11px; letter-spacing:0.02em; color:#6B6560">Dotted = handled outside Benefits CRM</p>
-      </div>
-      <div style="display:grid; grid-template-columns:126px repeat(4, 1fr); gap:1px; background:#E3DED6; border:1px solid #E3DED6">
-        <div style="background:#FAF7F2"></div>
-        <div style="background:#FAF7F2; padding:12px 14px"><p style="margin:0 0 3px; font-family:'Geist', sans-serif; font-size:20px; color:#141414">01</p><p style="margin:0; font-size:11.5px; font-weight:600; letter-spacing:0.04em; color:#141414">Lead intake</p></div>
-        <div style="background:#FAF7F2; padding:12px 14px"><p style="margin:0 0 3px; font-family:'Geist', sans-serif; font-size:20px; color:#141414">02</p><p style="margin:0; font-size:11.5px; font-weight:600; letter-spacing:0.04em; color:#141414">Review</p></div>
-        <div style="background:#FAF7F2; padding:12px 14px"><p style="margin:0 0 3px; font-family:'Geist', sans-serif; font-size:20px; color:#141414">03</p><p style="margin:0; font-size:11.5px; font-weight:600; letter-spacing:0.04em; color:#141414">Packet</p></div>
-        <div style="background:#FAF7F2; padding:12px 14px"><p style="margin:0 0 3px; font-family:'Geist', sans-serif; font-size:20px; color:#141414">04</p><p style="margin:0; font-size:11.5px; font-weight:600; letter-spacing:0.04em; color:#141414">Submit &amp; close</p></div>
-
-        <div style="background:#FAF7F2; padding:14px; display:flex; flex-direction:column; gap:6px"><span style="width:22px; height:3px; background:#3E6FD9"></span><p style="margin:0; font-size:12px; font-weight:600; line-height:1.3; color:#141414">Lead Conversion Specialist</p></div>
-        <div style="background:#FAF7F2; padding:12px; display:flex; flex-direction:column; gap:6px">
-          <span style="font-size:11.5px; line-height:1.35; color:#141414; border:1px solid #3E6FD9; padding:6px 8px">New lead</span>
-          <span style="font-size:11.5px; line-height:1.35; color:#141414; border:1px solid #3E6FD9; padding:6px 8px">Working on lead</span>
-          <span style="font-size:11.5px; line-height:1.35; color:#141414; border:1px solid #3E6FD9; padding:6px 8px">Nurturing the lead</span>
-          <span style="font-size:11.5px; line-height:1.35; color:#141414; border:1px solid #3E6FD9; padding:6px 8px">Intake acknowledged</span>
-          <span style="font-size:11.5px; line-height:1.35; color:#141414; border:1px solid #3E6FD9; padding:6px 8px">Convert lead to claim</span>
-        </div>
-        <div style="background:#FAF7F2; padding:12px; display:flex; align-items:center; justify-content:center"><span style="font-size:11px; color:#6B6560">·</span></div>
-        <div style="background:#FAF7F2; padding:12px; display:flex; align-items:center; justify-content:center"><span style="font-size:11px; color:#6B6560">·</span></div>
-        <div style="background:#FAF7F2; padding:12px; display:flex; align-items:center; justify-content:center"><span style="font-size:11px; color:#6B6560">·</span></div>
-
-        <div style="background:#FAF7F2; padding:14px; display:flex; flex-direction:column; gap:6px"><span style="width:22px; height:3px; background:#2F5F8A"></span><p style="margin:0; font-size:12px; font-weight:600; line-height:1.3; color:#141414">Case Manager</p></div>
-        <div style="background:#FAF7F2; padding:12px; display:flex; align-items:center; justify-content:center"><span style="font-size:11px; color:#6B6560">·</span></div>
-        <div style="background:#FAF7F2; padding:12px; display:flex; flex-direction:column; gap:6px">
-          <span style="font-size:11.5px; line-height:1.35; color:#141414; border:1px solid #2F5F8A; padding:6px 8px">Initial review</span>
-          <span style="font-size:11.5px; line-height:1.35; color:#141414; border:1px solid #2F5F8A; padding:6px 8px">Claim review call</span>
-        </div>
-        <div style="background:#FAF7F2; padding:12px; display:flex; flex-direction:column; gap:6px">
-          <span style="font-size:11.5px; line-height:1.35; color:#141414; border:1px solid #2F5F8A; padding:6px 8px">Claim packet ready for review</span>
-          <span style="font-size:11.5px; line-height:1.35; color:#141414; border:1px solid #2F5F8A; padding:6px 8px">Claim packet pending signature</span>
-        </div>
-        <div style="background:#FAF7F2; padding:12px; display:flex; align-items:center; justify-content:center"><span style="font-size:11px; color:#6B6560">·</span></div>
-
-        <div style="background:#FAF7F2; padding:14px; display:flex; flex-direction:column; gap:6px"><span style="width:22px; height:3px; background:#7A5AA8"></span><p style="margin:0; font-size:12px; font-weight:600; line-height:1.3; color:#141414">Underwriter</p></div>
-        <div style="background:#FAF7F2; padding:12px; display:flex; align-items:center; justify-content:center"><span style="font-size:11px; color:#6B6560">·</span></div>
-        <div style="background:#FAF7F2; padding:12px; display:flex; flex-direction:column; gap:6px">
-          <span style="font-size:11.5px; line-height:1.35; color:#141414; border:1px solid #7A5AA8; padding:6px 8px">Underwriter review</span>
-        </div>
-        <div style="background:#FAF7F2; padding:12px; display:flex; align-items:center; justify-content:center"><span style="font-size:11px; color:#6B6560">·</span></div>
-        <div style="background:#FAF7F2; padding:12px; display:flex; align-items:center; justify-content:center"><span style="font-size:11px; color:#6B6560">·</span></div>
-
-        <div style="background:#FAF7F2; padding:14px; display:flex; flex-direction:column; gap:6px"><span style="width:22px; height:3px; background:#A87B25"></span><p style="margin:0; font-size:12px; font-weight:600; line-height:1.3; color:#141414">Case Review Specialist</p></div>
-        <div style="background:#FAF7F2; padding:12px; display:flex; align-items:center; justify-content:center"><span style="font-size:11px; color:#6B6560">·</span></div>
-        <div style="background:#FAF7F2; padding:12px; display:flex; flex-direction:column; gap:6px">
-          <span style="font-size:11.5px; line-height:1.35; color:#141414; border:1px solid #A87B25; padding:6px 8px">Pre-examiner QC</span>
-        </div>
-        <div style="background:#FAF7F2; padding:12px; display:flex; flex-direction:column; gap:6px">
-          <span style="font-size:11.5px; line-height:1.35; color:#141414; border:1px solid #A87B25; padding:6px 8px">Ready for CRS</span>
-        </div>
-        <div style="background:#FAF7F2; padding:12px; display:flex; align-items:center; justify-content:center"><span style="font-size:11px; color:#6B6560">·</span></div>
-
-        <div style="background:#FAF7F2; padding:14px; display:flex; flex-direction:column; gap:6px"><span style="width:22px; height:3px; background:#6B6560"></span><p style="margin:0; font-size:12px; font-weight:600; line-height:1.3; color:#6B6560">Outside Benefits CRM</p><p style="margin:0; font-size:10.5px; line-height:1.35; color:#6B6560">Network Support · Mail Clerk</p></div>
-        <div style="background:#FAF7F2; padding:12px; display:flex; align-items:center; justify-content:center"><span style="font-size:11px; color:#6B6560">·</span></div>
-        <div style="background:#FAF7F2; padding:12px; display:flex; align-items:center; justify-content:center"><span style="font-size:11px; color:#6B6560">·</span></div>
-        <div style="background:#FAF7F2; padding:12px; display:flex; flex-direction:column; gap:6px">
-          <span style="font-size:11.5px; line-height:1.35; color:#6B6560; border:1px dotted #E3DED6; padding:6px 8px">Ready for examiner evaluation</span>
-        </div>
-        <div style="background:#FAF7F2; padding:12px; display:flex; flex-direction:column; gap:6px">
-          <span style="font-size:11.5px; line-height:1.35; color:#6B6560; border:1px dotted #E3DED6; padding:6px 8px">Mail claim to VA</span>
-          <span style="font-size:11.5px; line-height:1.35; color:#6B6560; border:1px dotted #E3DED6; padding:6px 8px">File sent to VA</span>
-          <span style="font-size:11.5px; line-height:1.35; color:#6B6560; border:1px dotted #E3DED6; padding:6px 8px">Ready for invoice</span>
-        </div>
-      </div>
-      <div style="margin-top:14px; display:flex; flex-wrap:wrap; gap:8px; align-items:center">
-        <p style="margin:0 6px 0 0; font-size:11px; letter-spacing:0.02em; color:#6B6560">Closing states</p>
-        <span style="font-size:11px; color:#6B6560; border:1px dotted #E3DED6; padding:5px 8px">Closed paid in full</span>
-        <span style="font-size:11px; color:#6B6560; border:1px dotted #E3DED6; padding:5px 8px">Charge off</span>
-        <span style="font-size:11px; color:#6B6560; border:1px dotted #E3DED6; padding:5px 8px">Close account settled</span>
-        <span style="font-size:11px; color:#6B6560; border:1px dotted #E3DED6; padding:5px 8px">Send to collections</span>
-        <span style="font-size:11px; color:#6B6560; border:1px dotted #E3DED6; padding:5px 8px">Marked as RECON</span>
-        <span style="font-size:11px; color:#6B6560; border:1px dotted #E3DED6; padding:5px 8px">Closed</span>
-      </div>
-    </div>
-  </section><section id="strategy" style="max-width:820px; margin:0 auto; padding:200px 32px 0" data-screen-label="Strategy">
-    <div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
-    <p data-reveal="" style="margin:0 0 16px; font-family:'Geist', sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#3E6FD9">(Strategy)</p>
-    <h2 data-reveal="" style="margin:0 0 24px; font-family:'Bodoni 72', 'Bodoni Moda', 'Bodoni MT', Didot, serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">Policy, nudge, or enforcement</h2>
-    <p data-reveal="" style="margin:0 0 18px; font-size:16.5px; line-height:1.75; color:#141414">When everyone can edit everything, there are three classic responses:</p>
-    <div data-reveal="" class="opt-grid" style="margin:36px 0 0">
-      <article style="display:flex; flex-direction:column; gap:12px; padding:24px 22px 22px; border:1px solid #E3DED6; background:transparent">
-        <div style="display:flex; align-items:center; justify-content:space-between; gap:10px">
-          <span style="font-size:26px; font-weight:600; line-height:1; letter-spacing:-0.03em; color:#C9C4BC">A</span>
-          <span style="font-size:11px; font-weight:400; letter-spacing:0.04em; color:#6B6560">(Ruled out)</span>
-        </div>
-        <h3 style="margin:0; font-size:17px; font-weight:600; line-height:1.35; letter-spacing:-0.022em; color:#6B6560">Write a policy and train people</h3>
-        <p style="margin:0; font-size:13.5px; line-height:1.7; color:#6B6560">The org’s first instinct, and the cheapest. But policies decay, new hires miss the training. And these errors were <em>silent</em>: nobody knew they had undone a colleague’s work.</p>
-        <p style="margin:auto 0 0; padding-top:14px; border-top:1px solid #E3DED6; font-size:12px; line-height:1.5; letter-spacing:0.02em; color:#6B6560">No rule catches what nobody notices.</p>
-      </article>
-      <article style="display:flex; flex-direction:column; gap:12px; padding:24px 22px 22px; border:1px solid #E3DED6; background:transparent">
-        <div style="display:flex; align-items:center; justify-content:space-between; gap:10px">
-          <span style="font-size:26px; font-weight:600; line-height:1; letter-spacing:-0.03em; color:#C9C4BC">B</span>
-          <span style="font-size:11px; font-weight:400; letter-spacing:0.04em; color:#6B6560">(Ruled out)</span>
-        </div>
-        <h3 style="margin:0; font-size:17px; font-weight:600; line-height:1.35; letter-spacing:-0.022em; color:#6B6560">Nudge with defaults</h3>
-        <p style="margin:0; font-size:13.5px; line-height:1.7; color:#6B6560">Role-filtered views without hard locks. Less friction, faster to ship — but the worst incidents came from people confidently “fixing” records they should not touch.</p>
-        <p style="margin:auto 0 0; padding-top:14px; border-top:1px solid #E3DED6; font-size:12px; line-height:1.5; letter-spacing:0.02em; color:#6B6560">Filters suggest; they do not prevent.</p>
-      </article>
-      <article style="display:flex; flex-direction:column; gap:12px; padding:24px 22px 22px; border:1px solid #3E6FD9; background:#FFFFFF">
-        <div style="display:flex; align-items:center; justify-content:space-between; gap:10px">
-          <span style="font-size:26px; font-weight:600; line-height:1; letter-spacing:-0.03em; color:#3E6FD9">C</span>
-          <span style="font-size:11px; font-weight:400; letter-spacing:0.04em; color:#3E6FD9">(Chosen)</span>
-        </div>
-        <h3 style="margin:0; font-size:17px; font-weight:600; line-height:1.35; letter-spacing:-0.022em; color:#141414">Enforce in the system</h3>
-        <p style="margin:0; font-size:13.5px; line-height:1.7; color:#6B6560">Hard role-based access, sequenced handoffs, signed checkpoints. Highest build cost, and one real risk: blocking legitimate cross-role work.</p>
-        <p style="margin:auto 0 0; padding-top:14px; border-top:1px solid #E3DED6; font-size:12px; line-height:1.5; letter-spacing:0.02em; color:#3E6FD9">Makes the failure impossible.</p>
-      </article>
-    </div>
-    
-  </section>
-
-  <section id="process" style="max-width:820px; margin:0 auto; padding:200px 32px 0" data-screen-label="Process">
-    <div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
-    <p data-reveal="" style="margin:0 0 16px; font-family:'Geist', sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#3E6FD9">(Solution)</p>
-    <h2 data-reveal="" style="margin:0 0 56px; font-family:'Bodoni 72', 'Bodoni Moda', 'Bodoni MT', Didot, serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">Restrict, sequence, and sign the work</h2>
-
-    <p style="margin:0 0 24px; font-size:16.5px; line-height:1.75; color:#141414"><span style="font-size: 16.5px;">Every fix below follows one principle: </span><span style="transition: background-color 0.6s, color 0.6s, border-color 0.6s; font-size: 16.5px; font-weight: 600;">make the system’s rules legible in the interface itself.</span><span style="font-size: 16.5px;"> Not a policy document, not training — the screen you are looking at should tell you what is yours, what is next, and what your name is about to go on.</span></p><div data-reveal="" style="margin-bottom:120px">
-      <p style="margin:0 0 10px"><span style="display:inline-block; font-family:'Geist', sans-serif; font-weight:500; font-size:10px; letter-spacing:0.02em; color:#6B6560">(Solution 01)</span></p>
-      <h3 style="margin:0 0 18px; font-family:'Geist', sans-serif; letter-spacing:-0.005em; font-weight:600; font-size:20px; line-height:1.25">Show each role only its own work</h3>
-      <p style="margin:0 0 24px; font-size:16.5px; line-height:1.75; color:#141414">The failure mode was work leaking downstream unverified — so every phase ends in a checkpoint, and every dashboard shows one role’s work only, because anything else on screen was a chance to break someone else’s.<br></p><p style="margin:0 0 24px; font-size:16.5px; line-height:1.75; color:#141414">Drawing those boundaries meant settling where one role’s ownership ended and the next began — the hardest lines to draw were the records two roles both had reason to touch, and getting them right took working through the real cases with the leads.<br></p>
-      <div class="breakout" style="position:relative; aspect-ratio:1240/1600; overflow:hidden"><iframe data-walkthrough="2" data-hide-avatars="1" data-no-shadow="1" data-scale-to-fit="1240" src="./roles-lofi-wireframes.html" title="Role-aware progress bar wireframes" scrolling="no" style="position:absolute; left:0; top:0; width:1240px; height:1600px; transform-origin:0 0; border:0; background:transparent; pointer-events:none"></iframe></div>
-
-    </div>
-
-    <div data-reveal="" style="margin-bottom:120px">
-      <p style="margin:0 0 10px"><span style="display:inline-block; font-family:'Geist', sans-serif; font-weight:500; font-size:10px; letter-spacing:0.02em; color:#6B6560">(Solution 02)</span></p>
-      <h3 style="margin:0 0 18px; font-family:'Geist', sans-serif; letter-spacing:-0.005em; font-weight:600; font-size:20px; line-height:1.25"><div>Two kinds of work, two kinds of flow</div></h3>
-      <p style="margin:0 0 24px; font-size:16.5px; line-height:1.75; color:#141414">Forcing one flow on both kinds of work would have broken one of them: intake is sequential, review is not.</p>
-      <div class="breakout" style="display:grid; grid-template-columns:1fr; gap:16px">
-        <div style="position:relative; aspect-ratio:16/9; overflow:hidden"><iframe data-walkthrough="3" data-stage="1920,1080" data-scale-to-fit="1920" src="./lcs-walkthrough.html" title="Lead Conversion Specialist step flow" scrolling="no" style="position:absolute; left:0; top:0; width:1920px; height:1080px; transform-origin:0 0; border:0; background:transparent; pointer-events:none"></iframe></div>
-        <div style="position:relative; aspect-ratio:16/9; overflow:hidden"><iframe data-walkthrough="4" data-stage="1920,1080" data-scale-to-fit="1920" src="./claim-lifecycle-walkthrough.html" title="Case Manager claim lifecycle" scrolling="no" style="position:absolute; left:0; top:0; width:1920px; height:1080px; transform-origin:0 0; border:0; background:transparent; pointer-events:none"></iframe></div>
-      </div>
-    </div>
-
-    <div data-reveal="" style="margin-bottom:120px">
-      <p style="margin:0 0 10px"><span style="display:inline-block; font-family:'Geist', sans-serif; font-weight:500; font-size:10px; letter-spacing:0.02em; color:#6B6560">(Solution 03)</span></p>
-      <h3 style="margin:0 0 18px; font-family:'Geist', sans-serif; letter-spacing:-0.005em; font-weight:600; font-size:20px; line-height:1.25">Status defines the action</h3>
-      <p style="margin:0 0 24px; font-size:16.5px; line-height:1.75; color:#141414">A reviewer’s real unit of work is the queue, not the row, so state had to read across a full screen at a glance, and progress had to survive interruption.</p>
-      <div class="breakout" style="position:relative; aspect-ratio:16/9; overflow:hidden"><iframe data-walkthrough="5" data-hide-eg="1" data-font-bump="5" data-grid-split="3" data-stage="1584,400" data-scale-to-fit="1180" src="./status-system.html" title="Status-driven document actions" scrolling="no" style="position:absolute; left:0; top:0; width:1180px; height:760px; transform-origin:0 0; border:0; background:transparent; pointer-events:none"></iframe></div>
-    </div>
-
-    <div data-reveal="">
-      <p style="margin:0 0 10px"><span style="display:inline-block; font-family:'Geist', sans-serif; font-weight:500; font-size:10px; letter-spacing:0.02em; color:#6B6560">(Solution 04)</span></p>
-      <h3 style="margin:0 0 18px; font-family:'Geist', sans-serif; letter-spacing:-0.005em; font-weight:600; font-size:20px; line-height:1.25">Make accountability an interaction, not a policy</h3>
-      <p style="margin:0 0 24px; font-size:16.5px; line-height:1.75; color:#141414">Accountability only sticks when someone chooses to put their name on it — so completion is a deliberate act, not an automatic flip, backed by an immutable record. Careless errors dropped measurably.</p>
-      <div class="breakout" style="position:relative; aspect-ratio:1240/760; overflow:visible"><iframe data-walkthrough="6" data-strip-gray="1" data-fix-ring="1" data-fit-inner="1240" data-auto-height="1" data-stage="1880,760" data-scale-to-fit="1880" src="./accountability-features.html" title="Accountability features" scrolling="no" style="position:absolute; left:0; top:0; width:1880px; height:760px; transform-origin:0 0; border:0; background:transparent; pointer-events:none"></iframe></div>
-    </div>
-  </section>
-
-  <section id="final" style="max-width:820px; margin:0 auto; padding:200px 32px 0" data-screen-label="Final design highlights">
-    <div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
-    <p data-reveal="" style="margin:0 0 16px"><span style="display:inline-block; font-size:12px; font-weight:300; letter-spacing:0.02em; color:#3E6FD9">(Shipped)</span></p>
-    <h2 data-reveal="" style="margin:0 0 56px; font-family:'Bodoni 72', 'Bodoni Moda', 'Bodoni MT', Didot, serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">Log in, land on your work, and only yours</h2>
-    <div data-reveal="" class="breakout" style="position:relative; aspect-ratio:1240/4722; overflow:hidden"><iframe data-walkthrough="1" data-scale-to-fit="1240" src="./roles-highlight-walkthrough.html" title="Role dashboards walkthrough" scrolling="no" style="position:absolute; left:0; top:0; width:2616px; height:2487px; transform-origin:0 0; border:0; background:transparent; pointer-events:none"></iframe></div>
-  </section><section id="impact" style="max-width:820px; margin:0 auto; padding:200px 32px 0" data-screen-label="Impact">
-    <div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
-      <p data-reveal="" style="margin:0 0 32px; font-family:'Geist', sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#3E6FD9">(Impact · Outcome)</p>
-      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(200px,100%), 1fr)); gap:16px">
-      <div data-reveal="" style="padding:6px 0; display:flex; flex-direction:column; gap:14px">
-        <span style="font-size:12px; font-weight:300; letter-spacing:0.08em; color:#6B6560">(data integrity)</span>
-        <p data-fit-metric="1" style="margin:0; font-family:'Geist', sans-serif; font-weight:500; font-size:clamp(40px,4.4vw,60px); line-height:1.05; overflow-wrap:break-word; color:#3E6FD9">Fewer errors</p>
-        <p style="margin:0; font-size:15px; line-height:1.55; color:#141414">accidental changes by the wrong teams ended once access followed roles</p>
-      </div>
-      <div data-reveal="" style="padding:6px 0 6px 28px; border-left:1px solid #E3DED6; display:flex; flex-direction:column; gap:14px">
-        <span style="font-size:12px; font-weight:300; letter-spacing:0.08em; color:#6B6560">(accountability)</span>
-        <p data-fit-metric="1" style="margin:0; font-family:'Geist', sans-serif; font-weight:500; font-size:clamp(40px,4.4vw,60px); line-height:1.05; overflow-wrap:break-word; color:#3E6FD9">Clear owners</p>
-        <p style="margin:0; font-size:15px; line-height:1.55; color:#141414">every task and review gained a named, traceable owner: less confusion, less rework</p>
-      </div>
-      </div>
-  </section><section id="reflection" style="max-width:820px; margin:0 auto; padding:200px 32px 200px" data-screen-label="Reflection">
-    <div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
-    <p data-reveal="" style="margin:0 0 16px; font-family:'Geist', sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#3E6FD9">(Reflection)</p>
-    <p data-reveal="" style="margin:0; font-family:'Geist', sans-serif; font-weight:400; font-size:16px; line-height:1.75; max-width:70ch; color:#141414">The fixes that mattered most were small: organizing tasks in the order people do them, and asking for one deliberate confirmation. Turning a messy free-for-all into a smooth, owned process was the win that counted.</p>
-  </section>
+<section id="overview" class="cm-hero" style="max-width:820px; margin:0 auto; padding:160px 32px 0; container-type:inline-size" data-screen-label="Hero">
+<div class="hero-row">
+<p data-reveal="" style="margin:0; font-size:12px; font-weight:300; letter-spacing:0.02em; color:#6B6560">03 &mdash; Internal CRM &middot; Case study</p>
+<h1 data-reveal="" class="cm-h1">One Case, One Owner</h1>
+<p data-reveal="" class="cm-sub">Role-based dashboards, status ownership, and guided workflows in the same CRM</p>
+</div>
+<div data-reveal="" style="height:3px; width:64px; background:#2F7E68; margin:44px 0 0"></div>
+<p data-reveal="" class="cm-p" style="margin:40px 0 0; max-width:40em">Anyone could edit anything, so work was silently undone. I built four role dashboards where status decides who owns a claim.</p>
+<p data-reveal="" class="cm-fine" style="margin:20px 0 0; max-width:40em">The screens shown here are recreated, sanitized versions with sample data. The CRM was built on Salesforce.</p>
+<div data-reveal="" style="height:1px; background:#E3DED6; margin:56px 0 32px"></div>
+<div class="meta-grid" style="display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:32px 40px">
+<div><p style="margin:0 0 8px; font-size:13px; color:#6B6560">(Product)</p><p style="margin:0; font-size:16px; color:#141414">Internal CRM</p></div>
+<div><p style="margin:0 0 8px; font-size:13px; color:#6B6560">(Platform)</p><p style="margin:0; font-size:16px; color:#141414">Salesforce</p></div>
+<div><p style="margin:0 0 8px; font-size:13px; color:#6B6560">(My role)</p><p style="margin:0; font-size:16px; color:#141414">Led the role redesign</p></div>
+</div>
+</section>
+<section id="context" class="cm-sec" data-screen-label="Context">
+<div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
+<p data-reveal="" class="cm-lab">(Context)</p>
+<h2 data-reveal="" class="cm-h2">Several roles move one claim through one CRM</h2>
+<p data-reveal="" class="cm-p">Veteran Portal&rsquo;s ops team processes veteran claims in this Salesforce CRM, where several roles move one claim. I led the redesign.</p>
+<div data-reveal="" style="margin-top:44px; border-top:1px solid #141414"><div class="lbl-row" style="padding:18px 0; border-bottom:1px solid #E3DED6"><p class="cm-rl">(My part)</p><p class="cm-rv">Role model &middot; Permission logic &middot; Status pipeline &middot; Role workflows and UI</p></div><div class="lbl-row" style="padding:18px 0; border-bottom:1px solid #E3DED6"><p class="cm-rl">(Partnered with)</p><p class="cm-rv" style="color:#6B6560">Engineering and the PM</p></div><div class="lbl-row" style="padding:18px 0 0"><p class="cm-rl">(Final say)</p><p class="cm-rv" style="color:#6B6560">Ops leadership on role definitions</p></div></div>
+</section>
+<section id="problem" class="cm-sec" data-screen-label="Problem">
+<div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
+<p data-reveal="" class="cm-lab">(Problem)</p>
+<h2 data-reveal="" class="cm-h2">Anyone could edit anything, so nothing had an owner</h2>
+<p data-reveal="" class="cm-p">Any role could change a veteran&rsquo;s information or an uploaded file at any time; the owner found out afterwards and redid the work.</p>
+<div class="breakout cm-figgap"><figure data-reveal="" class="cm-fig"><div class="cm-body"><div class="p3-wrap"><div class="p3-prob"><div class="p3-pcol"><div class="p3-pi"><div class="p3-pi-l"><span class="p3-role" style="--c:#8A6A2F;--b:#F3EBDC">Lead conversion specialist</span><span class="p3-edit">edit</span></div><i class="p3-ar2"></i></div><div class="p3-pi"><div class="p3-pi-l"><span class="p3-role" style="--c:#3F6E96;--b:#E3ECF3">Case manager</span><span class="p3-edit">edit</span></div><i class="p3-ar2"></i></div></div><img src="p3-problem.png" alt="Old system claim page that any role could edit" style="display:block; width:100%; height:auto; border:1px solid #D6D0C6"><div class="p3-pcol"><div class="p3-pi p3-pir"><i class="p3-ar2"></i><div class="p3-pi-l"><span class="p3-role" style="--c:#A24D72;--b:#F3E3EA">Underwriter</span><span class="p3-edit">edit</span></div></div><div class="p3-pi p3-pir"><i class="p3-ar2"></i><div class="p3-pi-l"><span class="p3-role" style="--c:#7A5D90;--b:#EBE4EF">Case review specialist</span><span class="p3-edit">edit</span></div></div></div></div><div class="p3-claim p3-claim-bad" style="margin-top:34px"><div><p class="p3-k">One claim</p><p class="p3-v">Finished work could be silently undone.</p></div><span class="p3-owner-none">Owner: none</span></div></div></div></figure></div>
+</section>
+<section id="discovery" class="cm-sec" data-screen-label="Discovery">
+<div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
+<p data-reveal="" class="cm-lab">(Discovery)</p>
+<h2 data-reveal="" class="cm-h2">Who works in the CRM, and how</h2>
+<div data-reveal="" class="cm-subhead"><p class="cm-wp">(Roles)</p><h3 class="cm-h3">Only four roles actually work in the CRM</h3></div>
+<p data-reveal="" class="cm-p">I interviewed the ops team lead for every role. The rest work on other platforms, which narrowed the problem before any design.</p>
+<div class="cm-figgap"><figure data-reveal="" class="cm-fig"><div class="cm-body"><div class="p3-wrap p3-roles"><div class="p3-panel p3-in"><p class="p3-k">Inside the CRM</p><div class="p3-chipgrid"><span class="p3-role" style="--c:#8A6A2F;--b:#F3EBDC">Lead conversion specialist</span><span class="p3-role" style="--c:#3F6E96;--b:#E3ECF3">Case manager</span><span class="p3-role" style="--c:#A24D72;--b:#F3E3EA">Underwriter</span><span class="p3-role" style="--c:#7A5D90;--b:#EBE4EF">Case review specialist</span></div></div><div class="p3-panel p3-out"><p class="p3-k">Outside &middot; other roles on third-party platforms</p><div class="p3-chipcol"><span class="p3-gray">Network coordinator</span><span class="p3-gray">Mail clerk</span><span class="p3-gray">Accounting</span></div></div></div></div></figure></div>
+<div data-reveal="" class="cm-subhead"><p class="cm-wp">(Workflows)</p><h3 class="cm-h3">One system held two opposite workflows</h3></div>
+<p data-reveal="" class="cm-p">Walking each role through a claim overturned the idea of one workflow: leads move one way, claims relay with kickbacks.</p>
+<div class="breakout cm-figgap"><figure data-reveal="" class="cm-fig"><div class="cm-body"><div class="cm-scroll"><div class="p3-minw" style="padding:26px 24px 22px"><svg role="img" aria-label="Two workflows. The lead flow runs one way: new lead, complete info, upload files, convert to claim, then the lead conversion specialist exits. The claim flow is an ordered relay from case manager to underwriter, case manager, case review specialist, case manager and mail to VA, with three kickbacks that send the claim backward." viewBox="0 0 1000 430" style="display:block; width:100%; height:auto"><text x="0" y="20" fill="#141414" style="font-size:12px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase">Lead flow: one way</text><rect x="0" y="36" width="170" height="52" rx="10" fill="#F3EBDC" stroke="#8A6A2F" stroke-width="1.8"/><text x="85.0" y="67.0" text-anchor="middle" fill="#141414" style="font-size:15.5px;font-weight:500">New lead</text><path d="M170 62 L203 62" fill="none" stroke="#8A6A2F" stroke-width="2.5"/><polygon points="205,62 195,56 195,68" fill="#8A6A2F"/><rect x="205" y="36" width="170" height="52" rx="10" fill="#F3EBDC" stroke="#8A6A2F" stroke-width="1.8"/><text x="290.0" y="67.0" text-anchor="middle" fill="#141414" style="font-size:15.5px;font-weight:500">Complete info</text><path d="M375 62 L408 62" fill="none" stroke="#8A6A2F" stroke-width="2.5"/><polygon points="410,62 400,56 400,68" fill="#8A6A2F"/><rect x="410" y="36" width="170" height="52" rx="10" fill="#F3EBDC" stroke="#8A6A2F" stroke-width="1.8"/><text x="495.0" y="67.0" text-anchor="middle" fill="#141414" style="font-size:15.5px;font-weight:500">Upload files</text><path d="M580 62 L613 62" fill="none" stroke="#8A6A2F" stroke-width="2.5"/><polygon points="615,62 605,56 605,68" fill="#8A6A2F"/><rect x="615" y="36" width="170" height="52" rx="10" fill="#F3EBDC" stroke="#8A6A2F" stroke-width="1.8"/><text x="700.0" y="67.0" text-anchor="middle" fill="#141414" style="font-size:15.5px;font-weight:500">Convert to claim</text><path d="M785 62 L818 62" fill="none" stroke="#8A6A2F" stroke-width="2.5"/><polygon points="820,62 810,56 810,68" fill="#8A6A2F"/><rect x="820" y="36" width="180" height="52" rx="10" fill="#F4F1EB" stroke="#B9B3A9" stroke-width="1.8" stroke-dasharray="6 5"/><text x="910.0" y="67.0" text-anchor="middle" fill="#6B6560" style="font-size:15.5px;font-weight:500">LCS exits</text><line x1="0" y1="124" x2="1000" y2="124" stroke="#E3DED6" stroke-width="2"/><text x="0" y="156" fill="#141414" style="font-size:12px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase">Claim flow: ordered relay, with kickbacks</text><rect x="0" y="232" width="146" height="84" rx="10" fill="#E3ECF3" stroke="#3F6E96" stroke-width="1.8"/><text x="73.0" y="269.5" text-anchor="middle" fill="#3F6E96" style="font-size:15.5px;font-weight:600">Case manager</text><text x="73.0" y="288.5" text-anchor="middle" fill="#141414" style="font-size:15.5px;font-weight:400">Initial review</text><rect x="170" y="232" width="146" height="84" rx="10" fill="#F3E3EA" stroke="#A24D72" stroke-width="1.8"/><text x="243.0" y="269.5" text-anchor="middle" fill="#A24D72" style="font-size:15.5px;font-weight:600">Underwriter</text><text x="243.0" y="288.5" text-anchor="middle" fill="#141414" style="font-size:15.5px;font-weight:400">Underwriter review</text><rect x="340" y="232" width="146" height="84" rx="10" fill="#E3ECF3" stroke="#3F6E96" stroke-width="1.8"/><text x="413.0" y="260.0" text-anchor="middle" fill="#3F6E96" style="font-size:15.5px;font-weight:600">Case manager</text><text x="413.0" y="279.0" text-anchor="middle" fill="#141414" style="font-size:15.5px;font-weight:400">Claim call,</text><text x="413.0" y="298.0" text-anchor="middle" fill="#141414" style="font-size:15.5px;font-weight:400">exam prep</text><rect x="510" y="232" width="146" height="84" rx="10" fill="#EBE4EF" stroke="#7A5D90" stroke-width="1.8"/><text x="583.0" y="269.5" text-anchor="middle" fill="#7A5D90" style="font-size:15.5px;font-weight:600">Case review</text><text x="583.0" y="288.5" text-anchor="middle" fill="#7A5D90" style="font-size:15.5px;font-weight:600">specialist</text><rect x="680" y="232" width="146" height="84" rx="10" fill="#E3ECF3" stroke="#3F6E96" stroke-width="1.8"/><text x="753.0" y="269.5" text-anchor="middle" fill="#3F6E96" style="font-size:15.5px;font-weight:600">Case manager</text><text x="753.0" y="288.5" text-anchor="middle" fill="#141414" style="font-size:15.5px;font-weight:400">Veteran signature</text><rect x="850" y="232" width="150" height="84" rx="10" fill="#F4F1EB" stroke="#B9B3A9" stroke-width="1.8"/><text x="925.0" y="279.0" text-anchor="middle" fill="#6B6560" style="font-size:15.5px;font-weight:500">Mail to VA</text><path d="M146 274 L168 274" fill="none" stroke="#141414" stroke-width="2.2"/><polygon points="170,274 160,268 160,280" fill="#141414"/><path d="M316 274 L338 274" fill="none" stroke="#141414" stroke-width="2.2"/><polygon points="340,274 330,268 330,280" fill="#141414"/><path d="M486 274 L508 274" fill="none" stroke="#141414" stroke-width="2.2"/><polygon points="510,274 500,268 500,280" fill="#141414"/><path d="M656 274 L678 274" fill="none" stroke="#141414" stroke-width="2.2"/><polygon points="680,274 670,268 670,280" fill="#141414"/><path d="M826 274 L848 274" fill="none" stroke="#141414" stroke-width="2.2"/><polygon points="850,274 840,268 840,280" fill="#141414"/><path d="M243 234 L243 202 L73 202 L73 238" fill="none" stroke="#B23A2B" stroke-width="2.4" stroke-dasharray="8 6"/><polygon points="73,240 67,227 79,227" fill="#B23A2B"/><path d="M583 234 L583 202 L413 202 L413 238" fill="none" stroke="#B23A2B" stroke-width="2.4" stroke-dasharray="8 6"/><polygon points="413,240 407,227 419,227" fill="#B23A2B"/><path d="M583 314 L583 360 L243 360 L243 318" fill="none" stroke="#B23A2B" stroke-width="2.4" stroke-dasharray="8 6"/><polygon points="243,316 237,329 249,329" fill="#B23A2B"/><text x="158" y="190" text-anchor="middle" fill="#B23A2B" style="font-size:12px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase">Kickback</text><text x="498" y="190" text-anchor="middle" fill="#B23A2B" style="font-size:12px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase">Kickback</text><text x="413" y="386" text-anchor="middle" fill="#B23A2B" style="font-size:12px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase">Kickback</text><text x="1000" y="386" text-anchor="end" fill="#6B6560" style="font-size:14px;font-weight:500">Step 3 in between: network coordinator</text></svg></div></div><p class="cm-hint" style="padding:0 24px 16px">Swipe sideways to see the full diagram.</p></div></figure></div>
+</section>
+<section id="options" class="cm-sec" data-screen-label="Options">
+<div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
+<p data-reveal="" class="cm-lab">(Options)</p>
+<h2 data-reveal="" class="cm-h2">Permissions first, then a choice of interface</h2>
+<div data-reveal="" class="cm-subhead"><p class="cm-wp">(Foundation)</p><h3 class="cm-h3">Permissions have to be enforced in the backend</h3></div>
+<p data-reveal="" class="cm-p">Every action re-checks role, claim and module; hiding a button is not a permission.</p>
+<div class="cm-figgap"><figure data-reveal="" class="cm-fig"><div class="cm-body"><div class="p3-wrap"><div class="p3-found"><div class="p3-fl p3-f1">Four roles</div><div class="p3-fr p3-f1r"><span class="p3-lead-box">Team leads: superset of role rights, all logged</span></div><div class="p3-fl p3-f2">Interface: buttons and fields<br><span>(open to different designs)</span></div><div class="p3-fr p3-f2r">Hiding a button is not a permission</div><div class="p3-fl p3-f3">Backend: every action and API call re-checks<br><span>role &times; claim &times; module</span></div><div class="p3-fr p3-f3r">The foundation: not optional</div></div></div></div></figure></div>
+<div data-reveal="" class="cm-subhead"><p class="cm-wp">(Alternatives)</p><h3 class="cm-h3">Both alternatives came with a serious catch</h3></div>
+<div class="cm-figgap"><figure data-reveal="" class="cm-fig"><div class="cm-body"><div class="p3-wrap"><div class="p3-optgrid"><div class="p3-opt"><p class="p3-k">1 &middot; One page, dynamic permissions</p><img src="p3-option-dynamic.png" alt="Wireframe of a claim with fields marked editable or locked, with a permission rule by role and stage" style="display:block; width:100%; height:auto; margin:0 0 14px"><p class="p3-good">Field-level precision</p><p class="p3-catch"><span>Catch</span>Highest front-end complexity</p></div><div class="p3-opt"><p class="p3-k">2 &middot; A worklist for everyone</p><img src="p3-option-worklist.png" alt="Wireframe of a task queue that opens a claim page whose permissions are still unsolved" style="display:block; width:100%; height:auto; margin:0 0 14px"><p class="p3-good">Whose queue = who owns it</p><p class="p3-catch"><span>Catch</span>Needs a routing system; incomplete alone</p></div></div></div></div></figure></div>
+<div data-reveal="" class="cm-subhead"><p class="cm-wp">(Decision)</p><h3 class="cm-h3">Dashboards plus status fit how claims move</h3></div>
+<p data-reveal="" class="cm-p">Dynamic permissions serve several people editing one claim at once, which never happens, so status transfers both the task and the edit rights.</p>
+<div class="cm-figgap"><figure data-reveal="" class="cm-fig"><div class="cm-body"><div class="p3-wrap"><div class="p3-cols3"><div class="p3-cc"><p class="p3-ct"><span class="p3-mk p3-no">&#10005;</span>Dynamic page</p><p class="p3-good">Built for co-editing</p><p class="p3-gnote">Costliest front end</p></div><div class="p3-cc"><p class="p3-ct"><span class="p3-mk p3-no">&#10005;</span>Worklist</p><p class="p3-good">Clear queue ownership</p><p class="p3-gnote">Incomplete alone</p></div><div class="p3-cc p3-win"><p class="p3-ct"><span class="p3-mk p3-ok">&#10003;</span>Dashboards + status</p><p class="p3-good">Built for relay</p><p class="p3-gnote">One owner per status</p></div></div><p class="cm-ftq cm-bar" style="margin:34px 0 18px; font-family:'Playfair Display',Georgia,serif; font-style:italic; color:#141414">Real claims are a relay, never simultaneous editing</p><div class="p3-relay"><span class="p3-hold p3-on"><span class="p3-role" style="--c:#3F6E96;--b:#E3ECF3;--b:transparent">Case manager</span></span><span class="p3-hold"><span class="p3-role" style="--c:#A24D72;--b:#F3E3EA;--b:transparent">Underwriter</span></span><span class="p3-hold"><span class="p3-role" style="--c:#3F6E96;--b:#E3ECF3;--b:transparent">Case manager</span></span><span class="p3-hold"><span class="p3-role" style="--c:#7A5D90;--b:#EBE4EF;--b:transparent">Case review specialist</span></span></div><p class="p3-k" style="margin:14px 0 0">One working party at a time &rarr;</p></div></div></figure></div>
+</section>
+<section id="model" class="cm-sec" data-screen-label="Model">
+<div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
+<p data-reveal="" class="cm-lab">(Model)</p>
+<h2 data-reveal="" class="cm-h2">Status carries the task and the edit rights</h2>
+<div data-reveal="" class="cm-subhead"><p class="cm-wp">(Status chain)</p><h3 class="cm-h3">Every CRM status has exactly one owner</h3></div>
+<p data-reveal="" class="cm-p">Leads move through five statuses, all owned by the lead conversion specialist. Claims move through sixteen; from status 9 other teams take over.</p>
+<div class="breakout cm-figgap"><figure data-reveal="" class="cm-fig"><div class="cm-body"><div class="p3-wrap"><p class="p3-k" style="color:#8A6A2F">Lead &middot; LCS owns all 5</p><div class="p3-leadrow"><span class="p3-ls">New</span><i class="p3-ar">&rarr;</i><span class="p3-ls">Working</span><i class="p3-ar">&rarr;</i><span class="p3-ls">Nurturing</span><i class="p3-ar">&rarr;</i><span class="p3-ls">Acknowledged</span><i class="p3-ar">&rarr;</i><span class="p3-ls">Converted</span></div><div class="p3-lblrow"><p class="p3-k">Claim 1&ndash;8 &middot; worked in the CRM, except 3</p><p class="p3-small">NC = network coordinator, a supporting role</p></div><div class="p3-stgrid"><div class="p3-st" style="--c:#3F6E96;--b:#E3ECF3"><b>1</b><span>Initial Review</span><em style="background:#3F6E96;color:#FAF7F2">CM</em></div><div class="p3-st" style="--c:#A24D72;--b:#F3E3EA"><b>2</b><span>Underwriter Review</span><em style="background:#A24D72;color:#FAF7F2">UW</em></div><div class="p3-st p3-dim"><b>3</b><span>Pre-Examiner QC</span><em>NC</em></div><div class="p3-st" style="--c:#3F6E96;--b:#E3ECF3"><b>4</b><span>Claim Review Call</span><em style="background:#3F6E96;color:#FAF7F2">CM</em></div><div class="p3-st" style="--c:#3F6E96;--b:#E3ECF3"><b>5</b><span>Ready for Examiner Eval</span><em style="background:#3F6E96;color:#FAF7F2">CM</em></div><div class="p3-st" style="--c:#7A5D90;--b:#EBE4EF"><b>6</b><span>Ready for Case Review</span><em style="background:#7A5D90;color:#FAF7F2">CRS</em></div><div class="p3-st" style="--c:#3F6E96;--b:#E3ECF3"><b>7</b><span>Packet Ready for Veteran Review</span><em style="background:#3F6E96;color:#FAF7F2">CM</em></div><div class="p3-st" style="--c:#3F6E96;--b:#E3ECF3"><b>8</b><span>Packet Pending Signature</span><em style="background:#3F6E96;color:#FAF7F2">CM</em></div></div><p class="p3-k" style="margin:26px 0 12px">Claim 9&ndash;16 &middot; other teams and platforms</p><div class="p3-stgrid"><div class="p3-st p3-dim"><b>9</b><span>Mail Claim to VA</span><em>Ops</em></div><div class="p3-st p3-dim"><b>10</b><span>File Sent to VA</span><em>VA</em></div><div class="p3-st p3-dim"><b>11</b><span>Ready for Invoice</span><em class="p3-ph"></em></div><div class="p3-st p3-dim"><b>12</b><span>Closed, Paid in Full</span><em class="p3-ph"></em></div><div class="p3-st p3-dim"><b>13</b><span>Charged Off</span><em class="p3-ph"></em></div><div class="p3-st p3-dim"><b>14</b><span>Closed, Account Settled</span><em class="p3-ph"></em></div><div class="p3-st p3-dim"><b>15</b><span>Sent to Collections</span><em class="p3-ph"></em></div><div class="p3-st p3-dim"><b>16</b><span>Marked as RECON</span><em class="p3-ph"></em></div></div><p class="p3-small" style="margin:20px 0 0">Gray (3, 9&ndash;16) &middot; other teams and platforms: the CRM shows status only</p></div></div></figure></div>
+<div data-reveal="" class="cm-subhead"><p class="cm-wp">(Rights)</p><h3 class="cm-h3">The owner acts; team leads can step in</h3></div>
+<p data-reveal="" class="cm-p">All four roles can see any claim; only the current owner edits and hands off. Team leads can step in, reassign, and choose kickback recipients.</p>
+<div class="cm-figgap"><figure data-reveal="" class="cm-fig"><div class="cm-body"><div class="p3-wrap"><div class="p3-leads"><p class="p3-k" style="color:#2F7E68;margin:0">Team leads &middot; every stage</p><p class="p3-leadtxt">See &middot; Edit &middot; Hand off &middot; Reassign owner &middot; all logged</p></div><div class="p3-matrix"><div></div><div class="p3-mh">LCS</div><div class="p3-mh p3-cmcol">CM</div><div class="p3-mh">UW</div><div class="p3-mh">CRS</div><div class="p3-ml"><p class="p3-k" style="margin:0 0 4px">See</p><p class="p3-mt">All four roles</p></div><div class="p3-mc"><span class="p3-dot p3-don"></span></div><div class="p3-mc p3-cmcol"><span class="p3-dot p3-don"></span></div><div class="p3-mc"><span class="p3-dot p3-don"></span></div><div class="p3-mc"><span class="p3-dot p3-don"></span></div><div class="p3-ml"><p class="p3-k" style="margin:0 0 4px">Edit</p><p class="p3-mt">Current owner only</p></div><div class="p3-mc"><span class="p3-dot"></span></div><div class="p3-mc p3-cmcol"><span class="p3-dot p3-don"></span></div><div class="p3-mc"><span class="p3-dot"></span></div><div class="p3-mc"><span class="p3-dot"></span></div><div class="p3-ml"><p class="p3-k" style="margin:0 0 4px">Hand off</p><p class="p3-mt">Current owner only</p></div><div class="p3-mc"><span class="p3-dot"></span></div><div class="p3-mc p3-cmcol"><span class="p3-dot p3-don"></span></div><div class="p3-mc"><span class="p3-dot"></span></div><div class="p3-mc"><span class="p3-dot"></span></div></div><p class="p3-small" style="margin:18px 0 0">Example: the case manager owns the claim.</p></div></div></figure></div>
+<div class="breakout cm-figgap"><figure data-reveal="" class="cm-fig"><div class="cm-body"><div style="padding:22px 22px 0"><p class="cm-tag" style="margin:0">High-fidelity mockup &middot; Work screens by role</p></div><div class="p3-scr"><div style="padding:22px"><p class="cm-ft" style="margin:0 0 6px; font-family:'Playfair Display',Georgia,serif; font-weight:500; color:#141414">Lead conversion specialist</p><p class="p3-sub">Works the lead</p><img src="p3-work-lcs.png" alt="Recreated lead conversion specialist screen working a lead at Nurturing, with documents and Mark as Complete, sample data" style="display:block; width:100%; height:auto; border:1px solid #D6D0C6"></div><div style="padding:22px"><p class="cm-ft" style="margin:0 0 6px; font-family:'Playfair Display',Georgia,serif; font-weight:500; color:#141414">Case manager</p><p class="p3-sub">View only</p><img src="p3-work-cm.png" alt="Recreated case manager screen for a claim at Underwriter Review with no Edit button, sample data" style="display:block; width:100%; height:auto; border:1px solid #D6D0C6"></div><div style="padding:22px"><p class="cm-ft" style="margin:0 0 6px; font-family:'Playfair Display',Georgia,serif; font-weight:500; color:#141414">Underwriter</p><p class="p3-sub">Owns this stage, can edit</p><img src="p3-work-uw.png" alt="Recreated underwriter screen for the same claim with an Edit button, sample data" style="display:block; width:100%; height:auto; border:1px solid #D6D0C6"></div><div style="padding:22px"><p class="cm-ft" style="margin:0 0 6px; font-family:'Playfair Display',Georgia,serif; font-weight:500; color:#141414">Case review specialist</p><p class="p3-sub">View only</p><img src="p3-work-crs.png" alt="Recreated case review specialist screen for the same claim, view only, sample data" style="display:block; width:100%; height:auto; border:1px solid #D6D0C6"></div></div></div><p class="cm-note">Four work screens (recreated, sample data). The last three open one claim at Underwriter Review.</p></figure></div>
+<div class="breakout cm-figgap"><figure data-reveal="" class="cm-fig"><div class="cm-body"><div style="padding:18px"><p class="cm-tag" style="margin:0 0 14px">High-fidelity mockup &middot; Kickback dialog</p><img src="p3-kickback-dialog.png" alt="Recreated Kick back disability dialog on an underwriter disability page, with a required reason field, sample data" style="display:block; width:100%; height:auto"></div></div><p class="cm-note">The kickback dialog (recreated, sample data).</p></figure></div>
+</section>
+<section id="handoffs" class="cm-sec" data-screen-label="Handoffs">
+<div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
+<p data-reveal="" class="cm-lab">(Handoffs)</p>
+<h2 data-reveal="" class="cm-h2">Ownership holds at the edges</h2>
+<div data-reveal="" class="cm-subhead"><p class="cm-wp">(Boundary case)</p><h3 class="cm-h3">After conversion, new files reach the owner</h3></div>
+<p data-reveal="" class="cm-p">Before, files the lead specialist uploaded after conversion gave the case manager no signal. Now the portal contact switches to the case manager.</p>
+<div class="breakout cm-figgap"><figure data-reveal="" class="cm-fig"><div class="cm-body"><div class="p3-wrap"><p class="p3-k p3-kb" style="margin:0 0 12px">Before</p><div class="p3-brow"><div class="p3-bs "><span class="p3-bn">1</span><p class="p3-bw">Case manager</p><p class="p3-bt">Lead converted; CM owns claim</p></div><div class="p3-bs "><span class="p3-bn">2</span><p class="p3-bw">Veteran</p><p class="p3-bt">Veteran sends new files</p></div><div class="p3-bs p3-warn"><span class="p3-bn">3</span><p class="p3-bw">Lead conversion specialist</p><p class="p3-bt">LCS uploads them</p></div><div class="p3-bs p3-warn"><span class="p3-bn">4</span><p class="p3-bw">Case manager</p><p class="p3-bt">CM sees no signal</p></div></div><div style="height:30px"></div><p class="p3-k p3-ka" style="margin:0 0 12px">After</p><div class="p3-brow"><div class="p3-bs "><span class="p3-bn">1</span><p class="p3-bw">Case manager</p><p class="p3-bt">Portal contact switches to CM</p></div><div class="p3-bs "><span class="p3-bn">2</span><p class="p3-bw">Veteran</p><p class="p3-bt">Veteran sends files to the CM</p></div><div class="p3-bs p3-fill"><span class="p3-bn">3</span><p class="p3-bw">The claim</p><p class="p3-bt">They land on the claim</p></div><div class="p3-bs "><span class="p3-bn">4</span><p class="p3-bt">Owner notified</p><img src="p3-owner-notified.png" alt="Notification: New document uploaded, Sleep Study Report on a claim" style="display:block; width:100%; height:auto; margin-top:10px"></div></div><div style="height:30px"></div><p class="p3-k " style="margin:0 0 12px">Edge case</p><div class="p3-brow"><div class="p3-bs p3-soft"><span class="p3-bn">1</span><p class="p3-bt">If files reach the LCS</p></div><div class="p3-bs "><span class="p3-bn">2</span><p class="p3-bt">Look up the owner</p></div><div class="p3-bs "><span class="p3-bn">3</span><p class="p3-bt">Notify the owner</p></div><div class="p3-bs p3-warn"><span class="p3-bn">4</span><p class="p3-bt">No upload by LCS</p></div></div></div></div></figure></div>
+<div class="breakout cm-figgap"><figure data-reveal="" class="cm-fig"><div class="cm-body"><div style="padding:18px"><p class="cm-tag" style="margin:0 0 14px">High-fidelity mockup &middot; Notifications drawer</p><img src="p3-notifications.png" alt="Recreated Case Manager home with the Notifications drawer open, showing a New document uploaded notification for a Sleep Study Report, sample data" style="display:block; width:100%; height:auto"></div></div><p class="cm-note">The owner&rsquo;s notifications drawer (recreated, sample data).</p></figure></div>
+<div data-reveal="" class="cm-subhead"><p class="cm-wp">(Progress bar)</p><h3 class="cm-h3">The progress bar shows who may move it</h3></div>
+<p data-reveal="" class="cm-p">Only the current owner moves the bar. A kicked-back claim returns with the step flagged, and a single disability can bounce without moving the stage.</p>
+<div class="breakout cm-figgap"><figure data-reveal="" class="cm-fig"><div class="cm-body"><div class="p3-wrap"><p class="cm-tag" style="margin:0 0 14px">High-fidelity mockup &middot; Progress bar by role</p><div class="p3-pg"><p class="p3-k" style="margin:0 0 4px">Case manager</p><p class="p3-mt" style="margin:0 0 12px">Kicked back to step 1. Can send it again.</p><div style="position:relative"><img src="p3-progress-cm.png" alt="Case manager view after a kickback: Send to underwriting button, step 2 in red with a Kicked back label" style="display:block; width:100%; height:auto"><div style="position:absolute; left:70.6%; width:29%; top:1%; height:9.4%; border:3px solid #3E6FD9; pointer-events:none"></div></div></div><div style="height:26px"></div><div class="p3-pg"><p class="p3-k" style="margin:0 0 4px">Underwriter</p><p class="p3-mt" style="margin:0 0 12px">Sees the kickback. Cannot move it.</p><div style="position:relative"><img src="p3-progress-uw.png" alt="Underwriter view of the same alerts, no button" style="display:block; width:100%; height:auto"><div style="position:absolute; left:70.6%; width:29%; top:1%; height:9.4%; border:3px solid #3E6FD9; pointer-events:none"></div></div></div></div></div></figure></div>
+<div data-reveal="" class="cm-subhead"><p class="cm-wp">(Guidance)</p><h3 class="cm-h3">The claim page tells each role what to do next</h3></div>
+<p data-reveal="" class="cm-p">Each panel lists what must be true; the button unlocks only when every item is checked.</p>
+<div class="breakout cm-figgap"><figure data-reveal="" class="cm-fig"><div class="cm-body"><div style="padding:22px"><p class="cm-tag" style="margin:0 0 14px">High-fidelity mockup &middot; Guidance for Success panels</p><div class="p3-g3"><div><p class="cm-tag" style="margin:0 0 14px">Case manager</p><img src="p3-guide-cm.png" alt="Guidance for Success panel for the case manager at Initial Review, 4 of 5 complete, Mark as Complete disabled, sample data" style="display:block; width:100%; height:auto; border:1px solid #D6D0C6"></div><div><p class="cm-tag" style="margin:0 0 14px">Underwriter</p><img src="p3-guide-uw.png" alt="Guidance for Success panel for the underwriter at Underwriter Review, 1 of 3 complete, Mark as Complete disabled, sample data" style="display:block; width:100%; height:auto; border:1px solid #D6D0C6"></div><div><p class="cm-tag" style="margin:0 0 14px">Case review specialist</p><img src="p3-guide-crs.png" alt="Guidance for Success panel for the case review specialist at Ready for Case Review, 2 of 4 complete, Mark as Complete disabled, sample data" style="display:block; width:100%; height:auto; border:1px solid #D6D0C6"></div></div><div class="p3-steps"><span class="p3-sp"><b>1</b>Check each item</span><span class="p3-sp"><b>2</b>Mark as Complete</span><span class="p3-sp"><b>3</b>Name recorded</span><span class="p3-sp p3-spend"><b>4</b>Next owner has it</span></div></div></div><p class="cm-note">Guidance panels (recreated, sample data).</p></figure></div>
+<div class="breakout cm-figgap"><figure data-reveal="" class="cm-fig"><div class="cm-body"><div style="padding:18px"><p class="cm-tag" style="margin:0 0 14px">High-fidelity mockup &middot; Work page</p><img src="p3-mockup-workpage.png" alt="Mockup of the work page with ownership by status" style="display:block; width:100%; height:auto"></div></div></figure></div>
+<div data-reveal="" class="cm-subhead"><p class="cm-wp">(Records)</p><h3 class="cm-h3">Every action is recorded from two directions</h3></div>
+<p data-reveal="" class="cm-p">The activity log follows the person; system information follows the item.</p>
+<div class="breakout cm-figgap"><figure data-reveal="" class="cm-fig"><div class="cm-body"><div class="cm-pair p3-stack"><div style="padding:22px"><p class="cm-tag" style="margin:0 0 14px">High-fidelity mockup &middot; Activity log</p><p class="cm-ft" style="margin:0 0 12px; font-family:'Playfair Display',Georgia,serif; font-weight:500; color:#141414">What did this person do?</p><div class="p3-chips" style="margin-bottom:18px"><span class="p3-chip">Contacted veteran</span><span class="p3-chip">Edited information</span><span class="p3-chip">Uploaded file</span></div><img src="p3-activity-log.png" alt="Recreated Activity tab listing a DD-214 upload, a task and a record created, with times and people, sample data" style="display:block; width:100%; height:auto; border:1px solid #D6D0C6"></div><div style="padding:22px"><p class="cm-tag" style="margin:0 0 14px">High-fidelity mockup &middot; System information</p><p class="cm-ft" style="margin:0 0 12px; font-family:'Playfair Display',Georgia,serif; font-weight:500; color:#141414">What has this item been through?</p><div class="p3-chips" style="margin-bottom:18px"><span class="p3-chip">Created</span><span class="p3-chip">Uploaded</span><span class="p3-chip">Deleted</span><span class="p3-chip">when &middot; who</span></div><img src="p3-system-info.png" alt="Recreated System Information card showing created by, uploaded by and last modified by, with person and date, sample data" style="display:block; width:100%; height:auto; border:1px solid #D6D0C6"></div></div></div></figure></div>
+<div class="breakout cm-figgap"><figure data-reveal="" class="cm-fig"><div class="cm-body"><div style="padding:18px"><p class="cm-tag" style="margin:0 0 14px">High-fidelity mockup &middot; System information</p><img src="p3-mockup-system.png" alt="Mockup of the system information section" style="display:block; width:100%; height:auto"></div></div></figure></div>
+</section>
+<section id="impact" class="cm-sec" data-screen-label="Impact">
+<div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
+<p data-reveal="" class="cm-lab">(Impact)</p>
+<h2 data-reveal="" class="cm-h2">Satisfaction rose once both redesigns were live</h2>
+<p data-reveal="" class="cm-p">Employee satisfaction rose from <strong style="font-weight:600; color:#2F7E68">1.8</strong> to <strong style="font-weight:600; color:#2F7E68">3.1</strong> out of 5. The survey ran after both halves of the CRM redesign were live, the information architecture and this ownership model, so I don&rsquo;t credit it to this project alone.</p>
+<div data-reveal="" class="cm-subhead"><p class="cm-wp">(Business result)</p><h3 class="cm-h3">Other outcome metrics</h3></div>
+<p data-reveal="" class="cm-p"><em>Due to a confidentiality agreement, I can&rsquo;t share this here.</em></p>
+</section>
+<section id="reflection" class="cm-sec" data-screen-label="Reflection">
+<div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
+<p data-reveal="" class="cm-lab">(Reflection)</p>
+<h2 data-reveal="" class="cm-h2">Accountability is an interaction, not a policy</h2>
+<p data-reveal="" class="cm-p">The fixes that mattered were small on the surface: ordering tasks the way people really work, and one deliberate confirmation before a handoff. The complexity went into the status model and backend checks.</p>
+<p data-reveal="" class="cm-p">Explore thoroughly, but bet on real scenarios: the most refined option served co-editing that didn&rsquo;t exist.</p>
+<div data-reveal="" class="cm-solved" style="display:grid; grid-template-columns: 1fr 1fr; gap:40px; margin:34px 0 10px"><div class="cm-bar"><p style="margin:0; font-family:'Playfair Display',Georgia,serif; font-weight:500; line-height:1.15; color:#141414" class="cm-disp">Findable</p><p class="cm-tag" style="margin:12px 0 0; color:#2F7E68">One home</p></div><div class="cm-bar"><p style="margin:0; font-family:'Playfair Display',Georgia,serif; font-weight:500; line-height:1.15; color:#141414" class="cm-disp">Owned</p><p class="cm-tag" style="margin:12px 0 0; color:#2F7E68">One owner</p></div></div>
+<p data-reveal="" class="cm-p" style="margin-top:28px">Findable but editable by anyone means overwriting faster; owned but unfindable just locks up the chaos.</p>
+<p data-reveal="" style="margin:40px 0 0; font-family:'Playfair Display',Georgia,serif; font-weight:500; line-height:1.3; color:#141414" class="cm-lead cm-bar">&ldquo;Done&rdquo; became a <span style="color:#2F7E68">button with your name on it</span>.</p>
+</section>
 
   <section style="background:#FAF7F2; color:#141414; border-top:1px solid #E3DED6" data-screen-label="Next project" data-force-light="1">
     <div style="max-width:1240px; margin:0 auto; padding:120px 32px 120px">
@@ -407,9 +541,6 @@ class Component extends DCLogic {
     this._initTheme();
     this._fitMetrics();
     this._initToc();
-    this._initWalkthrough();
-    this._initLofiFrame();
-    this._initRename();
     if ((this.props.motion ?? true) === false) return;
     const els = Array.from(document.querySelectorAll('[data-reveal]'));
     this._check = () => {
@@ -834,7 +965,7 @@ class Component extends DCLogic {
     check();
   }
   _initToc() {
-    const ids = ['overview', 'context', 'problem', 'strategy', 'process', 'final', 'impact', 'reflection'];
+    const ids = ['overview', 'context', 'problem', 'discovery', 'options', 'model', 'handoffs', 'impact', 'reflection'];
     const links = Array.from(document.querySelectorAll('[data-toc]'));
     if (!links.length) return;
     const paint = () => {

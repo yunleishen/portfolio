@@ -12,7 +12,7 @@
 <script src="./image-slot.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&amp;family=Geist:wght@300;400;500;600&amp;family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;1,400;1,600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&amp;family=Geist:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,600&amp;display=swap" rel="stylesheet">
 <style>
 html { scroll-behavior: smooth; }
 body { margin: 0; background: #FAF7F2; -webkit-font-smoothing: antialiased; }
@@ -333,16 +333,12 @@ a:hover { color: #1E3A5F; }
 .dk [style*="padding:16px 18px;border-radius:12px"]{padding:12px 12px !important;font-size:14px !important}
 .dk .cols[style*="1.25fr"] img{max-width:100%;height:auto !important;max-height:440px;width:auto !important}
 .dk{overflow-x:clip}
-.dk .dk-quotes{gap:18px !important;padding:0 6px}
 .dk .dk-pipe > div > div:first-child{font-size:14px !important;padding:9px 8px !important}
 .dk .dk-pipe > div:nth-child(even){min-width:6px !important}
 .dk .dk-stats{gap:18px !important}
 .dk .dk-stats > div > div:first-child{white-space:nowrap;font-size:20px !important}
-.dk .dk-quotes{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:44px 28px !important;margin-top:48px !important;align-items:stretch !important;padding:0 8px}
-.dk .dk-quotes > div{display:flex;flex-direction:column}
-.dk .dk-quotes > div > .cap{margin-top:auto !important;padding-top:18px}
-.dk .dk-quotes p{font-size:16px !important}
 
+@media (max-width:760px){ .dk .dk-quotes{grid-template-columns:1fr !important} }
 .dk-probs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px}
 .dk-prob{border-top:1px solid #141414;padding:14px 0 0;display:flex;flex-direction:column;gap:12px}
 .dk-prob-n{font-family:'Geist',sans-serif;font-weight:400;font-size:12px;letter-spacing:0.02em;color:#1E3A5F}
@@ -367,7 +363,7 @@ a:hover { color: #1E3A5F; }
   <aside class="site-rail" style="position:fixed; top:0; left:0; bottom:0; width:224px; box-sizing:border-box; z-index:50; background:#FAF7F2; border-right:1px solid #E3DED6; padding:36px 32px; display:flex; flex-direction:column; justify-content:space-between">
     <div>
       
-      <a href="index.html" style="display:inline-flex; align-items:center; gap:8px; color:#141414; text-decoration:none; font-size:13px; font-weight:400" style-hover="color:#1E3A5F; text-decoration:underline; text-underline-offset:6px; text-decoration-thickness:1.5px">← (Home)</a>
+      <a href="home.html" style="display:inline-flex; align-items:center; gap:8px; color:#141414; text-decoration:none; font-size:13px; font-weight:400" style-hover="color:#1E3A5F; text-decoration:underline; text-underline-offset:6px; text-decoration-thickness:1.5px">← (Home)</a>
       <div class="rail-links" style="display:flex; flex-direction:column; align-items:flex-start; gap:2px; margin-top:44px">
         <a data-toc="overview" href="#overview" style="display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span style="font-size:11px; letter-spacing:0">⁽¹⁾</span>Overview</a>
         <a data-toc="context" href="#context" style="display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span style="font-size:11px; letter-spacing:0">⁽²⁾</span>Context</a>
@@ -391,7 +387,7 @@ a:hover { color: #1E3A5F; }
 
     <div class="hero-row">
       <p data-reveal="" style="margin:0; font-size:12px; font-weight:300; letter-spacing:0.02em; color:#6B6560">01 &mdash; Veteran Portal &middot; 2025&ndash;26</p>
-      <h1 data-reveal="" style="margin:0; font-family:'Bodoni 72', 'Bodoni Moda', 'Bodoni MT', Didot, serif; font-weight:600; font-size:clamp(20px, 7.6cqw, 64px); white-space:nowrap; line-height:1.1; letter-spacing:-0.02em; color:#141414">The End of the Paper Trail</h1>
+      <h1 data-reveal="" style="margin:0; font-family:'Playfair Display', Georgia, serif; font-weight:600; font-size:clamp(20px, 7.6cqw, 64px); white-space:nowrap; line-height:1.1; letter-spacing:-0.02em; color:#141414">The End of the Paper Trail</h1>
       <p data-reveal="" style="margin:0; font-size:13px; font-weight:300; color:#6B6560">(14 min read) &middot; <span style="color:#1E3A5F">(Shipped)</span></p>
     </div>
 
@@ -410,13 +406,28 @@ a:hover { color: #1E3A5F; }
       <div><p style="margin:0 0 8px; font-size:13px; color:#6B6560">(Timeline)</p><p style="margin:0; font-size:16px; color:#141414">2025 – 2026</p></div>
       <div><p style="margin:0 0 8px; font-size:13px; color:#6B6560">(Scope)</p><p style="margin:0; font-size:16px; color:#141414">End-to-end claim filing, 0→1</p></div>
     </div>
+
+    <div data-reveal="" style="margin-top:56px; border-top:1px solid #141414">
+      <div class="lbl-row" style="padding:18px 0; border-bottom:1px solid #E3DED6">
+        <p style="margin:0; font-size:10.5px; font-weight:500; letter-spacing:0.02em; color:#6B6560">(Owned)</p>
+        <p style="margin:0; font-size:14.5px; line-height:1.65; color:#141414">Research &middot; End-to-end product design &middot; Design system &middot; Rollout</p>
+      </div>
+      <div class="lbl-row" style="padding:18px 0; border-bottom:1px solid #E3DED6">
+        <p style="margin:0; font-size:10.5px; font-weight:500; letter-spacing:0.02em; color:#6B6560">(Partnered on)</p>
+        <p style="margin:0; font-size:14.5px; line-height:1.65; color:#6B6560">1 product manager &middot; 2 engineers &middot; Medical consultant &middot; Ops leads</p>
+      </div>
+      <div class="lbl-row" style="padding:18px 0 0">
+        <p style="margin:0; font-size:10.5px; font-weight:500; letter-spacing:0.02em; color:#6B6560">(Constraint)</p>
+        <p style="margin:0; font-size:14.5px; line-height:1.65; color:#6B6560">VA regulations, HIPAA and clinical intent set boundaries the design could not cross.</p>
+      </div>
+    </div>
   </section>
 
 <section id="context" style="max-width:820px; margin:0 auto; padding:200px 32px 0" data-screen-label="Context">
     <div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
     <p data-reveal="" style="margin:0 0 16px; font-family:'Geist', sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#1E3A5F">(Context)</p>
-    <h2 data-reveal="" style="margin:0 0 24px; font-family:'Bodoni 72', 'Bodoni Moda', 'Bodoni MT', Didot, serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">The manual process was the ceiling on the business</h2>
-    <p data-reveal="" style="margin:0 0 24px; font-size:16.5px; line-height:1.75; color:#141414; text-wrap:pretty">Before I joined, every step of a veteran&rsquo;s claim was done by hand, and the claim reached the VA on day 62 without the veteran ever seeing its status. Serving more veterans meant hiring more people.</p>
+    <h2 data-reveal="" style="margin:0 0 24px; font-family:'Playfair Display', Georgia, serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">The manual process was the ceiling on the business</h2>
+    <p data-reveal="" style="margin:0 0 24px; font-size:16.5px; line-height:1.75; color:#141414; text-wrap:pretty">Before this project, every step of a veteran&rsquo;s claim was done by hand, and the claim reached the VA on day 62 without the veteran ever seeing its status. Serving more veterans meant hiring more people.</p>
     <figure data-reveal="" class="dk dk-wide dk-scroll " style="margin:36px 0 56px">
 <figure style="display:flex;align-items:center;justify-content:center;margin:0"><svg class="jm" style="width:1160px;max-width:100%" viewBox="0 0 900 205" role="img" aria-label="Animated journey of one claim before the redesign: the veteran hand-delivers documents to Beacon, where a dozen-plus roles log and hand them off; repeated calls for help while filling the DBQ; kickbacks between case manager and underwriter; scheduling and review; the signature packet going back and forth between veteran and case manager; finally filed with the VA, with no status visible to the veteran throughout">
       <defs><marker id="jma" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ink)"/></marker><marker id="jmb" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="var(--ink)"/></marker>
@@ -488,39 +499,19 @@ a:hover { color: #1E3A5F; }
 <section id="research" style="max-width:820px; margin:0 auto; padding:200px 32px 0" data-screen-label="Research">
     <div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
     <p data-reveal="" style="margin:0 0 16px; font-family:'Geist', sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#1E3A5F">(Research)</p>
-    <h2 data-reveal="" style="margin:0 0 24px; font-family:'Bodoni 72', 'Bodoni Moda', 'Bodoni MT', Didot, serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">Two months in the field, one root cause</h2>
+    <h2 data-reveal="" style="margin:0 0 24px; font-family:'Playfair Display', Georgia, serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">Two months in the field, one root cause</h2>
     <p data-reveal="" style="margin:0 0 24px; font-size:16.5px; line-height:1.75; color:#141414; text-wrap:pretty">As the first designer I had no research to inherit, so I spent two months shadowing every role and logging every question and blocker.</p>
     <figure data-reveal="" class="dk dk-wide dk-scroll " style="margin:36px 0 56px">
 <div style="display:flex;gap:44px;margin-top:26px">
   <div><span style="font-family:'Geist',sans-serif;font-weight:500;font-size:20px;color:var(--accent)">2</span><span class="cap" style="margin-left:6px">months in the field</span></div>
   <div><span style="font-family:'Geist',sans-serif;font-weight:500;font-size:20px;color:var(--accent)">6</span><span class="cap" style="margin-left:6px">roles shadowed</span></div>
-  <div><span style="font-family:'Geist',sans-serif;font-weight:500;font-size:20px;color:var(--accent)">×N</span><span class="cap" style="margin-left:6px">calls logged</span></div>
+
 </div>
-<div class="dk-quotes" style="display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:56px;align-items:start">
-  <div style="position:relative;transform:rotate(-1.4deg);background:#FFFDF7;padding:36px 26px 26px;border:1.3px solid var(--ink);border-radius:200px 14px 190px 16px/16px 190px 14px 200px;box-shadow:2px 4px 0 rgba(30,58,95,.07)">
-    <svg viewBox="0 0 44 46" style="position:absolute;top:-24px;left:50%;transform:translateX(-50%) rotate(3deg);width:40px;height:42px;overflow:visible"><g fill="none" stroke="var(--ink)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M13,10 C11,4.5 16,1.5 22,1.5 C28,1.5 33,4.5 31,10 C29.6,13.6 26.4,14.6 26,17 C29.6,18.2 32.4,20 32,23 C31.4,26.4 26.6,28 22,28 C17.4,28 12.6,26.4 12,23 C11.6,20 14.4,18.2 18,17 C17.6,14.6 14.4,13.6 13,10 Z" fill="var(--accent)"/><path d="M22,28 L22.6,44" /><path d="M17.4,6 C18.6,3.8 21,3.2 23.4,3.6" stroke="var(--bg)" stroke-width="1.1" opacity=".75"/></g></svg>
-    <span style="font-family:var(--serif);font-size:28px;line-height:.4;color:var(--accent);display:block;height:34px">&#8220;</span>
-    <p style="margin:6px 0 0;font-family:var(--serif);font-weight:700;font-size:16px;line-height:1.35;text-wrap:pretty">Where am I in the process?</p>
-    <div class="cap" style="margin-top:22px;letter-spacing:0.02em">Veteran &#183; Call shadowing</div>
-  </div>
-  <div style="position:relative;transform:rotate(1.1deg);background:#FBF6EA;padding:36px 26px 26px;border:1.3px solid var(--ink);border-radius:200px 14px 190px 16px/16px 190px 14px 200px;box-shadow:2px 4px 0 rgba(30,58,95,.07)">
-    <svg viewBox="0 0 44 46" style="position:absolute;top:-24px;left:50%;transform:translateX(-50%) rotate(-4deg);width:40px;height:42px;overflow:visible"><g fill="none" stroke="var(--ink)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M13,10 C11,4.5 16,1.5 22,1.5 C28,1.5 33,4.5 31,10 C29.6,13.6 26.4,14.6 26,17 C29.6,18.2 32.4,20 32,23 C31.4,26.4 26.6,28 22,28 C17.4,28 12.6,26.4 12,23 C11.6,20 14.4,18.2 18,17 C17.6,14.6 14.4,13.6 13,10 Z" fill="var(--accent)"/><path d="M22,28 L22.6,44" /><path d="M17.4,6 C18.6,3.8 21,3.2 23.4,3.6" stroke="var(--bg)" stroke-width="1.1" opacity=".75"/></g></svg>
-    <span style="font-family:var(--serif);font-size:28px;line-height:.4;color:var(--accent);display:block;height:34px">&#8220;</span>
-    <p style="margin:6px 0 0;font-family:var(--serif);font-weight:700;font-size:16px;line-height:1.35;text-wrap:pretty">What is dorsiflexion? How many degrees do I put?</p>
-    <div class="cap" style="margin-top:22px;letter-spacing:0.02em">Veteran &#183; DBQ</div>
-  </div>
-  <div style="position:relative;transform:rotate(-0.7deg);background:#FFFDF7;padding:36px 26px 26px;border:1.3px solid var(--ink);border-radius:200px 14px 190px 16px/16px 190px 14px 200px;box-shadow:2px 4px 0 rgba(30,58,95,.07)">
-    <svg viewBox="0 0 44 46" style="position:absolute;top:-24px;left:50%;transform:translateX(-50%) rotate(2.5deg);width:40px;height:42px;overflow:visible"><g fill="none" stroke="var(--ink)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M13,10 C11,4.5 16,1.5 22,1.5 C28,1.5 33,4.5 31,10 C29.6,13.6 26.4,14.6 26,17 C29.6,18.2 32.4,20 32,23 C31.4,26.4 26.6,28 22,28 C17.4,28 12.6,26.4 12,23 C11.6,20 14.4,18.2 18,17 C17.6,14.6 14.4,13.6 13,10 Z" fill="var(--accent)"/><path d="M22,28 L22.6,44" /><path d="M17.4,6 C18.6,3.8 21,3.2 23.4,3.6" stroke="var(--bg)" stroke-width="1.1" opacity=".75"/></g></svg>
-    <span style="font-family:var(--serif);font-size:28px;line-height:.4;color:var(--accent);display:block;height:34px">&#8220;</span>
-    <p style="margin:6px 0 0;font-family:var(--serif);font-weight:700;font-size:16px;line-height:1.35;text-wrap:pretty">I review it, send it to the underwriter, one change comes back, and each round trip is three or four days.</p>
-    <div class="cap" style="margin-top:22px;letter-spacing:0.02em">Case manager &#183; Interview</div>
-  </div>
-  <div style="position:relative;transform:rotate(1.5deg);background:#FBF6EA;padding:36px 26px 26px;border:1.3px solid var(--ink);border-radius:190px 16px 200px 14px/14px 200px 16px 190px;box-shadow:2px 4px 0 rgba(30,58,95,.07)">
-    <svg viewBox="0 0 44 46" style="position:absolute;top:-24px;left:50%;transform:translateX(-50%) rotate(-2.5deg);width:40px;height:42px;overflow:visible"><g fill="none" stroke="var(--ink)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M13,10 C11,4.5 16,1.5 22,1.5 C28,1.5 33,4.5 31,10 C29.6,13.6 26.4,14.6 26,17 C29.6,18.2 32.4,20 32,23 C31.4,26.4 26.6,28 22,28 C17.4,28 12.6,26.4 12,23 C11.6,20 14.4,18.2 18,17 C17.6,14.6 14.4,13.6 13,10 Z" fill="var(--accent)"/><path d="M22,28 L22.6,44" /><path d="M17.4,6 C18.6,3.8 21,3.2 23.4,3.6" stroke="var(--bg)" stroke-width="1.1" opacity=".75"/></g></svg>
-    <span style="font-family:var(--serif);font-size:28px;line-height:.4;color:var(--accent);display:block;height:34px">&#8220;</span>
-    <p style="margin:6px 0 0;font-family:var(--serif);font-weight:700;font-size:16px;line-height:1.35;text-wrap:pretty">Once they have the clinic’s number, they reschedule with the network directly — and we lose track of the appointment.</p>
-    <div class="cap" style="margin-top:22px;letter-spacing:0.02em">Network support coordinator &#183; Interview</div>
-  </div>
+<div class="dk-quotes" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin-top:40px;border-bottom:1px solid var(--line)">
+  <div style="display:flex;gap:20px;align-items:center;padding:26px 0;border-top:1px solid var(--line)"><svg viewBox="0 0 80 80" width="72" height="72" role="img" aria-label="Veteran" style="flex:none;display:block"><defs><clipPath id="av-v1"><circle cx="40" cy="40" r="39"></circle></clipPath></defs><circle cx="40" cy="40" r="39" fill="#EFE9DD"></circle><g clip-path="url(#av-v1)" stroke="var(--ink)" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"><path d="M6,82 C8,62 24,57 40,57 C56,57 72,62 74,82 Z" fill="#8C8880"></path><path d="M34,50 L34,58 C37,61 43,61 46,58 L46,50 Z" fill="#E3C4A8"></path><ellipse cx="40" cy="38" rx="14.5" ry="16.5" fill="#E3C4A8"></ellipse><path d="M26,34 C25,22 32,18 40,18 C48,18 55,22 54,34 C50,28 46,26 40,26 C34,26 30,28 26,34 Z" fill="#3A2F28"></path><path d="M24,31 C25,16 33,12 41,12 C49,12 57,16 56,31 C48,27 32,27 24,31 Z" fill="var(--accent)"></path><path d="M50,30 C58,29 66,31 67,34 C62,36 55,35 50,33 Z" fill="var(--accent)"></path><circle cx="35" cy="39" r="1.1" fill="var(--ink)" stroke="none"></circle><circle cx="45" cy="39" r="1.1" fill="var(--ink)" stroke="none"></circle><path d="M36,46 C38,48 42,48 44,46" fill="none"></path></g><circle cx="40" cy="40" r="39" fill="none" stroke="var(--ink)" stroke-width="1.3"></circle></svg><div style="min-width:0"><p style="margin:0;font-family:var(--serif);font-weight:600;font-size:17px;line-height:1.45;text-wrap:pretty">“Where am I in the process?”</p><div class="cap" style="margin-top:10px;letter-spacing:0.02em">Veteran · Call shadowing</div></div></div>
+  <div style="display:flex;gap:20px;align-items:center;padding:26px 0;border-top:1px solid var(--line)"><svg viewBox="0 0 80 80" width="72" height="72" role="img" aria-label="Veteran" style="flex:none;display:block"><defs><clipPath id="av-v2"><circle cx="40" cy="40" r="39"></circle></clipPath></defs><circle cx="40" cy="40" r="39" fill="#E4E9EE"></circle><g clip-path="url(#av-v2)" stroke="var(--ink)" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"><path d="M6,82 C8,62 24,57 40,57 C56,57 72,62 74,82 Z" fill="#1E3A5F"></path><path d="M34,50 L34,58 C37,61 43,61 46,58 L46,50 Z" fill="#C9A07F"></path><path d="M23,48 C18,24 29,13 41,13 C53,13 62,24 57,48 L50,40 L30,40 Z" fill="#6B4A3A"></path><ellipse cx="40" cy="38" rx="14.5" ry="16.5" fill="#C9A07F"></ellipse><path d="M26,36 C26,25 32,21 41,21 C50,21 55,26 54,36 C51,30 47,27 40,27 C33,27 29,30 26,36 Z" fill="#6B4A3A"></path><circle cx="35" cy="39" r="1.1" fill="var(--ink)" stroke="none"></circle><circle cx="45" cy="39" r="1.1" fill="var(--ink)" stroke="none"></circle><path d="M36,46 C38,48 42,48 44,46" fill="none"></path></g><circle cx="40" cy="40" r="39" fill="none" stroke="var(--ink)" stroke-width="1.3"></circle></svg><div style="min-width:0"><p style="margin:0;font-family:var(--serif);font-weight:600;font-size:17px;line-height:1.45;text-wrap:pretty">“What is dorsiflexion? How many degrees do I put?”</p><div class="cap" style="margin-top:10px;letter-spacing:0.02em">Veteran · DBQ</div></div></div>
+  <div style="display:flex;gap:20px;align-items:center;padding:26px 0;border-top:1px solid var(--line)"><svg viewBox="0 0 80 80" width="72" height="72" role="img" aria-label="Case manager" style="flex:none;display:block"><defs><clipPath id="av-cm"><circle cx="40" cy="40" r="39"></circle></clipPath></defs><circle cx="40" cy="40" r="39" fill="#E2ECE7"></circle><g clip-path="url(#av-cm)" stroke="var(--ink)" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"><path d="M6,82 C8,62 24,57 40,57 C56,57 72,62 74,82 Z" fill="#2F7E68"></path><path d="M34,50 L34,58 C37,61 43,61 46,58 L46,50 Z" fill="#EBCFB8"></path><ellipse cx="40" cy="38" rx="14.5" ry="16.5" fill="#EBCFB8"></ellipse><path d="M26,36 C25,22 32,18 40,18 C48,18 55,22 54,36 C50,28 46,26 40,26 C34,26 30,28 26,36 Z" fill="#8C8880"></path><path d="M23,40 C20,14 60,14 57,40" fill="none" stroke-width="2.2"></path><rect x="20.5" y="36" width="5.5" height="10" rx="2" fill="var(--ink)"></rect><rect x="54" y="36" width="5.5" height="10" rx="2" fill="var(--ink)"></rect><path d="M23,46 C24,54 30,55 35,53" fill="none"></path><circle cx="34" cy="39" r="4" fill="none"></circle><circle cx="46" cy="39" r="4" fill="none"></circle><path d="M38,39 L42,39"></path><circle cx="35" cy="39" r="1.1" fill="var(--ink)" stroke="none"></circle><circle cx="45" cy="39" r="1.1" fill="var(--ink)" stroke="none"></circle><path d="M36,46 C38,48 42,48 44,46" fill="none"></path></g><circle cx="40" cy="40" r="39" fill="none" stroke="var(--ink)" stroke-width="1.3"></circle></svg><div style="min-width:0"><p style="margin:0;font-family:var(--serif);font-weight:600;font-size:17px;line-height:1.45;text-wrap:pretty">“I review it, send it to the underwriter, one change comes back, and each round trip is three or four days.”</p><div class="cap" style="margin-top:10px;letter-spacing:0.02em">Case manager · Interview</div></div></div>
+  <div style="display:flex;gap:20px;align-items:center;padding:26px 0;border-top:1px solid var(--line)"><svg viewBox="0 0 80 80" width="72" height="72" role="img" aria-label="Network support coordinator" style="flex:none;display:block"><defs><clipPath id="av-nc"><circle cx="40" cy="40" r="39"></circle></clipPath></defs><circle cx="40" cy="40" r="39" fill="#F1E8D6"></circle><g clip-path="url(#av-nc)" stroke="var(--ink)" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"><path d="M6,82 C8,62 24,57 40,57 C56,57 72,62 74,82 Z" fill="#B7A58A"></path><path d="M34,50 L34,58 C37,61 43,61 46,58 L46,50 Z" fill="#B98C6B"></path><circle cx="40" cy="12" r="7.5" fill="#2F2A26"></circle><ellipse cx="40" cy="38" rx="14.5" ry="16.5" fill="#B98C6B"></ellipse><path d="M26,36 C25,22 32,18 40,18 C48,18 55,22 54,36 C50,28 46,26 40,26 C34,26 30,28 26,36 Z" fill="#2F2A26"></path><path d="M23,40 C20,14 60,14 57,40" fill="none" stroke-width="2.2"></path><rect x="20.5" y="36" width="5.5" height="10" rx="2" fill="var(--ink)"></rect><rect x="54" y="36" width="5.5" height="10" rx="2" fill="var(--ink)"></rect><path d="M23,46 C24,54 30,55 35,53" fill="none"></path><circle cx="35" cy="39" r="1.1" fill="var(--ink)" stroke="none"></circle><circle cx="45" cy="39" r="1.1" fill="var(--ink)" stroke="none"></circle><path d="M36,46 C38,48 42,48 44,46" fill="none"></path></g><circle cx="40" cy="40" r="39" fill="none" stroke="var(--ink)" stroke-width="1.3"></circle></svg><div style="min-width:0"><p style="margin:0;font-family:var(--serif);font-weight:600;font-size:17px;line-height:1.45;text-wrap:pretty">“Once they have the clinic’s number, they reschedule with the network directly — and we lose track of the appointment.”</p><div class="cap" style="margin-top:10px;letter-spacing:0.02em">Network support coordinator · Interview</div></div></div>
 </div>
     </figure>
     <p data-reveal="" style="margin:0 0 24px; font-size:16.5px; line-height:1.75; color:#141414; text-wrap:pretty">The notes clustered into four frictions, all tracing to one root cause: responsibilities, forms, appointments and status lived in people, not the system.</p>
@@ -574,7 +565,7 @@ a:hover { color: #1E3A5F; }
 <section id="process" style="max-width:820px; margin:0 auto; padding:200px 32px 0" data-screen-label="Problem 1 · Process">
     <div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
     <p data-reveal="" style="margin:0 0 16px; font-family:'Geist', sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#1E3A5F">(Problem 1 &middot; Process)</p>
-    <h2 data-reveal="" style="margin:0 0 24px; font-family:'Bodoni 72', 'Bodoni Moda', 'Bodoni MT', Didot, serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">18 touchpoints became 7 steps with clear boundaries</h2>
+    <h2 data-reveal="" style="margin:0 0 24px; font-family:'Playfair Display', Georgia, serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">18 touchpoints became 7 steps with clear boundaries</h2>
     <div data-reveal="" class="dk" style="margin:0 0 48px"><div class="brief"><div><div class="k"><i class="d"></i>Problem</div>Kickbacks cost days. The boundaries were wrong.</div><div><div class="k"><i class="d"></i>My read</div>Who is each step for: the veteran or the paper?</div><div><div class="k"><i class="d"></i>Action</div>Manual pass &rarr; AI mapping &rarr; ops.</div><div><div class="k"><i class="d"></i>Result</div>18 steps &rarr; 7, one owner each.</div></div></div>
     <p data-reveal="" style="margin:0 0 24px; font-size:16.5px; line-height:1.75; color:#141414; text-wrap:pretty">The veteran appears in only three of 18 touchpoints; the rest are employee handoffs with repeated kickbacks.</p>
     <figure data-reveal="" class="dk dk-wide dk-scroll " style="margin:36px 0 56px">
@@ -716,7 +707,7 @@ a:hover { color: #1E3A5F; }
 <section id="questionnaire" style="max-width:820px; margin:0 auto; padding:200px 32px 0" data-screen-label="Problem 2 · DBQ">
     <div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
     <p data-reveal="" style="margin:0 0 16px; font-family:'Geist', sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#1E3A5F">(Problem 2 &middot; DBQ)</p>
-    <h2 data-reveal="" style="margin:0 0 24px; font-family:'Bodoni 72', 'Bodoni Moda', 'Bodoni MT', Didot, serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">An unreadable DBQ became a form veterans finish alone</h2>
+    <h2 data-reveal="" style="margin:0 0 24px; font-family:'Playfair Display', Georgia, serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">An unreadable DBQ became a form veterans finish alone</h2>
     <div data-reveal="" class="dk" style="margin:0 0 48px"><div class="brief"><div><div class="k"><i class="d"></i>Problem</div>Opaque language, fields left blank.</div><div><div class="k"><i class="d"></i>My read</div>A language and interaction problem.</div><div><div class="k"><i class="d"></i>Action</div>Rewrite the language &rarr; test the shape &rarr; answer in the form.</div><div><div class="k"><i class="d"></i>Result</div>Case managers: from required to fallback.</div></div></div>
     <p data-reveal="" style="margin:0 0 24px; font-size:16.5px; line-height:1.75; color:#141414; text-wrap:pretty">The DBQ is the VA&rsquo;s medical questionnaire, a dozen-plus pages of clinical terms that veterans can&rsquo;t finish. The form itself had to change, in its language, its shape, and by building case managers&rsquo; experience into the interface.</p>
     <figure data-reveal="" class="dk " style="margin:36px 0 56px">
@@ -975,7 +966,7 @@ a:hover { color: #1E3A5F; }
 <section id="scheduling" style="max-width:820px; margin:0 auto; padding:200px 32px 0" data-screen-label="Problem 3 · Appointment">
     <div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
     <p data-reveal="" style="margin:0 0 16px; font-family:'Geist', sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#1E3A5F">(Problem 3 &middot; Appointment)</p>
-    <h2 data-reveal="" style="margin:0 0 24px; font-family:'Bodoni 72', 'Bodoni Moda', 'Bodoni MT', Didot, serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">Appointments that hold: guardrail and experience in one design</h2>
+    <h2 data-reveal="" style="margin:0 0 24px; font-family:'Playfair Display', Georgia, serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">Appointments that hold: guardrail and experience in one design</h2>
     <div data-reveal="" class="dk" style="margin:0 0 48px"><div class="brief"><div><div class="k"><i class="d"></i>Problem</div>Veterans reschedule around Beacon.</div><div><div class="k"><i class="d"></i>My read</div>Three parties&rsquo; interests pull apart.</div><div><div class="k"><i class="d"></i>Action</div>Status chain + delayed disclosure.</div><div><div class="k"><i class="d"></i>Result</div>Disclosure, reminder and deadline all at T-2.</div></div></div>
     <p data-reveal="" style="margin:0 0 24px; font-size:16.5px; line-height:1.75; color:#141414; text-wrap:pretty">After booking, Beacon handed veterans the network&rsquo;s contact details, so they rescheduled directly and Beacon lost track. The veteran, the network and Beacon each wanted something different, and a better experience alone couldn&rsquo;t solve it.</p>
     <div data-reveal="" style="margin:64px 0 24px">
@@ -1102,7 +1093,7 @@ a:hover { color: #1E3A5F; }
 <section id="status" style="max-width:820px; margin:0 auto; padding:200px 32px 0" data-screen-label="Problem 4 · Status">
     <div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
     <p data-reveal="" style="margin:0 0 16px; font-family:'Geist', sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#1E3A5F">(Problem 4 &middot; Status)</p>
-    <h2 data-reveal="" style="margin:0 0 24px; font-family:'Bodoni 72', 'Bodoni Moda', 'Bodoni MT', Didot, serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">Invisible progress: the right granularity of transparency</h2>
+    <h2 data-reveal="" style="margin:0 0 24px; font-family:'Playfair Display', Georgia, serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">Invisible progress: the right granularity of transparency</h2>
     <div data-reveal="" class="dk" style="margin:0 0 48px"><div class="brief"><div><div class="k"><i class="d"></i>Problem</div>Tracker shipped, progress calls kept coming.</div><div><div class="k"><i class="d"></i>My read</div>Wrong granularity, not missing transparency.</div><div><div class="k"><i class="d"></i>Action</div>Rebuild around what veterans ask.</div><div><div class="k"><i class="d"></i>Result</div>Expected time + sub-steps.</div></div></div>
     <p data-reveal="" style="margin:0 0 24px; font-size:16.5px; line-height:1.75; color:#141414; text-wrap:pretty">The tracker showed all seven steps from day one, yet veterans kept calling. Their questions clustered into three: how many more days, where is it now, and does it need me.</p>
     <p data-reveal="" style="margin:0 0 24px; font-size:16.5px; line-height:1.75; color:#141414; text-wrap:pretty">The first two rounds missed in opposite directions.</p>
@@ -1132,37 +1123,30 @@ a:hover { color: #1E3A5F; }
 <section id="impact" style="max-width:820px; margin:0 auto; padding:200px 32px 0" data-screen-label="Impact">
     <div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
     <p data-reveal="" style="margin:0 0 16px; font-family:'Geist', sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#1E3A5F">(Impact)</p>
-    <h2 data-reveal="" style="margin:0 0 24px; font-family:'Bodoni 72', 'Bodoni Moda', 'Bodoni MT', Didot, serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">What shipped, and the structural change behind it</h2>
-    <figure data-reveal="" class="dk " style="margin:36px 0 56px">
-<div style="flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr);gap:40px;align-items:start;margin:16px 0 40px">
-  <div style="display:flex;flex-direction:column;gap:20px;min-height:0">
-    <figure style="margin:0;max-width:520px;position:relative"><svg viewBox="0 0 470 250" style="display:block;width:100%;height:auto" role="img" aria-label="Before and after: the relationship between veterans served and headcount, from linear to decoupled">
-        <defs><marker id="ah13" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
-        <g stroke="currentColor" stroke-width="1.2" fill="none">
-          <path d="M60,200 L420,200" marker-end="url(#ah13)"/><path d="M60,200 L60,30" marker-end="url(#ah13)"/>
-        </g>
-        <text x="420" y="222" text-anchor="end" class="cap">Headcount →</text>
-        <text x="66" y="26" class="cap">Veterans served ↑</text>
-        <line x1="60" y1="200" x2="380" y2="60" stroke="var(--ink)" stroke-width="2" stroke-dasharray="5 4"/>
-        <text x="392" y="56" class="mono" fill="var(--ink)">Before</text>
-        <path d="M60,200 C140,150 180,70 380,36" fill="none" stroke="var(--ink)" stroke-width="2.5"/>
-        <text x="392" y="34" class="mono" fill="var(--ink)">After</text>
-      </svg></figure>
+    <h2 data-reveal="" style="margin:0 0 24px; font-family:'Playfair Display', Georgia, serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">What shipped, and what changed</h2>
+    <div data-reveal="" style="border-top:1px solid #E3DED6; padding:28px 0 8px">
+      <p style="margin:0 0 12px; font-family:'Playfair Display', Georgia, serif; font-weight:600; font-size:clamp(20px,2.2vw,26px); line-height:1.25; letter-spacing:-0.01em">The paper process, retired</p>
+      <p style="margin:0 0 20px; font-size:16.5px; line-height:1.75; color:#141414; max-width:40em; text-wrap:pretty">A claim that once moved at the speed of a staff member carrying it now runs end to end in the system, and the veteran personally completes 4 of the 7 steps.</p>
     </div>
-  <div class="impact" style="display:grid;grid-template-columns:1fr;align-content:center;margin:0">
-    <div class="metric" style="border-left:0;padding:0 0 22px;border-top:0"><div class="v">3</div><div class="l">Customer-facing products designed from scratch (two B2B, one B2C), replacing legacy apps built without design input</div><div class="src">← A manual claims process, now fully digital and self-serve</div></div>
-    <div class="metric" style="border-left:0;padding:22px 0 22px;border-top:1px solid var(--line)"><div class="v">6<small> months</small></div><div class="l">To ship all three MVPs, alongside 4 product managers and 8 engineers</div><div class="src">← Problems 1–4, solved in one connected system</div></div>
-    <div class="metric" style="border-left:0;padding:22px 0 22px;border-top:1px solid var(--line)"><div class="v">54</div><div class="l">Component sets in the design system, with variants, states and accessibility icons</div><div class="src">← Color, type, spacing, elevation and icon foundations</div></div>
-  </div>
-</div>
-    </figure>
+    <div data-reveal="" style="border-top:1px solid #E3DED6; padding:28px 0 8px">
+      <p style="margin:0 0 12px; font-family:'Playfair Display', Georgia, serif; font-weight:600; font-size:clamp(20px,2.2vw,26px); line-height:1.25; letter-spacing:-0.01em">18 touchpoints &rarr; 7 steps</p>
+      <p style="margin:0 0 20px; font-size:16.5px; line-height:1.75; color:#141414; max-width:40em; text-wrap:pretty">One owner each, and a case cannot advance until the previous step is confirmed complete. The kickbacks that cost days are designed out, not trained away.</p>
+    </div>
+    <div data-reveal="" style="border-top:1px solid #E3DED6; padding:28px 0 8px">
+      <p style="margin:0 0 12px; font-family:'Playfair Display', Georgia, serif; font-weight:600; font-size:clamp(20px,2.2vw,26px); line-height:1.25; letter-spacing:-0.01em">Case managers: from required to fallback</p>
+      <p style="margin:0 0 20px; font-size:16.5px; line-height:1.75; color:#141414; max-width:40em; text-wrap:pretty">Veterans finish the DBQ alone, in plain language, with the help case managers used to give in person now built into the form.</p>
+    </div>
+    <div data-reveal="" style="border-top:1px solid #E3DED6; padding:28px 0 0">
+      <p style="margin:0; font-size:13px; line-height:1.65; color:#6B6560; max-width:40em">Outcome metrics from this work are confidential to my employer. I walk through them in my portfolio presentation.</p>
+    </div>
+
 
   </section>
 
 <section id="reflection" style="max-width:820px; margin:0 auto; padding:200px 32px 200px" data-screen-label="Reflection">
     <div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
     <p data-reveal="" style="margin:0 0 16px; font-family:'Geist', sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#1E3A5F">(Reflection)</p>
-    <h2 data-reveal="" style="margin:0 0 24px; font-family:'Bodoni 72', 'Bodoni Moda', 'Bodoni MT', Didot, serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">What I took away</h2>
+    <h2 data-reveal="" style="margin:0 0 24px; font-family:'Playfair Display', Georgia, serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">What I took away</h2>
     <p data-reveal="" style="margin:0 0 24px; font-size:16.5px; line-height:1.75; color:#141414; text-wrap:pretty">The best design is never the first version. Working across many stakeholders taught me that I am not always right: I used to assume that standing with the veteran was enough, but rewriting the DBQ meant honoring regulations I couldn&rsquo;t bend.</p>
     <p data-reveal="" style="margin:0 0 24px; font-size:16.5px; line-height:1.75; color:#141414; text-wrap:pretty">The real work was serving veterans better <em>within</em> those rules, and that tension, pulled hard in both directions, often sparked my best ideas.</p>
 
@@ -1172,7 +1156,7 @@ a:hover { color: #1E3A5F; }
   <section style="background:#FAF7F2; color:#141414; border-top:1px solid #E3DED6" data-screen-label="Next project" data-force-light="1">
     <div style="max-width:1240px; margin:0 auto; padding:120px 32px 120px">
       <p style="margin:0 0 16px; font-family:'Geist', sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#6B6560" data-force-light="1">(Next case study)</p>
-      <a href="a-crm-worth-navigating.html" style="font-family:'Geist', sans-serif; font-size:clamp(24px,3vw,38px); font-weight:500; letter-spacing:-0.01em; color:#141414; text-decoration:none; line-height:1.1; display:inline-block" style-hover="color:#1E3A5F" data-force-light="1">A CRM Worth Navigating →</a>
+      <a href="a-crm-worth-navigating.html" style="font-family:'Geist', sans-serif; font-size:clamp(24px,3vw,38px); font-weight:500; letter-spacing:-0.01em; color:#141414; text-decoration:none; line-height:1.1; display:inline-block" style-hover="color:#1E3A5F" data-force-light="1">One Home for Every Piece of Information →</a>
       
     </div>
   </section>

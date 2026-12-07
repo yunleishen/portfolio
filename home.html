@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Yunlei Shen — Product Designer</title>
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&amp;family=Geist:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,600&amp;display=swap" rel="stylesheet">
+<style>
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #FAF7F2; -webkit-font-smoothing: antialiased; }
+::selection { background: #141414; color: #FAF7F2; }
+a { color: #141414; }
+a:hover { color: #141414; }
+.top-nav a { text-decoration: none; transition: opacity .2s ease; }
+.top-nav a:hover { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1.5px; }
+.top-nav a.active { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1.5px; }
+.case-cta { transition: opacity .25s ease; }
+.h-panel:hover .case-cta { opacity: 1; }
+.h-panel { flex: 1 1 0; transition: flex-grow .65s cubic-bezier(0.3, 0.7, 0, 1); }
+.panel-spine { opacity: 1; transition: opacity .3s ease .25s; }
+.panel-full { opacity: 0; transition: opacity .45s ease .18s; }
+.h-panel:hover { flex-grow: 7; }
+.h-panel:hover .panel-full { opacity: 1; }
+.h-panel:hover .panel-spine { opacity: 0; }
+#work .h-panel:nth-child(1) { flex-grow: 7; }
+#work .h-panel:nth-child(1) .panel-full { opacity: 1; }
+#work .h-panel:nth-child(1) .panel-spine { opacity: 0; }
+#work #hpanels:hover .h-panel:nth-child(1):not(:hover) { flex-grow: 1; }
+#work #hpanels:hover .h-panel:nth-child(1):not(:hover) .panel-full { opacity: 0; }
+#work #hpanels:hover .h-panel:nth-child(1):not(:hover) .panel-spine { opacity: 1; }
+@keyframes indPushX { 0%, 100% { transform: translateX(0); opacity: 0.55; } 50% { transform: translateX(10px); opacity: 1; } }
+@keyframes indPushY { 0%, 100% { transform: translateY(0); opacity: 0.55; } 50% { transform: translateY(10px); opacity: 1; } }
+.ind-ar-d { display: inline-block; animation: indPushX 1.8s ease-in-out infinite; }
+.ind-ar-m { display: none; animation: indPushY 1.8s ease-in-out infinite; }
+.work-ind.gone { opacity: 0 !important; pointer-events: none; }
+.case-spine { font-size: clamp(14px, 1.53vw, 30px) !important; }
+.case-title { font-size: clamp(22px, 2.64vw, 52px) !important; }
+@media (max-width: 1024px) { .case-title { font-size: clamp(26px, 5vw, 42px) !important; } }
+@media (max-width: 680px) { .case-title { font-size: clamp(22px, 6.4vw, 32px) !important; } }
+@media (prefers-reduced-motion: reduce) { .ind-ar-d, .ind-ar-m { animation: none; } }
+@media (max-width: 1024px) {
+  .nav-center { position: static !important; transform: none !important; }
+  .work-screen { position: static !important; height: auto !important; }
+  .site-shell { height: auto !important; }
+  .h-main { flex-direction: column !important; overflow: visible !important; }
+  .h-panel { width: auto !important; flex: none !important; height: auto !important; min-height: 460px; border-left: none !important; border-top: 1px solid #E3DED6; }
+  .h-panel:first-child { border-top: none !important; }
+  .panel-spine { display: none !important; }
+  .panel-full { opacity: 1 !important; position: static !important; }
+  .cover-fit { position: relative !important; flex: none !important; width: 100% !important; aspect-ratio: 900 / 560; min-height: 0 !important; }
+  .cover-frame { position: absolute !important; left: 50% !important; top: 50% !important; width: 900px !important; height: 560px !important; transform-origin: center center; transform: translate(-50%, -50%) scale(var(--cover-scale, 1)) !important; }
+  .hero-name { font-size: clamp(40px, 17cqw, 160px) !important; }
+  .work-ind { margin-bottom: 14px; }
+  .ind-t-d, .ind-ar-d { display: none !important; }
+  .ind-t-m { display: inline !important; }
+  .ind-ar-m { display: inline-block !important; }
+}
+@media (max-width: 680px) {
+  .nav-right { display: none !important; }
+  .nav-center { gap: 18px !important; }
+  .panel-full { padding: 28px 20px !important; }
+  .hero-bottom { flex-direction: column !important; align-items: flex-start !important; gap: 10px !important; }
+}
+</style>
+</helmet>
+
+<div class="site-shell" style="background:#FAF7F2; color:#141414; font-family:'Geist', sans-serif; height:100vh; display:flex; flex-direction:column; box-sizing:border-box" data-screen-label="Home">
+
+  <header class="top-nav" style="position:relative; flex:none; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:0 28px; height:58px; border-bottom:1px solid #E3DED6; box-sizing:border-box; font-size:13px; font-weight:400">
+    <a href="home.html" aria-label="Yunlei Shen — home" style="display:inline-flex; align-items:center"><img src="logo-s.svg" alt="Yunlei Shen" style="height:30px; width:auto; display:block"></a>
+    <nav class="nav-center" style="position:absolute; left:50%; transform:translateX(-50%); display:flex; gap:28px">
+      <a href="home.html#work" class="active"><span style="color:#6B6560; font-size:12px">&#8317;&#185;&#8318;</span> Work</a>
+      <a href="about.html"><span style="color:#6B6560; font-size:12px">&#8317;&#178;&#8318;</span> About</a>
+    </nav>
+    <div class="nav-right" style="display:flex; gap:22px">
+      <a href="mailto:yunlei921128@gmail.com">Email&nbsp;&#8599;</a>
+      <a href="https://www.linkedin.com/in/yunlei-shen/" target="_blank" rel="noopener">LinkedIn&nbsp;&#8599;</a>
+      <a href="yunlei-shen-cv-2026.pdf" target="_blank" rel="noopener">Resume&nbsp;&#8599;</a>
+    </div>
+  </header>
+
+  <section id="work" class="work-screen" data-active="0" style="flex:1; min-height:0; box-sizing:border-box; display:flex; flex-direction:column; overflow:hidden" data-screen-label="Work">
+    <div class="h-main" id="hpanels" style="flex:1; min-height:0; display:flex; align-items:stretch">
+
+      <div class="h-panel" style="display:block; position:relative; min-width:0; overflow:hidden; color:#141414" data-screen-label="Hero">
+        <span class="panel-spine" style="position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:space-between; padding:28px 0; box-sizing:border-box">
+          <span style="font-size:11px; letter-spacing:0.02em; font-weight:300; color:#6B6560">(Intro)</span>
+          <span style="writing-mode:vertical-rl; font-family:'Playfair Display', Georgia, serif; font-weight:400; letter-spacing:-0.01em; font-size:22px; line-height:1; white-space:nowrap">Yunlei <i style="font-style:italic">Shen</i></span>
+          <span style="font-size:10px; letter-spacing:0.1em; font-weight:300; color:#6B6560">(Seattle)</span>
+        </span>
+        <span class="panel-full" style="position:absolute; inset:0; display:flex; flex-direction:column; padding:32px 48px 36px; box-sizing:border-box; container-type:inline-size">
+          <span style="display:flex; justify-content:space-between; font-size:12px; font-weight:300; letter-spacing:0.02em; color:#6B6560"><span>(Seattle, WA)</span><span>(Portfolio &middot; 2026)</span></span>
+          <span style="flex:1; min-height:0; display:flex; flex-direction:column; justify-content:center; gap:36px">
+            <span class="hero-name" style="font-family:'Playfair Display', Georgia, serif; font-weight:400; font-size:clamp(40px, 17cqw, 210px); line-height:1; letter-spacing:-0.02em; display:block; white-space:nowrap">Yunlei <i style="font-style:italic; font-weight:400">Shen</i></span>
+            <span style="font-family:'Geist', sans-serif; font-weight:300; font-size:clamp(17px, 1.5vw, 21px); line-height:1.6; max-width:640px; display:block">I make complicated things feel <u style="text-underline-offset:6px; text-decoration-thickness:1.5px">obvious</u>. <u style="text-underline-offset:6px; text-decoration-thickness:1.5px">9 years</u> across fintech, B2C, B2B and CRM, turning messy workflows into products people don&rsquo;t have to think about.</span>
+            <span class="work-ind" id="workInd" style="display:flex; justify-content:flex-end; align-items:center; gap:12px; font-size:14px; font-weight:300; color:#6B6560; opacity:1; transition:opacity .6s ease"><span class="ind-t-d">(the work, 01&ndash;04 &mdash; hover to expand)</span><span class="ind-t-m" style="display:none">(the work, 01&ndash;04 &mdash; tap to expand)</span><span style="font-size:20px; color:#141414; line-height:1"><span class="ind-ar-d">&rarr;</span><span class="ind-ar-m">&darr;</span></span></span>
+          </span>
+        </span>
+      </div>
+
+      <a class="h-panel" href="the-end-of-the-paper-trail.html" style="display:block; position:relative; min-width:0; overflow:hidden; border-left:1px solid #E3DED6; color:#141414; text-decoration:none" data-screen-label="Work — Paper Trail">
+        <span class="panel-spine" style="position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:space-between; padding:28px 0; box-sizing:border-box">
+          <span style="font-size:11px; letter-spacing:0.1em; font-weight:400; color:#1E3A5F">(01)</span>
+          <span class="case-spine" style="writing-mode:vertical-rl; font-family:'Playfair Display', Georgia, serif; font-weight:400; letter-spacing:-0.01em; font-size:22px; line-height:1; white-space:nowrap">The End of the Paper Trail</span>
+          <span style="font-size:10px; letter-spacing:0.08em; font-weight:300; color:#6B6560">(Veteran Portal)</span>
+        </span>
+        <span class="panel-full" style="position:absolute; inset:0; display:flex; flex-direction:column; padding:32px 44px 36px; box-sizing:border-box">
+          <span style="font-size:12px; letter-spacing:0.02em; font-weight:300; color:#6B6560; white-space:nowrap"><span style="color:#1E3A5F; font-weight:500">(01)</span> &mdash; Veteran Portal &middot; 2025&ndash;26</span>
+          <span style="flex:1; min-height:0; margin:22px 0; display:flex; align-items:center; justify-content:center; overflow:hidden; position:relative" class="cover-fit"><iframe class="cover-frame" src="./cover-paper-trail.html" title="Veteran Portal cover" scrolling="no" style="flex:none; width:100%; height:100%; border:0; pointer-events:none"></iframe></span>
+          <span style="display:flex; align-items:baseline; justify-content:space-between; gap:20px"><span class="case-title" style="font-family:'Playfair Display', Georgia, serif; font-weight:400; letter-spacing:-0.01em; font-size:38px; line-height:1.05">The End of the Paper Trail</span><span data-accent="c" class="case-cta" style="font-size:15px; font-weight:400; color:#141414; white-space:nowrap"><span style="text-decoration:underline; text-decoration-color:#1E3A5F; text-underline-offset:5px; text-decoration-thickness:1.5px">Case Study</span> &rarr;</span></span>
+        </span>
+      </a>
+
+      <a class="h-panel" href="a-crm-worth-navigating.html" style="display:block; position:relative; min-width:0; overflow:hidden; border-left:1px solid #E3DED6; color:#141414; text-decoration:none" data-screen-label="Work — CRM Re-Architecture">
+        <span class="panel-spine" style="position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:space-between; padding:28px 0; box-sizing:border-box">
+          <span style="font-size:11px; letter-spacing:0.1em; font-weight:400; color:#2F7E68">(02)</span>
+          <span class="case-spine" style="writing-mode:vertical-rl; font-family:'Playfair Display', Georgia, serif; font-weight:400; letter-spacing:-0.01em; font-size:22px; line-height:1; white-space:nowrap">One Home for Every Piece of Information</span>
+          <span style="font-size:10px; letter-spacing:0.08em; font-weight:300; color:#6B6560">(Internal CRM)</span>
+        </span>
+        <span class="panel-full" style="position:absolute; inset:0; display:flex; flex-direction:column; padding:32px 44px 36px; box-sizing:border-box">
+          <span style="font-size:12px; letter-spacing:0.02em; font-weight:300; color:#6B6560; white-space:nowrap"><span style="color:#2F7E68; font-weight:500">(02)</span> &mdash; Internal CRM &middot; 2024&ndash;25</span>
+          <span style="flex:1; min-height:0; margin:22px 0; display:flex; align-items:center; justify-content:center; overflow:hidden; position:relative" class="cover-fit"><iframe class="cover-frame" src="./cover-crm-nav.html" title="Internal CRM cover" scrolling="no" style="flex:none; width:100%; height:100%; border:0; pointer-events:none"></iframe></span>
+          <span style="display:flex; align-items:baseline; justify-content:space-between; gap:20px"><span class="case-title" style="font-family:'Playfair Display', Georgia, serif; font-weight:400; letter-spacing:-0.01em; font-size:38px; line-height:1.05">One Home for Every Piece of Information</span><span data-accent="c" class="case-cta" style="font-size:15px; font-weight:400; color:#141414; white-space:nowrap"><span style="text-decoration:underline; text-decoration-color:#2F7E68; text-underline-offset:5px; text-decoration-thickness:1.5px">Case Study</span> &rarr;</span></span>
+        </span>
+      </a>
+
+      <a class="h-panel" href="four-roles-one-system.html" style="display:block; position:relative; min-width:0; overflow:hidden; border-left:1px solid #E3DED6; color:#141414; text-decoration:none" data-screen-label="Work — CRM Workflows">
+        <span class="panel-spine" style="position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:space-between; padding:28px 0; box-sizing:border-box">
+          <span style="font-size:11px; letter-spacing:0.1em; font-weight:400; color:#3E6FD9">(03)</span>
+          <span class="case-spine" style="writing-mode:vertical-rl; font-family:'Playfair Display', Georgia, serif; font-weight:400; letter-spacing:-0.01em; font-size:22px; line-height:1; white-space:nowrap">One Case, One Owner</span>
+          <span style="font-size:10px; letter-spacing:0.08em; font-weight:300; color:#6B6560">(Internal CRM)</span>
+        </span>
+        <span class="panel-full" style="position:absolute; inset:0; display:flex; flex-direction:column; padding:32px 44px 36px; box-sizing:border-box">
+          <span style="font-size:12px; letter-spacing:0.02em; font-weight:300; color:#6B6560; white-space:nowrap"><span style="color:#3E6FD9; font-weight:500">(03)</span> &mdash; Internal CRM &middot; 2024&ndash;25</span>
+          <span style="flex:1; min-height:0; margin:22px 0; display:flex; align-items:center; justify-content:center; overflow:hidden; position:relative" class="cover-fit"><iframe class="cover-frame" src="./cover-four-roles.html" title="One Case, One Owner cover" scrolling="no" style="flex:none; width:100%; height:100%; border:0; pointer-events:none"></iframe></span>
+          <span style="display:flex; align-items:baseline; justify-content:space-between; gap:20px"><span class="case-title" style="font-family:'Playfair Display', Georgia, serif; font-weight:400; letter-spacing:-0.01em; font-size:38px; line-height:1.05">One Case, One Owner</span><span data-accent="c" class="case-cta" style="font-size:15px; font-weight:400; color:#141414; white-space:nowrap"><span style="text-decoration:underline; text-decoration-color:#3E6FD9; text-underline-offset:5px; text-decoration-thickness:1.5px">Case Study</span> &rarr;</span></span>
+        </span>
+      </a>
+
+      <a class="h-panel" href="the-two-minute-deal.html" style="display:block; position:relative; min-width:0; overflow:hidden; border-left:1px solid #E3DED6; color:#141414; text-decoration:none" data-screen-label="Work — Matchmaking">
+        <span class="panel-spine" style="position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:space-between; padding:28px 0; box-sizing:border-box">
+          <span style="font-size:11px; letter-spacing:0.1em; font-weight:400; color:#6B5CD6">(04)</span>
+          <span class="case-spine" style="writing-mode:vertical-rl; font-family:'Playfair Display', Georgia, serif; font-weight:400; letter-spacing:-0.01em; font-size:22px; line-height:1; white-space:nowrap">The Two-Minute Deal</span>
+          <span style="font-size:10px; letter-spacing:0.08em; font-weight:300; color:#6B6560">(Anonymous Agent)</span>
+        </span>
+        <span class="panel-full" style="position:absolute; inset:0; display:flex; flex-direction:column; padding:32px 44px 36px; box-sizing:border-box">
+          <span style="font-size:12px; letter-spacing:0.02em; font-weight:300; color:#6B6560; white-space:nowrap"><span style="color:#6B5CD6; font-weight:500">(04)</span> &mdash; Anonymous Agent &middot; 2022&ndash;23</span>
+          <span style="flex:1; min-height:0; margin:22px 0; display:flex; align-items:center; justify-content:center; overflow:hidden; position:relative" class="cover-fit"><iframe class="cover-frame" src="./cover-agent.html" title="Anonymous Agent cover" scrolling="no" style="flex:none; width:100%; height:100%; border:0; pointer-events:none"></iframe></span>
+          <span style="display:flex; align-items:baseline; justify-content:space-between; gap:20px"><span class="case-title" style="font-family:'Playfair Display', Georgia, serif; font-weight:400; letter-spacing:-0.01em; font-size:38px; line-height:1.05">The Two-Minute Deal</span><span data-accent="c" class="case-cta" style="font-size:15px; font-weight:400; color:#141414; white-space:nowrap"><span style="text-decoration:underline; text-decoration-color:#6B5CD6; text-underline-offset:5px; text-decoration-thickness:1.5px">Case Study</span> &rarr;</span></span>
+        </span>
+      </a>
+
+    </div>
+  </section>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount() {
+    const fitCovers = () => {
+      const box = document.querySelector('.cover-fit');
+      if (!box || !box.clientWidth) return;
+      const s = Math.min(box.clientWidth / 900, box.clientHeight / 560);
+      if (s > 0) document.documentElement.style.setProperty('--cover-scale', s);
+    };
+    fitCovers();
+    requestAnimationFrame(fitCovers);
+    window.addEventListener('resize', fitCovers);
+    window.addEventListener('load', fitCovers);
+    if (window.ResizeObserver) new ResizeObserver(fitCovers).observe(document.documentElement);
+    const ptPanel = document.querySelector('iframe[src="./cover-paper-trail.html"]');
+    if (ptPanel) {
+      const panel = ptPanel.closest('.h-panel');
+      if (panel) {
+        const setHop = (on) => {
+          try { ptPanel.contentDocument.body.classList.toggle('hop', on); } catch (e) {}
+        };
+        panel.addEventListener('mousemove', (e) => {
+          const r = ptPanel.getBoundingClientRect();
+          let over = false;
+          try {
+            const pk = ptPanel.contentDocument.querySelector('.pocket');
+            if (pk) {
+              const pr = pk.getBoundingClientRect();
+              const x = e.clientX - r.left, y = e.clientY - r.top;
+              over = x >= pr.left && x <= pr.right && y >= pr.top && y <= pr.bottom;
+            }
+          } catch (err) {}
+          setHop(over);
+        });
+        panel.addEventListener('mouseleave', () => setHop(false));
+      }
+    }
+    const crmFrame = document.querySelector('iframe[src="./cover-crm-nav.html"]');
+    if (crmFrame) {
+      const panel2 = crmFrame.closest('.h-panel');
+      if (panel2) {
+        const setOrder = (on) => {
+          try { crmFrame.contentDocument.body.classList.toggle('order', on); } catch (e) {}
+        };
+        let ordered = false;
+        let cool = 0;
+        panel2.addEventListener('mousemove', () => {
+          const now = Date.now();
+          if (now < cool) return;
+          cool = now + 600;
+          ordered = !ordered;
+          setOrder(ordered);
+        });
+      }
+    }
+    const rolesFrame = document.querySelector('iframe[src="./cover-four-roles.html"]');
+    if (rolesFrame) {
+      const panel3 = rolesFrame.closest('.h-panel');
+      if (panel3) {
+        panel3.addEventListener('mousemove', (e) => {
+          try {
+            const d = rolesFrame.contentDocument;
+            const fr = rolesFrame.getBoundingClientRect();
+            const x0 = e.clientX - fr.left, y0 = e.clientY - fr.top;
+            d.querySelectorAll('.rcard').forEach((c) => {
+              const r = c.getBoundingClientRect();
+              c.classList.toggle('lift', x0 >= r.left && x0 <= r.right && y0 >= r.top && y0 <= r.bottom);
+            });
+          } catch (err) {}
+        });
+        panel3.addEventListener('mouseleave', () => {
+          try { rolesFrame.contentDocument.querySelectorAll('.rcard.lift').forEach((c) => c.classList.remove('lift')); } catch (err) {}
+        });
+      }
+    }
+    const ind = document.getElementById('workInd');
+    if (ind) {
+      let seen = false;
+      try { seen = localStorage.getItem('yl-work-indicator-seen') === '1'; } catch (e) {}
+      if (seen) { ind.style.display = 'none'; }
+      else {
+        const dismiss = () => {
+          if (ind.classList.contains('gone')) return;
+          ind.classList.add('gone');
+          try { localStorage.setItem('yl-work-indicator-seen', '1'); } catch (e) {}
+          setTimeout(() => { ind.style.display = 'none'; }, 700);
+        };
+        document.querySelectorAll('a.h-panel').forEach((p) => {
+          p.addEventListener('mouseenter', dismiss, { once: true });
+          p.addEventListener('touchstart', dismiss, { once: true, passive: true });
+          p.addEventListener('click', dismiss, { once: true });
+        });
+      }
+    }
+  }
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
