@@ -77,7 +77,7 @@ a:hover { color: #2F7E68; }
 
 @media (max-width: 1024px) {
   .site-rail { position: sticky !important; top: 0 !important; width: auto !important; height: auto !important; flex-direction: row !important; align-items: center !important; justify-content: space-between !important; border-right: none !important; border-bottom: 1px solid #E3DED6 !important; padding: 14px 20px !important; }
-  .rail-links { flex-direction: row !important; gap: 18px !important; margin-top: 0 !important; flex-wrap: nowrap !important; align-items: center; flex: 1 1 auto; min-width: 0; overflow-x: auto; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: none; -ms-overflow-style: none; padding-bottom: 2px; }
+  .rail-links { flex-direction: row !important; gap: 18px !important; margin-top: 0 !important; flex-wrap: nowrap !important; align-items: center; flex: 1 1 auto; min-width: 0; overflow-x: auto; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: none; -ms-overflow-style: none; padding: 10px 18px; margin: -10px -18px; }
   .rail-links::-webkit-scrollbar { display: none; }
   .rail-links > a { flex: none !important; white-space: nowrap !important; }
   .site-rail > div:first-child { min-width: 0 !important; max-width: 100% !important; flex: 1 1 auto !important; }
@@ -545,6 +545,15 @@ class Component extends DCLogic {
         l.classList.toggle('on', active);
         if (dot) { dot.style.opacity = active ? '1' : '0'; }
       });
+      if (current !== this._tocCur) {
+        this._tocCur = current;
+        const rail = document.querySelector('.rail-links'), al = links.find((l) => l.dataset.toc === current);
+        if (rail && al && rail.scrollWidth > rail.clientWidth + 2) {
+          const rr = rail.getBoundingClientRect(), lr = al.getBoundingClientRect();
+          const to = rail.scrollLeft + (lr.left - rr.left) - (rr.width - lr.width) / 2;
+          try { rail.scrollTo({ left: Math.max(0, to), behavior: 'smooth' }); } catch (e) { rail.scrollLeft = Math.max(0, to); }
+        }
+      }
     };
     links.forEach((l) => {
       l.addEventListener('mouseenter', () => { l._hov = true; paint(); });
