@@ -35,8 +35,8 @@ a[aria-label$="home"]{text-decoration:none !important}
 
 
 /* a11y: enlarge hit areas without changing layout */
-a[href="home.html"],a[href="about.html"],a[href^="mailto:"],a[href*="linkedin.com"],a[href$=".pdf"]{position:relative}
-a[href="home.html"]::after,a[href="about.html"]::after,a[href^="mailto:"]::after,a[href*="linkedin.com"]::after,a[href$=".pdf"]::after{content:"";position:absolute;inset:-7px -5px}
+a[href="index.html"],a[href="about.html"],a[href^="mailto:"],a[href*="linkedin.com"],a[href$=".pdf"]{position:relative}
+a[href="index.html"]::after,a[href="about.html"]::after,a[href^="mailto:"]::after,a[href*="linkedin.com"]::after,a[href$=".pdf"]::after{content:"";position:absolute;inset:-7px -5px}
 
 html { scroll-behavior: smooth; }
 body { margin: 0; background: #FAF7F2; -webkit-font-smoothing: antialiased; }
@@ -59,7 +59,7 @@ html body, [style*="background:#FAF7F2"], [style*="background: #FAF7F2"] {backgr
 <div style="background:#FAF7F2; color:#141414; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; min-height:100vh" data-screen-label="About">
 
   <header class="top-nav" style="position:sticky; top:0; z-index:50; background:#FAF7F2; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:0 28px; height:58px; border-bottom:1px solid #E3DED6; box-sizing:border-box; font-size:13px; font-weight:400">
-    <a href="home.html" aria-label="Yunlei Shen — home" style="display:inline-flex; align-items:center"><img src="logo-s.svg" alt="Yunlei Shen" style="height:30px; width:auto; display:block"></a>
+    <a href="index.html" aria-label="Yunlei Shen — home" style="display:inline-flex; align-items:center"><img src="logo-s.svg" alt="Yunlei Shen" style="height:30px; width:auto; display:block"></a>
     <div class="nav-right" style="display:flex; gap:22px">
       <a href="about.html" class="active">About</a>
     </div>
