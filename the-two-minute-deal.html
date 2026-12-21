@@ -9,27 +9,25 @@
 <x-dc>
 <helmet>
 <title>The Two-Minute Deal · Yunlei Shen</title>
+<meta name="description" content="Case study: a mobile marketplace that lets influencers and local businesses close a deal in about two minutes.">
+<meta property="og:title" content="The Two-Minute Deal · Yunlei Shen">
+<meta property="og:description" content="Case study: a mobile marketplace that lets influencers and local businesses close a deal in about two minutes.">
+<meta property="og:type" content="website">
+
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=2"><link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg?v=2"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&amp;family=Geist:wght@300;400;500;600&amp;family=Baskervville:ital,wght@0,400;0,500;0,600;1,400;1,600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&amp;family=Baskervville:ital,wght@0,400;0,500;0,600;1,400;1,600&amp;display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
 /* calm product links, system cursor */
 a[href^="mailto:"],a[href*="linkedin.com"],a[href$=".pdf"]{text-decoration:underline !important;text-decoration-thickness:1px !important;text-underline-offset:4px !important}
-.toc-stroke,[data-toc].on>.toc-stroke{display:none !important}
-[data-toc].on{color:#141414 !important}
+[data-toc].on{color:#0f172a !important}
 [data-toc].on::before{content:"";position:absolute;left:-12px;top:9px;bottom:9px;width:2px;background:currentColor;border-radius:1px}
 
 /* footer in left rail */
 footer.sf:not(.sf-rail){display:none}
-.site-rail{overflow-y:auto}
-.sf-rail{display:block;margin:24px 0 -12px;padding:0}
-.sf-rail .sf-in{max-width:none;margin:0;padding:0;font-size:12px;line-height:1.45;color:#6B6560;text-align:left}
-.sf-rail .sf-credit{margin:10px 0 0;font-size:13px;line-height:1.4;font-weight:400;color:#141414}
-.sf-rail .sf-meta{margin:10px 0 0;font-size:12px;line-height:1.5;font-weight:300;color:#6B6560}
-@media (max-width:1024px){.sf-rail{display:none !important}footer.sf:not(.sf-rail){display:block !important}}
-.sf-rail{display:none !important}footer.sf:not(.sf-rail){display:block !important}
+@media (max-width:1024px){footer.sf:not(.sf-rail){display:block !important}}footer.sf:not(.sf-rail){display:block !important}
 
 
 
@@ -39,29 +37,18 @@ footer.sf:not(.sf-rail){display:none}
 a[href="index.html"],a[href="about.html"],a[href^="mailto:"],a[href*="linkedin.com"],a[href$=".pdf"]{position:relative}
 a[href="index.html"]::after,a[href="about.html"]::after,a[href^="mailto:"]::after,a[href*="linkedin.com"]::after,a[href$=".pdf"]::after{content:"";position:absolute;inset:-7px -5px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}}
-.toc-stroke{position:absolute;left:-12px;right:-12px;top:2px;bottom:2px;z-index:-1;pointer-events:none;background-repeat:no-repeat;background-size:100% 100%;background-position:center;mix-blend-mode:multiply;opacity:0;clip-path:inset(0 100% 0 0);transition:opacity .3s ease,clip-path .45s cubic-bezier(.3,.7,.2,1)}
-[data-toc].on>.toc-stroke{opacity:.4;clip-path:inset(0 0 0 0)}
-/* toc active circle (replaces brush stroke) */
-.toc-stroke,[data-toc].on>.toc-stroke{background:none !important;background-image:none !important;mix-blend-mode:normal !important;box-sizing:border-box;left:-14px;right:-14px;top:-5px;bottom:-5px;border:1.7px solid currentColor;border-radius:52% 48% 50% 50% / 56% 52% 48% 44%;transform:rotate(-1deg);opacity:0;clip-path:inset(0 100% 0 0);transition:opacity .15s ease,clip-path .55s cubic-bezier(.42,.05,.35,1)}
-.toc-stroke::after{content:"";position:absolute;left:2px;right:-2px;top:-2px;bottom:1px;border:1.1px solid currentColor;border-radius:50% 50% 47% 53% / 50% 56% 44% 50%;transform:rotate(2.4deg);border-left-color:transparent;border-bottom-color:transparent;opacity:.75}
-[data-toc].on>.toc-stroke{opacity:.95 !important;clip-path:inset(-4px -4px -4px -4px)}
 @property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
-.toc-stroke,[data-toc].on>.toc-stroke{clip-path:none !important;--a:0deg;-webkit-mask:conic-gradient(from -110deg at 50% 50%,#000 var(--a),transparent calc(var(--a) + .4deg)) center/calc(100% + 10px) calc(100% + 10px) no-repeat;mask:conic-gradient(from -110deg at 50% 50%,#000 var(--a),transparent calc(var(--a) + .4deg)) center/calc(100% + 10px) calc(100% + 10px) no-repeat;transition:opacity .15s ease,--a .8s cubic-bezier(.42,.05,.35,1)}
-[data-toc].on>.toc-stroke{--a:360deg}
-@media (prefers-reduced-motion:reduce){.toc-stroke,[data-toc].on>.toc-stroke{transition:none}}
 
 html { scroll-behavior: smooth; }
-body { margin: 0; background: #FAF7F2; -webkit-font-smoothing: antialiased; }
-::selection { background: #141414; color: #FAF7F2; }
-a { color: #141414; }
+body { margin: 0; background: #ffffff; -webkit-font-smoothing: antialiased; }
+::selection { background: #0f172a; color: #ffffff; }
+a { color: #0f172a; }
 a:hover { color: #5F4FD3; }
 
 @media (max-width: 1024px) {
-  .site-rail { position: sticky !important; top: 0 !important; width: auto !important; height: auto !important; flex-direction: row !important; align-items: center !important; justify-content: space-between !important; border-right: none !important; border-bottom: 1px solid #E3DED6 !important; padding: 14px 20px !important; }
   .rail-links { flex-direction: row !important; gap: 18px !important; margin-top: 0 !important; flex-wrap: nowrap !important; align-items: center; flex: 1 1 auto; min-width: 0; overflow-x: auto; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: none; -ms-overflow-style: none; padding: 10px 18px; margin: -10px -18px; }
   .rail-links::-webkit-scrollbar { display: none; }
   .rail-links > a { flex: none !important; white-space: nowrap !important; }
-  .site-rail > div:first-child { min-width: 0 !important; max-width: 100% !important; flex: 1 1 auto !important; }
   .site-main { margin-left: 0 !important; }
 }
 .breakout { box-sizing: border-box; width: 100%; margin-left: 0; }
@@ -93,71 +80,363 @@ a:hover { color: #5F4FD3; }
   .site-main [style*="1fr auto 1fr auto 1fr"] { grid-template-columns: 1fr !important; }
 }
 /* paper-grain */
-html body, [style*="background:#FAF7F2"], [style*="background: #FAF7F2"] {background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22360%22%20height%3D%22360%22%20viewBox%3D%220%200%20360%20360%22%3E%3Cfilter%20id%3D%22g%22%20x%3D%220%22%20y%3D%220%22%20width%3D%22100%25%22%20height%3D%22100%25%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.85%22%20numOctaves%3D%223%22%20seed%3D%227%22%20stitchTiles%3D%22stitch%22%2F%3E%3CfeColorMatrix%20values%3D%220%200%200%200%200.36%20%200%200%200%200%200.30%20%200%200%200%200%200.22%20%200.26%200%200%200%20-0.108%22%2F%3E%3C%2Ffilter%3E%3Cfilter%20id%3D%22f%22%20x%3D%220%22%20y%3D%220%22%20width%3D%22100%25%22%20height%3D%22100%25%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.02%200.6%22%20numOctaves%3D%222%22%20seed%3D%223%22%20stitchTiles%3D%22stitch%22%2F%3E%3CfeColorMatrix%20values%3D%220%200%200%200%201%20%200%200%200%200%200.99%20%200%200%200%200%200.96%20%200%200.28%200%200%20-0.12%22%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%22360%22%20height%3D%22360%22%20filter%3D%22url%28%23g%29%22%2F%3E%3Crect%20width%3D%22360%22%20height%3D%22360%22%20filter%3D%22url%28%23f%29%22%2F%3E%3C%2Fsvg%3E"),url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221600%22%20height%3D%221600%22%20viewBox%3D%220%200%201600%201600%22%3E%3Cfilter%20id%3D%22t%22%20x%3D%220%22%20y%3D%220%22%20width%3D%22100%25%22%20height%3D%22100%25%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.0035%22%20numOctaves%3D%223%22%20seed%3D%2211%22%20stitchTiles%3D%22stitch%22%2F%3E%3CfeColorMatrix%20values%3D%220%200%200%200%200.55%20%200%200%200%200%200.46%20%200%200%200%200%200.33%20%200.13%200%200%200%20-0.055%22%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%221600%22%20height%3D%221600%22%20filter%3D%22url%28%23t%29%22%2F%3E%3C%2Fsvg%3E") !important;background-size:360px 360px,1600px 1600px !important;background-repeat:repeat !important;background-attachment:fixed !important}
+html body, [style*="background:#ffffff"], [style*="background: #ffffff"] {background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22360%22%20height%3D%22360%22%20viewBox%3D%220%200%20360%20360%22%3E%3Cfilter%20id%3D%22g%22%20x%3D%220%22%20y%3D%220%22%20width%3D%22100%25%22%20height%3D%22100%25%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.85%22%20numOctaves%3D%223%22%20seed%3D%227%22%20stitchTiles%3D%22stitch%22%2F%3E%3CfeColorMatrix%20values%3D%220%200%200%200%200.36%20%200%200%200%200%200.30%20%200%200%200%200%200.22%20%200.26%200%200%200%20-0.108%22%2F%3E%3C%2Ffilter%3E%3Cfilter%20id%3D%22f%22%20x%3D%220%22%20y%3D%220%22%20width%3D%22100%25%22%20height%3D%22100%25%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.02%200.6%22%20numOctaves%3D%222%22%20seed%3D%223%22%20stitchTiles%3D%22stitch%22%2F%3E%3CfeColorMatrix%20values%3D%220%200%200%200%201%20%200%200%200%200%200.99%20%200%200%200%200%200.96%20%200%200.28%200%200%20-0.12%22%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%22360%22%20height%3D%22360%22%20filter%3D%22url%28%23g%29%22%2F%3E%3Crect%20width%3D%22360%22%20height%3D%22360%22%20filter%3D%22url%28%23f%29%22%2F%3E%3C%2Fsvg%3E"),url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221600%22%20height%3D%221600%22%20viewBox%3D%220%200%201600%201600%22%3E%3Cfilter%20id%3D%22t%22%20x%3D%220%22%20y%3D%220%22%20width%3D%22100%25%22%20height%3D%22100%25%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.0035%22%20numOctaves%3D%223%22%20seed%3D%2211%22%20stitchTiles%3D%22stitch%22%2F%3E%3CfeColorMatrix%20values%3D%220%200%200%200%200.55%20%200%200%200%200%200.46%20%200%200%200%200%200.33%20%200.13%200%200%200%20-0.055%22%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%221600%22%20height%3D%221600%22%20filter%3D%22url%28%23t%29%22%2F%3E%3C%2Fsvg%3E") !important;background-size:360px 360px,1600px 1600px !important;background-repeat:repeat !important;background-attachment:fixed !important}
 
 /* highlights + trimmed details */
 .hl-meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 36px}
-.hl-meta .k{margin:0 0 8px;font-size:13px;color:#6B6560}
-.hl-meta .v{margin:0;font-size:15.5px;line-height:1.6;color:#141414}
-@media (max-width:720px){.hl-meta{grid-template-columns:1fr}}
+.hl-meta .k{margin:0 0 8px;font-size:13px;color:#64748b}
+.hl-meta .v{margin:0;font-size:15.5px;line-height:1.6;color:#0f172a}
+@media (max-width:800px){.hl-meta{grid-template-columns:1fr}}
+
+/* ===== v3 case page ===== */
+:root{--ground:#ffffff;--panel:#f1f5f9;--ink:#0f172a;--body:#475569;--mute:#64748b;--hair:#e2e8f0;--sans:'Inter','Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+html body,html body .site-main,html body .site-main>div{background:#fff !important;background-image:none !important}
+html body,html body .site-main *:not(svg):not(svg *){font-family:var(--sans)}
+html body [style*="Martina"],html body h1,html body h2,html body h3,html body .cm-h1,html body .cm-h2,html body .cm-h3,html body .cm-ft,html body .cm-ftq,html body .cm-lead,html body .cm-disp{font-family:var(--sans) !important}
+html body{font-weight:500;color:var(--ink)}
+html body .site-main{margin-left:0 !important}
+.tnav{position:fixed;top:0;left:0;right:0;z-index:90;height:72px;pointer-events:none}
+.tn-in{position:relative;max-width:848px;margin:0 auto;height:72px;padding:0 24px;box-sizing:border-box;display:flex;align-items:center}
+.tn-name{pointer-events:auto;display:inline-flex;align-items:center;gap:10px;font-size:16px;font-weight:600;letter-spacing:-.01em;color:var(--ink) !important;text-decoration:none}
+.tn-pill{pointer-events:auto;position:absolute;left:50%;top:16px;transform:translateX(-50%);display:flex;gap:2px;height:40px;box-sizing:border-box;padding:4px;border-radius:999px;background:var(--panel)}
+.tn-pill a{display:flex;align-items:center;padding:0 16px;border-radius:999px;font-size:14px;font-weight:500;color:var(--body) !important;text-decoration:none}
+.tn-pill a.on{background:#fff;color:var(--ink) !important}
+.tfade{position:fixed;top:0;left:0;right:0;height:104px;z-index:80;pointer-events:none;background:linear-gradient(to bottom,#ffffff 38%,rgba(255,255,255,0))}
+
+/* columns */
+html body .site-main section[id]{box-sizing:border-box !important;max-width:848px !important;margin:0 auto !important;padding:112px 24px 0 !important;position:relative;container-type:normal}
+html body .site-main section#overview{padding:150px 24px 40px !important;container-type:inline-size}
+html body .site-main section#reflection{padding-bottom:120px !important}
+html body .site-main section[id]:not(#overview)::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(800px,calc(100% - 48px));height:1px;background:var(--hair);display:block}
+html body .site-main section[id]>div[style*="height:1px"]{display:none !important}
+html body .site-main section[id]>*{max-width:800px;margin-left:auto !important;margin-right:auto !important;box-sizing:border-box}
+html body .site-main section[id]>.breakout,html body .site-main section[id]>.cm-figgap,html body .site-main section[id]>figure,html body .site-main section[id]>.hl-lap,html body .site-main section[id]>.hl-stats,html body .site-main section[id]>div:has(>figure),html body .site-main section[id]>div:has(>iframe){max-width:800px !important}
+html body .breakout{width:100% !important;margin-left:auto !important;max-width:800px !important}
+html body .cm-p,html body section[id]>p:not(.cm-lab):not(.cm-wp):not(.cm-fine){font-size:17px !important;line-height:1.6 !important;font-weight:500 !important;color:var(--body) !important;margin-bottom:24px}
+html body .cm-p strong,html body .cm-p b,html body section[id]>p strong{color:var(--ink) !important;font-weight:600 !important}
+/* hero */
+html body #overview .hero-row>p:first-child{font-size:13.5px !important;letter-spacing:0 !important;text-transform:none !important;color:var(--mute) !important;font-weight:500 !important;margin:0 0 14px !important}
+html body #overview .hero-row>p:first-child *{color:var(--mute) !important}
+/* hero */
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:56px;align-items:start}
+.hero-l{min-width:0}
+.hero-r{padding-top:46px}
+html body #overview .hero-row{display:block !important}
+html body #overview .hero-row>p:first-child{font-size:13.5px !important;letter-spacing:0 !important;text-transform:none !important;color:var(--mute) !important;font-weight:500 !important;margin:0 0 14px !important}
+html body #overview .hero-row>p:first-child span{color:var(--mute) !important}
+html body #overview h1{font-size:clamp(40px,6.4vw,60px) !important;font-weight:600 !important;line-height:1.04 !important;letter-spacing:-.035em !important;white-space:normal !important;color:var(--ink) !important;margin:0 0 20px !important;max-width:none !important;text-wrap:balance}
+html body #overview .hero-row>p:last-child{font-size:21px !important;line-height:1.45 !important;font-weight:500 !important;color:var(--body) !important;max-width:none !important;margin:0 !important}
+html body #overview .hero-l .sum{margin:28px 0 0 !important;max-width:none !important;font-size:17px !important;line-height:1.6 !important;font-weight:500 !important;color:var(--body) !important;font-family:var(--sans) !important}
+html body .hl-meta{display:block !important;background:none !important;border:0 !important;border-radius:0 !important;margin:0 !important;max-width:none !important;overflow:visible}
+html body .hl-meta>div{display:block !important;border:0 !important;border-top:1px solid var(--hair) !important;padding:14px 0 16px !important}
+html body .hl-meta>div+div{border-left:0 !important}
+html body .hl-meta .k{margin:0 0 4px !important;font-size:13px !important;font-weight:500 !important;color:var(--mute) !important}
+html body .hl-meta .v{margin:0 !important;font-size:15px !important;line-height:1.45 !important;font-weight:600 !important;color:var(--ink) !important}
+
+html body #overview .hero-l{max-width:none !important}
+html body #overview h1{font-size:clamp(40px,6.4vw,60px) !important;font-weight:600 !important;line-height:1.04 !important;letter-spacing:-.035em !important;white-space:normal !important;color:var(--ink) !important;margin:0 0 20px !important;text-wrap:balance}
+html body #overview .hero-l>.sum{margin:28px 0 0 !important;font-size:17px !important;line-height:1.6 !important;font-weight:500 !important;color:var(--body) !important;max-width:none !important}
+html body #overview .hero-l>.sum strong{color:var(--ink) !important;font-weight:600 !important}
+html body #overview>*{max-width:none}
+/* impact band */
+html body #impact{max-width:none !important;width:100%;background:var(--panel) !important;padding:128px max(24px,calc((100% - 800px)/2)) 140px !important;margin:112px 0 0 !important}
+html body #impact::before{display:none !important}
+html body #impact>*{max-width:800px}
+html body #reflection{padding-top:128px !important}
+html body #reflection::before{display:none !important}
+/* left dash nav */
+html body .pillnav{counter-reset:nv;position:fixed !important;left:14px !important;top:38% !important;bottom:auto !important;transform:translateY(-50%) !important;display:block !important;box-sizing:border-box;width:46px;padding:16px 18px !important;background:transparent !important;border:0 !important;border-radius:20px !important;box-shadow:none !important;overflow:hidden;transition:width .2s ease,background .2s,box-shadow .2s;z-index:95}
+html body .pillnav a{display:flex !important;align-items:center;gap:0;height:26px;padding:0 !important;background:none !important;border-radius:0 !important;counter-increment:nv;color:var(--body) !important;white-space:nowrap}
+html body .pillnav .dt{display:block !important;flex:none;width:8px !important;height:2px !important;border-radius:2px !important;background:#cbd5e1 !important;transition:width .2s,background .2s}
+html body .pillnav a.on .dt{width:18px !important;background:var(--ink) !important}
+html body .pillnav .lbl{position:static !important;transform:none !important;background:none !important;color:var(--ink) !important;padding:0 !important;opacity:0;width:0;overflow:hidden;font-size:14px !important;font-weight:500 !important;pointer-events:none}
+html body .pillnav .lbl::before{content:counter(nv,decimal-leading-zero);display:inline-block;width:34px;color:var(--mute);font-weight:500}
+html body .pillnav:hover,html body .pillnav:focus-within{width:325px;background:#fff !important;box-shadow:0 18px 50px -12px rgba(15,23,42,.18),0 2px 8px rgba(15,23,42,.06) !important}
+html body .pillnav:hover a .dt,html body .pillnav:focus-within a .dt{margin-right:14px}
+html body .pillnav:hover .lbl,html body .pillnav:focus-within .lbl{opacity:1;width:auto}
+html body .pillnav:hover a.on .lbl{font-weight:600 !important}
+@media (max-width:999px){html body .pillnav{display:none !important}}
+/* close */
+html body .closer{background:none !important;border:0 !important;margin:0 auto !important;max-width:848px;padding:0 24px 72px;box-sizing:border-box;color:var(--ink)}
+html body footer.sf:not(.sf-rail){background:none !important;border-radius:0 !important;margin:0 !important;padding:0 0 40px !important}
+html body footer.sf:not(.sf-rail) .sf-in{max-width:848px !important;padding:0 24px !important}
+html body footer.sf:not(.sf-rail) .sf-in span,html body footer.sf:not(.sf-rail) .sf-in a{color:var(--mute) !important;font-size:13px !important;font-weight:500 !important}
+@media (max-width:700px){
+ .hero-grid{grid-template-columns:1fr;gap:28px}.hero-r{padding-top:0}
+ html body .site-main section[id]{padding:80px 20px !important}
+ html body .site-main section#overview{padding:120px 20px 24px !important}
+ html body #impact{padding:80px 20px 90px !important;grid-template-columns:1fr}
+ html body #impact>h2,html body #impact>p[style*="border-left"],html body #impact>p:last-child{grid-column:1;grid-row:auto}
+ html body #impact>p:last-child{text-align:left !important;margin-top:12px !important;max-width:none !important}
+ .tn-name span{display:none}
+}
+html body #impact>p:last-child,html body #impact>p[style*="border-left"]{text-transform:none !important;letter-spacing:0 !important;font-size:13px !important}
+
+html body .pillnav{width:54px}
+html body .pillnav .dt{width:18px !important;background:linear-gradient(90deg,#cbd5e1 8px,transparent 8px) !important}
+html body .pillnav a.on .dt{width:18px !important;background:linear-gradient(90deg,#0f172a 18px,transparent 18px) !important}
+html body .pillnav:hover,html body .pillnav:focus-within{width:325px}
+
+/* nav: hover shows only the hovered item's label, no panel */
+html body .pillnav:hover,html body .pillnav:focus-within{width:54px !important;background:transparent !important;box-shadow:none !important}
+html body .pillnav{overflow:visible !important}
+html body .pillnav a{position:relative}
+html body .pillnav:hover a .dt,html body .pillnav:focus-within a .dt{margin-right:0 !important}
+html body .pillnav .lbl,html body .pillnav:hover .lbl,html body .pillnav:focus-within .lbl{position:absolute !important;left:30px !important;top:50% !important;transform:translateY(-50%) !important;width:auto !important;overflow:visible !important;opacity:0 !important;font-size:14px !important;font-weight:500 !important;color:var(--ink) !important;background:none !important;padding:0 !important;pointer-events:none;white-space:nowrap;transition:opacity .15s}
+html body .pillnav .lbl::before{display:none !important;content:none !important}
+html body .pillnav a:hover .lbl,html body .pillnav a:focus-visible .lbl{opacity:1 !important}
+html body .pillnav a:hover .dt{background:linear-gradient(90deg,#0f172a 18px,transparent 18px) !important}
+
+html body{background-image:none !important}
+html body .site-main section[id]{padding-bottom:112px !important}
+html body .site-main section#reflection{padding-bottom:120px !important}
+html body .pillnav a::before,html body .pillnav .toc-stroke{display:none !important}
+
+html body #impact{margin-top:0 !important}
+html body .site-main :is([style*="color:#3E6FD9" i],[style*="color: #3E6FD9" i],[style*="color:#5F4FD3" i],[style*="color: #5F4FD3" i],[style*="color:#2F7E68" i],[style*="color: #2F7E68" i]):not(svg *):not(.p3-role){color:var(--ink) !important}
+html body #highlights div[style*="auto-fit"]{grid-template-columns:1fr 1fr !important;gap:12px !important;max-width:800px;margin:0 auto}
+html body #highlights div[style*="auto-fit"]>div{background:var(--panel) !important;border:0 !important;border-radius:28px !important;padding:28px !important;display:block !important}
+html body #highlights div[style*="auto-fit"]>div:last-child:nth-child(odd){grid-column:1/-1}
+html body #highlights div[style*="auto-fit"] [data-fit-metric]{color:var(--ink) !important;font-weight:600 !important;letter-spacing:-.03em;margin:10px 0 !important;font-family:var(--sans) !important}
+html body #highlights div[style*="auto-fit"] span{font-size:13.5px !important;letter-spacing:0 !important;font-weight:500 !important;color:var(--mute) !important}
+html body #highlights div[style*="auto-fit"] p:last-child{font-size:15px !important;color:var(--body) !important}
+html body #personas .breakout>div,html body #strategy div[style*="border:1px solid"]{border-radius:28px !important}
+html body #personas .breakout>div{background:var(--panel) !important;border:0 !important}
+html body #highlights [data-hero-video]{width:38% !important}
+html body .site-main section[id]:not(#overview) h2[style]{font-size:clamp(30px,4vw,40px) !important;font-weight:600 !important;line-height:1.12 !important;letter-spacing:-.025em !important;color:var(--ink) !important}
+html body .site-main section[id]>div[data-reveal]:not(.breakout):not(.cm-figgap):not([style*="height"]) p[style*="font-size:12px"]{font-size:13.5px !important;letter-spacing:0 !important;font-weight:500 !important}
+
+html body .site-main section[id]>div:has(.breakout),html body .site-main section[id]>div:has(iframe){max-width:800px !important}
+html body .site-main section[id]>div:has(.breakout)>:not(.breakout),html body .site-main section[id]>div:has(iframe)>:not(.breakout):not(div){max-width:800px;margin-left:auto !important;margin-right:auto !important}
+html body .site-main section[id] div[data-reveal]>p[style*="16.5px"],html body .site-main section[id]>p[style*="16.5px"]{font-size:17px !important;line-height:1.6 !important;color:var(--body) !important;font-weight:500}
+html body .site-main section[id] div[data-reveal]>h3[style]{font-size:22px !important;letter-spacing:-.015em !important}
+html body #personas .breakout{max-width:800px !important}
+@media (max-width:700px){html body .site-main section[id]{padding-left:20px !important;padding-right:20px !important}html body #impact{padding:80px 20px 90px !important}}
+
+/* v4: no matte behind images; one 600px column for prose + figures */
+html body .panel,html body .panel.sm,html body .panel.dg,html body .panel[style],html body .cm-fig,html body .hl-fig,html body .cm-fig.p3-alt1,html body section[id]>figure{background:transparent !important;background-image:none !important;border-radius:0 !important;padding:0 !important;box-shadow:none !important;border:0 !important;width:100% !important;max-width:800px !important;margin-left:auto !important;margin-right:auto !important;box-sizing:border-box !important}
+html body .hl-lap,html body .fig.wide.mbk,html body section[id]>figure.hl-lap,html body .breakout,html body [data-reveal]>div[style*="aspect-ratio:1240"]{max-width:800px !important;width:100% !important;margin-left:auto !important;margin-right:auto !important}
+html body section[id] img[src*="site-map"]{max-width:100% !important}
+
+html body .site-main section[id]>.breakout,html body .site-main section[id]>.hl-lap,html body .site-main section[id]>figure,html body .site-main section[id]>div:has(>iframe),html body .site-main section[id]>div:has(>img){max-width:800px !important;width:100% !important;margin-left:auto !important;margin-right:auto !important}
+
+/* v7: one 800px content column everywhere except banded sections */
+html body .site-main section[id],html body section[id]{max-width:864px !important}
+html body .site-main section[id]>p.eyebrow,html body .site-main section[id]>h2,html body .site-main section[id]>.intro,html body .site-main section[id]>.cm-lab,html body .site-main section[id]>.cm-h2{max-width:800px !important}
+
+html body .hero-grid{width:100% !important;max-width:800px !important;margin-left:auto !important;margin-right:auto !important}
+
+html body section#incentive{max-width:none !important;padding-left:0 !important;padding-right:0 !important;width:100% !important}
+html body section[id] p[style*="ch"]{max-width:800px !important}
+/* single section divider */
+html body section[id]:not(#overview)::before{content:"" !important;position:absolute !important;top:0 !important;left:50% !important;right:auto !important;transform:translateX(-50%) !important;width:min(800px,calc(100% - 48px)) !important;height:1px !important;background:#e2e8f0 !important;display:block !important}
+html body section[id]{position:relative}
+/* uniform section rhythm */
+html body .site-main section[id]:not(#overview){padding-top:112px !important;padding-bottom:112px !important}
+html body .site-main section#reflection{padding-bottom:120px !important}
+html body .site-main section#incentive::before{width:800px !important}
+html body .site-main section#impact::before{width:min(800px,calc(100% - 48px)) !important}
+/* no trailing margin inside sections */
+html body section[id]:not(#overview)>:last-child,html body section[id]:not(#overview)>:last-child>:last-child,html body section[id]:not(#overview)>:last-child>:last-child>:last-child,html body section[id]:not(#overview)>:last-child>:last-child>:last-child>:last-child{margin-bottom:0 !important}
+html body .site-main section#reflection:not(#x){padding-bottom:120px !important}
+/* more case studies */
+html body .closer.morecs{max-width:none !important;width:100% !important;padding:0 24px 120px !important;margin:0 auto !important;box-sizing:border-box}
+html body .morecs .mc-grid{width:min(1040px,100%);margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;border-top:0}
+html body .morecs a.mc{display:block;text-decoration:none;color:var(--ink,#0f172a) !important;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+html body .morecs a.mc:hover{transform:translateY(-4px)}
+html body .morecs a.mc img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:10px;background:#f1f5f9}
+html body .morecs a.mc span{display:block;margin:16px 0 0;font-size:20px;line-height:1.25;font-weight:600;letter-spacing:-.01em;color:#0f172a}
+@media (max-width:900px){html body .morecs .mc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){html body .morecs .mc-grid{grid-template-columns:1fr;gap:32px}}
+/* more-case-studies: live covers, scalable one-line titles */
+html body .morecs a.mc{container-type:inline-size}
+html body .morecs a.mc img,html body .morecs a.mc video{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:10px;background:#f1f5f9}
+html body .morecs a.mc span{font-size:min(19px,4.6cqw) !important;white-space:nowrap !important;margin-top:14px !important}
+html body section.closer.morecs>.mc-grid{max-width:1040px !important;width:100% !important;padding:0 !important;margin:0 auto !important;box-sizing:border-box !important}
+html body section.closer.morecs{padding:0 24px 120px !important}
+/* ===== Type & spacing guidelines (all case pages) =====
+   family: Inter (var(--sans)) only
+   h1 52/600 · h2 40/600 · h3 22/600 · lead 21/600 · body 17/500 · support 15/500 · label 13.5/500
+   stat number 32/600 · colors: ink #0f172a, body #475569, mute #64748b
+   rhythm: eyebrow→h2 16 · h2→content 32 */
+html body section[id]:not(#_) [style*="Geist"],html body section[id]:not(#_) [style*="Martina"]{font-family:var(--sans) !important}
+html body section#overview:not(#_) h1{font-size:52px !important;line-height:1.08 !important;font-weight:600 !important;letter-spacing:-.035em !important;margin:0 0 20px !important;color:#0f172a !important}
+html body section#overview:not(#_) h1+p:not(.sum):not(.cm-fine):not(.hnote){font-size:21px !important;line-height:1.4 !important;font-weight:500 !important;color:#475569 !important}
+html body section#overview:not(#_) .hnote,html body section#overview:not(#_) .cm-fine,html body section#overview:not(#_) .k{font-size:13.5px !important}
+html body section[id]:not(#_) .eyebrow,html body section[id]:not(#_) .cm-lab{font-family:var(--sans) !important;font-size:13.5px !important;line-height:1.4 !important;font-weight:500 !important;letter-spacing:0 !important;color:#64748b !important;margin:0 0 16px !important;text-transform:none !important}
+html body section[id]:not(#_) .eyebrow-s{font-family:var(--sans) !important;font-size:13.5px !important;font-weight:500 !important;letter-spacing:0 !important;color:#64748b !important}
+html body section[id]:not(#_) h2{font-family:var(--sans) !important;font-size:40px !important;line-height:1.15 !important;font-weight:600 !important;letter-spacing:-1px !important;color:#0f172a !important;margin:0 0 32px !important}
+html body section[id]:not(#_) h2+*,html body section[id]:not(#_) h2+.p1>:first-child,html body section[id]:not(#_) h2+.p1>.panel:first-child{margin-top:0 !important}
+html body section[id]:not(#_) h3{font-family:var(--sans) !important;font-size:22px !important;line-height:1.3 !important;font-weight:600 !important;letter-spacing:-.33px !important}
+html body section[id]:not(#_) span[style*="font-size:26px"]{font-size:22px !important}
+html body section[id]:not(#_) p[style*="font-size:32px"][style*="Geist"]{font-size:28px !important;font-weight:600 !important;letter-spacing:-.02em}
+html body section[id]:not(#_) p[style*="clamp(46px,5vw,68px)"]{font-size:32px !important;line-height:1.1 !important;font-weight:600 !important;letter-spacing:-.03em !important}
+html body section[id]:not(#_) span[style*="font-size:11px"][style*="letter-spacing:0.04em"]{font-size:12px !important;font-weight:500 !important}
+html body section#impact:not(#_) .st,html body section#highlights:not(#_) .st,html body .sc .st,html body .sc .t,html body .hl-stats .t{font-size:15px !important;line-height:1.5 !important;font-weight:500 !important;color:#475569 !important}
+html body section[id]:not(#_) .opt-grid p{font-size:15px !important;line-height:1.5 !important;font-weight:500 !important;color:#475569 !important}
+html body section[id]:not(#_) span[style*="letter-spacing:0.04em"]{letter-spacing:0 !important}
+html body section[id]:not(#_) .sc .st,html body section[id]:not(#_) .sc p:not(.sn){font-size:15px !important}
+html body section[id]:not(#_) em,html body section[id]:not(#_) p[style*="font-size:13px"],html body #overview:not(#_) .hnote{font-size:13.5px !important}
+/* hero intro: subtitle + summary both body text */
+html body section#overview:not(#_) h1+p:not(.sum):not(.cm-fine):not(.hnote),html body section#overview:not(#_) .cm-sub{font-size:17px !important;line-height:1.6 !important;font-weight:500 !important;color:#475569 !important;margin:0 0 16px !important}
+html body section#overview:not(#_) .sum{font-size:17px !important;line-height:1.6 !important;margin-top:0 !important}
+/* nav pill right-aligned */
+html body .tn-pill{left:auto !important;right:24px !important;transform:none !important}
+/* overview meta: Role / Scope / Team in one row under the intro */
+html body #overview .hero-grid{display:block !important;max-width:800px !important}
+html body #overview .hero-l{max-width:none !important;width:100% !important}
+html body #overview .hero-r{width:100% !important;max-width:none !important;margin:44px 0 0 !important;padding:0 !important}
+html body #overview .hl-meta{display:grid !important;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr) minmax(0,1.2fr) !important;gap:32px !important;margin:0 !important;border:0 !important;border-top:1px solid #e2e8f0 !important;padding:20px 0 0 !important}
+html body #overview .hl-meta>div{display:block !important;border:0 !important;padding:0 !important;margin:0 !important}
+html body #overview .hl-meta .k{font-size:13.5px !important;font-weight:500 !important;color:#64748b !important;margin:0 0 6px !important}
+html body #overview .hl-meta .v{font-size:15px !important;line-height:1.5 !important;font-weight:600 !important;color:#0f172a !important;margin:0 !important}
+@media (max-width:700px){html body #overview .hl-meta{grid-template-columns:1fr !important;gap:18px !important}}
+/* desktop: highlight stat cards in one row */
+@media (min-width:1025px){
+html body .bento,html body .bento.b3,html body .hl-stats,html body #highlights div:has(>div>[data-fit-metric]){display:grid !important;grid-template-columns:repeat(3,minmax(0,1fr)) !important;gap:16px !important}
+html body .bento>*,html body .hl-stats>*,html body #highlights div:has(>div>[data-fit-metric])>*{grid-column:auto !important;min-width:0}
+html body .bento .sc:nth-child(3),html body .bento.b3 .sc:nth-child(3){grid-column:auto !important}
+}
+/* v8 next-studies width */
+html body section.closer.morecs>.mc-grid{max-width:800px !important}
+/* v9: style-guide unification */
+html body section[id]:not(#_):not(#__)>h2,html body section[id]:not(#_):not(#__)>p.eyebrow,html body section[id]:not(#_):not(#__)>p.cm-lab{margin-left:auto !important;margin-right:auto !important}
+html body,html body :where(p,span,a,div,li,h1,h2,h3,h4,em,strong,b,i,small,button,label,figcaption,input,textarea){font-family:var(--sans) !important}
+html body .morecs a.mc span{font-size:17px !important;line-height:1.3 !important;white-space:normal !important;margin-top:14px !important}
+html body figcaption,html body .fx-cap,html body .cm-fine{font-size:13.5px !important;line-height:1.5 !important;font-weight:500 !important;color:#64748b !important}
+
+/* v14 bands */
+html body .fx-band{display:flow-root;position:relative;box-shadow:0 0 0 100vmax var(--fxb);clip-path:inset(0 -100vmax);background:var(--fxb);margin:56px 0 !important;padding:64px 0}
+html body .fx-pale{--fxb:#f5f7fc}
+html body .fx-band .breakout{margin-left:auto !important;margin-right:auto !important}
+html body .fx-wide .breakout{width:min(1040px,calc(100vw - 48px)) !important;max-width:none !important;position:relative;left:50%;transform:translateX(-50%);margin:0 !important}
+@media (min-width:900px){html body .jm p{font-size:15px !important;line-height:1.55 !important}
+html body .jm>div:first-child p:first-child{font-size:17px !important}
+html body .jm>div:first-child p:last-child{font-size:14px !important}
+html body .jm>p:last-child{font-size:16px !important;margin-top:26px !important}}
+html body .site-main .jm em[style],html body .jm em{color:#5F4FD3 !important;font-style:italic}
+html body .fx-pale .sketch-wrap{border:1px solid #dbe2f0 !important}
+html body .sm-card{background:#fff !important;border-radius:20px !important;padding:28px !important;box-sizing:border-box;aspect-ratio:auto !important;height:auto !important;overflow:hidden !important}
+html body .sm-card img{position:static !important;width:100% !important;height:auto !important}
+@media (min-width:900px){html body .jm p{font-size:16.5px !important}
+html body .jm>div:first-child p:first-child{font-size:19px !important}
+html body .jm>div:first-child p:last-child{font-size:15px !important}
+html body .jm>p:last-child{font-size:17.5px !important}
+html body .jm div[style*="background:#f1f5f9"] p:first-child{font-size:16px !important}
+}
+@media (min-width:900px){html body .site-main .jm div p[style*="font-weight:600"]{font-size:17px !important}html body .site-main .jm div p[style*="font-size:12px"],html body .site-main .jm div p[style*="font-size:12.5px"]{font-size:16.5px !important}}
+@media (min-width:900px){html body .site-main .jm div p[style*="font-size:13px"]{font-size:17px !important}}
+
+/* v15 closing dark section */
+html body section.closer.morecs{position:relative;background:#161b33 !important;box-shadow:0 0 0 100vmax #161b33;clip-path:inset(0 -100vmax);margin:160px auto 0 !important;padding:112px 24px 0 !important;color:#f4f7ff}
+html body section.closer.morecs .mc-lab{width:min(1040px,100%);margin:0 auto 32px;font-size:13.5px;font-weight:500;letter-spacing:.02em;color:#9fb0d6}
+html body section.closer.morecs>.mc-grid{max-width:1040px !important;gap:32px}
+html body section.closer.morecs a.mc span{color:#f4f7ff !important;font-size:19px !important;margin-top:18px !important}
+html body section.closer.morecs a.mc img,html body section.closer.morecs a.mc video{background:#232b4d;border-radius:14px}
+html body section.closer.morecs footer.sf{display:block !important;width:min(1040px,100%);margin:112px auto 0 !important;padding:28px 0 40px !important;background:none !important;border-top:1px solid rgba(159,176,214,.22)}
+html body section.closer.morecs footer.sf .sf-in{max-width:none;padding:0 !important;color:#9fb0d6;font-size:13px;font-weight:400}
+html body section.closer.morecs footer.sf .sf-in span{color:#9fb0d6}
+@media (max-width:900px){html body section.closer.morecs{margin-top:112px !important;padding-top:80px !important}html body section.closer.morecs footer.sf{margin-top:72px !important}}
+html body section.closer.morecs footer.sf:not(.sf-rail) .sf-in{max-width:none !important;padding:0 !important}
+html body section.closer.morecs footer.sf:not(.sf-rail) .sf-in span,html body section.closer.morecs footer.sf:not(.sf-rail) .sf-in a{color:#9fb0d6 !important}
+html body section.closer.morecs footer.sf:not(.sf-rail){padding:28px 0 40px !important;margin:112px auto 0 !important}
+@media (max-width:900px){html body section.closer.morecs footer.sf:not(.sf-rail){margin-top:72px !important}}
+html body section.closer.morecs{display:block !important;text-align:left !important}
+html body section.closer.morecs p.mc-lab{margin:0 auto 32px !important;width:min(1040px,100%) !important;max-width:none !important;text-transform:none !important;letter-spacing:.02em !important}
+html body .fx-pale .sm-card{background:transparent !important;padding:0 !important;border-radius:0 !important}
+html body #highlights [data-fit-metric]{font-size:32px !important;line-height:1.1 !important;letter-spacing:-.01em !important;overflow-wrap:normal !important;white-space:nowrap}
+html body #highlights div[style*="auto-fit"]>div{display:block !important;gap:0 !important}
+
+html body .smx{--ln:#8a80cf;--ink:#1c1740;--sub:#5f5b86;max-width:1040px;margin:0 auto;font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;color:var(--ink)}
+html body .smx .n{box-sizing:border-box;display:block;border-radius:14px;padding:16px 20px;background:#fff;border:1px solid #cfc8ec;min-height:68px}
+html body .smx .n b{display:block;font-weight:600;font-size:16.5px;line-height:1.3;letter-spacing:-.005em}
+html body .smx .n span{display:block;margin-top:4px;font-size:13px;line-height:1.4;font-weight:400;color:var(--sub);letter-spacing:0}
+html body .smx .n.t{background:#ebe7f9;border-color:#c5bde9}
+html body .smx .n.dash{border-style:dashed;border-color:#9b92d6}
+html body .smx .root{display:flex;justify-content:center;position:relative;padding-bottom:40px;margin-top:8px}
+html body .smx .root .n{background:#231c58;border-color:#231c58;color:#fff;text-align:center;padding:18px 40px;border-radius:16px;min-width:300px}
+html body .smx .root .n span{color:#cbc6ee}
+html body .smx .root::after{content:"";position:absolute;left:50%;bottom:0;height:40px;border-left:2px solid var(--ln)}
+html body .smx .cols{display:grid;grid-template-columns:1.4fr .9fr 1.05fr;gap:48px;position:relative}
+html body .smx .col{position:relative;padding-top:40px}
+html body .smx .col::before{content:"";position:absolute;top:0;left:50%;height:40px;border-left:2px solid var(--ln)}
+html body .smx .col::after{content:"";position:absolute;top:0;height:0;border-top:2px solid var(--ln);left:-24px;right:-24px;margin-top:-1px}
+html body .smx .col:first-child::after{left:50%}
+html body .smx .col:last-child::after{right:50%}
+html body .smx .col>.n.tab{background:#ebe7f9;border:2px solid #2d2570;text-align:center;padding:15px 20px}
+html body .smx ul{list-style:none;margin:0;padding:0}
+html body .smx .kids{padding-left:0}
+html body .smx li{position:relative;padding:20px 0 0 38px}
+html body .smx li>ul{margin-top:0;padding-left:0}
+html body .smx li::before{content:"";position:absolute;left:16px;top:0;bottom:0;border-left:2px solid var(--ln)}
+html body .smx li:last-child::before{bottom:auto;height:54px}
+html body .smx li::after{content:"";position:absolute;left:16px;top:54px;width:22px;border-top:2px solid var(--ln)}
+html body .smx li>ul>li{padding-left:38px}
+@media (max-width:899px){html body .smx .cols{grid-template-columns:1fr;gap:44px}html body .smx .col::before,html body .smx .col::after{display:none}html body .smx .col{padding-top:0}html body .smx .root{padding-bottom:36px}html body .smx .root::after{height:36px}html body .smx li{padding-left:36px}html body .smx li::before,html body .smx li::after{left:14px}html body .smx li::after{width:22px}html body .smx li>ul>li{padding-left:36px}html body .smx .n{padding:14px 18px}html body .smx .root .n{min-width:0;width:100%}}
+
+html body #personas [style*="font-size:11px"],html body #personas [style*="font-size: 11px"]{font-size:12.5px !important}
+html body #personas [style*="font-size:12px"],html body #personas [style*="font-size: 12px"]{font-size:13px !important}
+@media (max-width:900px){
+html body .site-main h1{font-size:40px !important;line-height:1.12 !important}
+html body section[id]:not(#_):not(#overview){padding-top:96px !important}
+html body section[id]:not(#_)>h2{font-size:34px !important;line-height:1.2 !important;margin-bottom:24px !important}
+html body .fx-band{margin-top:48px !important;margin-bottom:48px !important;padding-top:52px !important;padding-bottom:52px !important}
+html body .bento,html body .bento.b3,html body .hl-stats,html body #highlights div:has(>div>[data-fit-metric]),html body #highlights div[style*="auto-fit"]{grid-template-columns:minmax(0,1fr) !important;gap:14px !important}
+html body .bento>*,html body .bento .sc,html body .hl-stats>*,html body #highlights div:has(>div>[data-fit-metric])>*,html body #highlights div[style*="auto-fit"]>div{grid-column:auto !important}
+html body section.closer.morecs>.mc-grid,html body .morecs .mc-grid{grid-template-columns:minmax(0,1fr) !important;gap:40px !important}
+}
+@media (max-width:600px){
+html body .site-main h1{font-size:34px !important}
+html body section[id]:not(#_):not(#overview){padding-top:72px !important}
+html body section[id]:not(#_)>h2{font-size:28px !important;margin-bottom:20px !important}
+html body .fx-band{margin-top:40px !important;margin-bottom:40px !important;padding-top:40px !important;padding-bottom:40px !important}
+}
+@media (max-width:900px){html body section#overview:not(#_) h1{font-size:40px !important}}
+@media (max-width:600px){html body section#overview:not(#_) h1{font-size:34px !important;margin-bottom:16px !important}}
+@media (max-width:900px){html body .site-main section[id]:not(#overview):not(#_) h2[style]{font-size:34px !important;line-height:1.2 !important}}
+@media (max-width:600px){html body .site-main section[id]:not(#overview):not(#_) h2[style]{font-size:28px !important}}
+.cm-hint{display:none;margin:12px 0 0;font-size:13px;line-height:1.4;color:#64748b}
+@media (max-width:700px){html body .cm-hint{display:block !important;font-size:13px}}
+html body .fx-wide .cm-hint{width:min(1040px,calc(100vw - 48px));margin-left:auto;margin-right:auto;box-sizing:border-box}
+html body .tfade{height:76px !important;background:#fff !important}
+html body section#reflection{padding-bottom:24px !important}
+html body section.closer.morecs{margin-top:72px !important}
+html body section.closer.morecs footer.sf{margin-top:72px !important}
+@media (max-width:900px){html body section.closer.morecs{margin-top:56px !important;padding-top:72px !important}html body section.closer.morecs footer.sf{margin-top:56px !important}}
 </style>
 </helmet>
 
-<div style="background:#FAF7F2; color:#141414; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; min-height:100vh" data-screen-label="Case Study — The Two-Minute Deal">
+<div style="background:#ffffff; color:#0f172a; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; min-height:100vh" data-screen-label="Case Study — The Two-Minute Deal">
 
-  <aside class="site-rail" style="position:fixed; top:0; left:0; bottom:0; width:224px; box-sizing:border-box; z-index:50; background:#FAF7F2; border-right:1px solid #E3DED6; padding:36px 32px; display:flex; flex-direction:column; justify-content:space-between">
-    <div>
-      <a href="index.html" style="display:inline-flex; align-items:center; gap:8px; color:#141414; text-decoration:none; font-size:13px; font-weight:400" style-hover="color:#5F4FD3; text-decoration:underline; text-underline-offset:6px; text-decoration-thickness:1.5px">← (Home)</a>
-      <div class="rail-links" style="display:flex; flex-direction:column; align-items:flex-start; gap:2px; margin-top:44px">
-        <a data-toc="overview" href="#overview" style="position:relative; isolation:isolate; display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span class="toc-stroke" aria-hidden="true"></span><span style="font-size:11px; letter-spacing:0">⁽¹⁾</span>Overview</a> <a data-toc="highlights" href="#highlights" style="position:relative; isolation:isolate; display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span class="toc-stroke" aria-hidden="true"></span><span style="font-size:11px; letter-spacing:0">⁽²⁾</span>Highlights</a>
-        <a data-toc="personas" href="#personas" style="position:relative; isolation:isolate; display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span class="toc-stroke" aria-hidden="true"></span><span style="font-size:11px; letter-spacing:0">⁽³⁾</span>Problem</a>
-        <a data-toc="strategy" href="#strategy" style="position:relative; isolation:isolate; display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span class="toc-stroke" aria-hidden="true"></span><span style="font-size:11px; letter-spacing:0">⁽⁴⁾</span>Strategy</a>
-        <a data-toc="process" href="#process" style="position:relative; isolation:isolate; display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span class="toc-stroke" aria-hidden="true"></span><span style="font-size:11px; letter-spacing:0">⁽⁵⁾</span>Solution</a>
-        <a data-toc="exploration" href="#exploration" style="position:relative; isolation:isolate; display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span class="toc-stroke" aria-hidden="true"></span><span style="font-size:11px; letter-spacing:0">⁽⁶⁾</span>Process</a>
-        <a data-toc="finaldesign" href="#finaldesign" style="position:relative; isolation:isolate; display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span class="toc-stroke" aria-hidden="true"></span><span style="font-size:11px; letter-spacing:0">⁽⁷⁾</span>Final design</a>
-        <a data-toc="reflection" href="#reflection" style="position:relative; isolation:isolate; display:flex; align-items:center; gap:10px; padding:6px 0; color:#6B6560; text-decoration:none; font-size:12px; font-weight:300; letter-spacing:0.02em; transition:color .25s"><span class="toc-stroke" aria-hidden="true"></span><span style="font-size:11px; letter-spacing:0">⁽⁸⁾</span>Reflection</a>
-      </div>
-    </div>
-    
-  <footer class="sf sf-rail"><div class="sf-in"><p class="sf-credit">Designed and vibe coded<br>by Yunlei</p><p class="sf-meta">Seattle, WA &middot; <span data-sf-time="1">&mdash;</span><br>&copy; 2026</p></div></footer>
-  </aside>
+  <header class="tnav"><div class="tn-in"><a class="tn-name" href="index.html" aria-label="Yunlei Shen — home"><img src="logo-s.svg" alt="" style="height:26px;width:auto;display:block"><span>Yunlei Shen</span></a><nav class="tn-pill" aria-label="Site"><a class="on" href="index.html">Work</a><a href="about.html">About</a></nav></div></header><div class="tfade" aria-hidden="true"></div><nav class="pillnav" aria-label="Sections"><a data-toc="overview" href="#overview" aria-label="Overview"><span class="dt"></span><span class="lbl">Overview</span></a><a data-toc="highlights" href="#highlights" aria-label="Highlights"><span class="dt"></span><span class="lbl">Highlights</span></a><a data-toc="personas" href="#personas" aria-label="Problem"><span class="dt"></span><span class="lbl">Problem</span></a><a data-toc="strategy" href="#strategy" aria-label="Strategy"><span class="dt"></span><span class="lbl">Strategy</span></a><a data-toc="process" href="#process" aria-label="Solution"><span class="dt"></span><span class="lbl">Solution</span></a><a data-toc="exploration" href="#exploration" aria-label="Process"><span class="dt"></span><span class="lbl">Process</span></a><a data-toc="finaldesign" href="#finaldesign" aria-label="Final design"><span class="dt"></span><span class="lbl">Final design</span></a><a data-toc="reflection" href="#reflection" aria-label="Reflection"><span class="dt"></span><span class="lbl">Reflection</span></a></nav>
   <div class="site-main" style="margin-left:224px">
 
-  <div style="position:relative; z-index:1; background:#FAF7F2">
+  <div style="position:relative; z-index:1; background:#ffffff">
 
-  <section id="overview" style="max-width:820px; margin:0 auto; padding:160px 32px 0; container-type:inline-size" data-screen-label="Hero">
-
-    <div class="hero-row">
-      <p data-reveal="" style="margin:0; font-size:12px; font-weight:300; letter-spacing:0.02em; color:#6B6560">04 &mdash; Anonymous Agent<span style="margin-left:14px; letter-spacing:0">(5 min read) &middot; <span style="color:#5F4FD3">(MVP shipped)</span></span></p>
-      <h1 data-reveal="" style="margin:0; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight:600; font-size:clamp(18px, 6.2cqw, 42px); white-space:nowrap; line-height:1.1; letter-spacing:-0.02em; color:#141414">The Two-Minute Deal</h1>
-    </div>
-
-    
-
-    <p data-reveal="" style="margin:56px 0 0; max-width:40em; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-size:16.5px; line-height:1.75; color:#141414; text-wrap:pretty">A sponsorship between a nano-influencer and a local business used to be negotiated from scratch in cold DMs, and could take up to five weeks. I designed a mobile marketplace that closes the same deal in about two minutes, not by speeding negotiation up but by designing it out of the transaction. After launch, daily users grew by 20&ndash;30%.</p>
-
-    <div data-reveal="" style="height:1px; background:#E3DED6; margin:56px 0 32px"></div>
-    <div data-reveal="" class="hl-meta"><div><p class="k">(My role)</p><p class="v">Product Designer</p></div><div><p class="k">(Scope)</p><p class="v">Mobile marketplace MVP in three months, 2022&ndash;23: deal mechanism, flows, UI, design system.</p></div><div><p class="k">(My responsibility)</p><p class="v">User interviews and journey map, the no-negotiation deal mechanism, and the design system. Partnered with the Founder (business model) and Engineering (MVP build).</p></div></div>
-  </section>
-<section id="highlights" style="max-width:820px; margin:0 auto; padding:140px 32px 0" data-screen-label="Highlights"><div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div><p data-reveal="" style="margin:0 0 16px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#5F4FD3">(Highlights)</p><h2 data-reveal="" style="margin:0 0 28px; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">The final design, and what it delivered</h2><div data-reveal="" style="margin:0; overflow:hidden">
+  <section id="overview" style="max-width:820px; margin:0 auto; padding:160px 32px 0; container-type:inline-size" data-screen-label="Hero"><div class="hero-grid"><div class="hero-l"><div class="hero-row">
+      <p data-reveal="" style="margin:0; font-size:12px; font-weight:300; letter-spacing:0.02em; color:#64748b">04 &mdash; Anonymous Agent<span style="margin-left:14px; letter-spacing:0">(5 min read) &middot; <span style="color:#5F4FD3">(MVP shipped)</span></span></p>
+      <h1 data-reveal="" style="margin:0; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight:600; font-size:clamp(18px, 6.2cqw, 42px); white-space:nowrap; line-height:1.1; letter-spacing:-0.02em; color:#0f172a">The Two-Minute Deal</h1>
+    </div><p class="sum" data-reveal="" style="margin:56px 0 0; max-width:40em; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-size:16.5px; line-height:1.75; color:#0f172a; text-wrap:pretty">A sponsorship between a nano-influencer and a local business used to be negotiated from scratch in cold DMs, and could take up to five weeks. I designed a mobile marketplace that closes the same deal in about two minutes, not by speeding negotiation up but by designing it out of the transaction. After launch, daily users grew by 20&ndash;30%.</p></div><aside class="hero-r"><div data-reveal="" class="hl-meta"><div><p class="k">(Role)</p><p class="v">Sole product designer</p></div><div><p class="k">(Scope)</p><p class="v">Product strategy &middot; Interaction design &middot; Design system</p></div><div><p class="k">(Team)</p><p class="v">Founder / PM &middot; Engineering</p></div></div></aside></div>
+</section>
+<section id="highlights" style="max-width:820px; margin:0 auto; padding:140px 32px 0" data-screen-label="Highlights"><p data-reveal="" class="eyebrow" style="margin:0 0 16px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#5F4FD3">(Highlights)</p><h2 data-reveal="" style="margin:0 0 28px; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">The final design, and what it delivered</h2><div data-reveal="" style="margin:0; overflow:hidden">
       <div style="display:flex; justify-content:center; padding:0 32px">
         <video data-hero-video="1" src="cafe-to-entry-flow.webm" autoplay muted loop playsinline preload="auto" aria-label="Anonymous Agent app flow: Cafe, Matcha Mori, Choose a tier, Entry" style="display:block; width:38%; max-width:100%; aspect-ratio:9/16; margin:-2% 0; background:transparent"></video>
       </div>
     </div><div style="height:36px"></div><div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(200px,100%), 1fr)); gap:16px">
       <div data-reveal="" style="padding:6px 0; display:flex; flex-direction:column; gap:14px">
-        <span style="font-size:12px; font-weight:300; letter-spacing:0.08em; color:#6B6560">(Deal time)</span>
+        <span style="font-size:12px; font-weight:300; letter-spacing:0.08em; color:#64748b">(Deal time)</span>
         <p data-fit-metric="1" style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:500; font-size:clamp(46px,5vw,68px); overflow-wrap:break-word; line-height:1; color:#5F4FD3">~2 min</p>
-        <p style="margin:0; font-size:15px; line-height:1.55; color:#141414">average time from opening a business’s Details page to confirming a contract</p>
+        <p style="margin:0; font-size:15px; line-height:1.55; color:#0f172a">average time from opening a business’s Details page to confirming a contract</p>
       </div>
-      <div data-reveal="" style="padding:6px 0 6px 28px; border-left:1px solid #E3DED6; display:flex; flex-direction:column; gap:14px">
-        <span style="font-size:12px; font-weight:300; letter-spacing:0.08em; color:#6B6560">(Adoption)</span>
+      <div data-reveal="" style="padding:6px 0 6px 28px; border-left:1px solid #e2e8f0; display:flex; flex-direction:column; gap:14px">
+        <span style="font-size:12px; font-weight:300; letter-spacing:0.08em; color:#64748b">(Adoption)</span>
         <p data-fit-metric="1" style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:500; font-size:clamp(46px,5vw,68px); overflow-wrap:break-word; line-height:1; color:#5F4FD3">900+</p>
-        <p style="margin:0; font-size:15px; line-height:1.55; color:#141414">influencers and 132+ local businesses onboarded in the first six months</p>
+        <p style="margin:0; font-size:15px; line-height:1.55; color:#0f172a">influencers and 132+ local businesses onboarded in the first six months</p>
       </div>
-      <div data-reveal="" style="padding:6px 0 6px 28px; border-left:1px solid #E3DED6; display:flex; flex-direction:column; gap:14px">
-        <span style="font-size:12px; font-weight:300; letter-spacing:0.08em; color:#6B6560">(Growth)</span>
+      <div data-reveal="" style="padding:6px 0 6px 28px; border-left:1px solid #e2e8f0; display:flex; flex-direction:column; gap:14px">
+        <span style="font-size:12px; font-weight:300; letter-spacing:0.08em; color:#64748b">(Growth)</span>
         <p data-fit-metric="1" style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:500; font-size:clamp(46px,5vw,68px); overflow-wrap:break-word; line-height:1; color:#5F4FD3">20–30%</p>
-        <p style="margin:0; font-size:15px; line-height:1.55; color:#141414">daily user growth after launch</p>
+        <p style="margin:0; font-size:15px; line-height:1.55; color:#0f172a">daily user growth after launch</p>
       </div>
       </div>
   </section>
@@ -167,163 +446,159 @@ html body, [style*="background:#FAF7F2"], [style*="background: #FAF7F2"] {backgr
 
 
   <section id="personas" style="max-width:820px; margin:0 auto; padding:200px 32px 0" data-screen-label="Personas">
-    <div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
-    <div data-reveal="" style="margin:0 0 16px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#5F4FD3"><div>(Problem · The two sides)</div></div>
+    <div data-reveal="" style="margin:0 0 16px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#5F4FD3"><div class="eyebrow">(Problem · The two sides)</div></div>
     <h2 data-reveal="" style="margin:0 0 24px; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">Two sides of the same deal</h2>
     <div data-reveal="" class="breakout" style="display:grid; grid-template-columns:1fr 1fr; gap:16px">
-      <div style="border:1px solid #E3DED6; background:#FAF7F2; padding:28px">
+      <div style="border:1px solid #e2e8f0; background:#ffffff; padding:28px">
         <div style="display:flex; align-items:center; gap:16px; margin-bottom:20px">
           <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2056%2056%22%3E%3Crect%20width%3D%2256%22%20height%3D%2256%22%20fill%3D%22%238F6B2E%22%2F%3E%3Ctext%20x%3D%2228%22%20y%3D%2236%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F7F2EA%22%3EM%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Maya" style="width:56px; height:56px; border-radius:50%; object-fit:cover; flex-shrink:0">
           <div>
             <p style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:600; letter-spacing:-0.022em; font-size:22px; line-height:1.2">Maya, 26</p>
-            <p style="margin:2px 0 0; font-size:12px; letter-spacing:0.02em; color:#6B6560">Nano-influencer · 4.8K followers</p>
+            <p style="margin:2px 0 0; font-size:12px; letter-spacing:0.02em; color:#64748b">Nano-influencer · 4.8K followers</p>
           </div>
         </div>
-        <p style="margin:0 0 16px; font-size:14.5px; line-height:1.7; color:#141414; font-style:italic">“I spend more time pitching myself in DMs than actually making content.”</p>
+        <p style="margin:0 0 16px; font-size:14.5px; line-height:1.7; color:#0f172a; font-style:italic">“I spend more time pitching myself in DMs than actually making content.”</p>
         <p style="margin:0 0 6px; font-size:11px; letter-spacing:0.02em; color:#5F4FD3">Goals</p>
-        <p style="margin:0 0 14px; font-size:14.5px; line-height:1.7; color:#141414">Steady local sponsorships that fit her audience, with clear terms up front.</p>
+        <p style="margin:0 0 14px; font-size:14.5px; line-height:1.7; color:#0f172a">Steady local sponsorships that fit her audience, with clear terms up front.</p>
         <p style="margin:0 0 6px; font-size:11px; letter-spacing:0.02em; color:#5F4FD3">Frustrations</p>
-        <p style="margin:0; font-size:14.5px; line-height:1.7; color:#141414">Weeks of cold outreach and haggling; brands ghost when they hear her follower count.</p>
+        <p style="margin:0; font-size:14.5px; line-height:1.7; color:#0f172a">Weeks of cold outreach and haggling; brands ghost when they hear her follower count.</p>
       </div>
-      <div style="border:1px solid #E3DED6; background:#FAF7F2; padding:28px">
+      <div style="border:1px solid #e2e8f0; background:#ffffff; padding:28px">
         <div style="display:flex; align-items:center; gap:16px; margin-bottom:20px">
           <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2056%2056%22%3E%3Crect%20width%3D%2256%22%20height%3D%2256%22%20fill%3D%22%233E3930%22%2F%3E%3Ctext%20x%3D%2228%22%20y%3D%2236%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F7F2EA%22%3ED%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Daniel" style="width:56px; height:56px; border-radius:50%; object-fit:cover; flex-shrink:0">
           <div>
             <p style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:600; letter-spacing:-0.022em; font-size:22px; line-height:1.2">Daniel, 41</p>
-            <p style="margin:2px 0 0; font-size:12px; letter-spacing:0.02em; color:#6B6560">Café owner · 2 locations</p>
+            <p style="margin:2px 0 0; font-size:12px; letter-spacing:0.02em; color:#64748b">Café owner · 2 locations</p>
           </div>
         </div>
-        <p style="margin:0 0 16px; font-size:14.5px; line-height:1.7; color:#141414; font-style:italic">“Agencies quote me thousands. I just want locals to know we exist.”</p>
+        <p style="margin:0 0 16px; font-size:14.5px; line-height:1.7; color:#0f172a; font-style:italic">“Agencies quote me thousands. I just want locals to know we exist.”</p>
         <p style="margin:0 0 6px; font-size:11px; letter-spacing:0.02em; color:#5F4FD3">Goals</p>
-        <p style="margin:0 0 14px; font-size:14.5px; line-height:1.7; color:#141414">Affordable creators nearby, and one simple signal that a campaign worked.</p>
+        <p style="margin:0 0 14px; font-size:14.5px; line-height:1.7; color:#0f172a">Affordable creators nearby, and one simple signal that a campaign worked.</p>
         <p style="margin:0 0 6px; font-size:11px; letter-spacing:0.02em; color:#5F4FD3">Frustrations</p>
-        <p style="margin:0; font-size:14.5px; line-height:1.7; color:#141414">Can’t find cost-effective creators; no time or tools to track results himself.</p>
+        <p style="margin:0; font-size:14.5px; line-height:1.7; color:#0f172a">Can’t find cost-effective creators; no time or tools to track results himself.</p>
       </div>
     </div>
   </section>
 
   <section id="research" style="max-width:820px; margin:0 auto; padding:200px 32px 0" data-screen-label="Research">
-    <div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
-    <div data-reveal="" style="margin:0 0 16px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#5F4FD3"><div>(Problem · Where the time goes)</div></div>
+    <div data-reveal="" style="margin:0 0 16px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#5F4FD3"><div class="eyebrow">(Problem · Where the time goes)</div></div>
     <h2 data-reveal="" style="margin:0 0 24px; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">Six weeks lost to negotiation and reporting</h2>
-    <p data-reveal="" style="margin:0 0 18px; font-size:16.5px; line-height:1.75; color:#141414">Interviews and surveys showed both sides bleeding time in the same place: negotiation ran up to five weeks, reporting another week; nobody could afford professional tools.</p>
-    <p data-reveal="" style="margin:0 0 32px; font-size:16.5px; line-height:1.75; color:#141414">The journey map pointed at three phases worth attacking: negotiation, creation, measurement. The brief: <em>streamline the collaboration itself.</em></p>
-    <div data-reveal="" class="breakout" style="padding:0">
+    <p data-reveal="" style="margin:0 0 18px; font-size:16.5px; line-height:1.75; color:#0f172a">Interviews and surveys showed both sides bleeding time in the same place: negotiation ran up to five weeks, reporting another week; nobody could afford professional tools.</p>
+    <p data-reveal="" style="margin:0 0 32px; font-size:16.5px; line-height:1.75; color:#0f172a">The journey map pointed at three phases worth attacking: negotiation, creation, measurement. The brief: <em>streamline the collaboration itself.</em></p>
+    <div class="fx-band fx-pale fx-wide"><div data-reveal="" class="breakout jm" style="padding:0">
       <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin-bottom:20px; flex-wrap:wrap">
-        <p style="margin:0; font-size:13px; font-weight:600; letter-spacing:0.02em; color:#141414">Influencer journey map, before the app</p>
-        <p style="margin:0; font-size:12px; color:#6B6560">≈ 6 weeks lost per campaign</p>
+        <p style="margin:0; font-size:13px; font-weight:600; letter-spacing:0.02em; color:#0f172a">Influencer journey map, before the app</p>
+        <p style="margin:0; font-size:12px; color:#64748b">≈ 6 weeks lost per campaign</p>
       </div>
-      <div style="display:grid; grid-template-columns:88px 1fr 1fr 1fr; gap:1px; background:#E3DED6; border:1px solid #E3DED6">
-        <div style="background:#EFEBE4; padding:12px 12px"></div>
-        <div style="background:#EFEBE4; padding:12px 14px">
-          <p style="margin:0; font-size:13px; font-weight:600; color:#141414">1 · Negotiation</p>
+      <div style="display:grid; grid-template-columns:88px 1fr 1fr 1fr; gap:1px; background:#e2e8f0; border:1px solid #e2e8f0">
+        <div style="background:#f1f5f9; padding:12px 12px"></div>
+        <div style="background:#f1f5f9; padding:12px 14px">
+          <p style="margin:0; font-size:13px; font-weight:600; color:#0f172a">1 · Negotiation</p>
           <p style="margin:2px 0 0; font-size:11.5px; color:#5F4FD3; font-weight:600">up to 5 weeks</p>
         </div>
-        <div style="background:#EFEBE4; padding:12px 14px">
-          <p style="margin:0; font-size:13px; font-weight:600; color:#141414">2 · Content creation</p>
-          <p style="margin:2px 0 0; font-size:11.5px; color:#6B6560">days</p>
+        <div style="background:#f1f5f9; padding:12px 14px">
+          <p style="margin:0; font-size:13px; font-weight:600; color:#0f172a">2 · Content creation</p>
+          <p style="margin:2px 0 0; font-size:11.5px; color:#64748b">days</p>
         </div>
-        <div style="background:#EFEBE4; padding:12px 14px">
-          <p style="margin:0; font-size:13px; font-weight:600; color:#141414">3 · Measurement</p>
+        <div style="background:#f1f5f9; padding:12px 14px">
+          <p style="margin:0; font-size:13px; font-weight:600; color:#0f172a">3 · Measurement</p>
           <p style="margin:2px 0 0; font-size:11.5px; color:#5F4FD3; font-weight:600">another week</p>
         </div>
 
-        <div style="background:#FFFFFF; padding:14px 12px"><p style="margin:0; font-size:10.5px; letter-spacing:0.02em; color:#6B6560">Doing</p></div>
-        <div style="background:#FFFFFF; padding:14px 14px"><p style="margin:0; font-size:12.5px; line-height:1.55; color:#141414">Cold DMs, repeated intros, haggling over price and terms</p></div>
-        <div style="background:#FFFFFF; padding:14px 14px"><p style="margin:0; font-size:12.5px; line-height:1.55; color:#141414">Visits the business, creates and posts, reworks through revision rounds</p></div>
-        <div style="background:#FFFFFF; padding:14px 14px"><p style="margin:0; font-size:12.5px; line-height:1.55; color:#141414">Assembles engagement numbers into a report by hand</p></div>
+        <div style="background:#FFFFFF; padding:14px 12px"><p style="margin:0; font-size:10.5px; letter-spacing:0.02em; color:#64748b">Doing</p></div>
+        <div style="background:#FFFFFF; padding:14px 14px"><p style="margin:0; font-size:12.5px; line-height:1.55; color:#0f172a">Cold DMs, repeated intros, haggling over price and terms</p></div>
+        <div style="background:#FFFFFF; padding:14px 14px"><p style="margin:0; font-size:12.5px; line-height:1.55; color:#0f172a">Visits the business, creates and posts, reworks through revision rounds</p></div>
+        <div style="background:#FFFFFF; padding:14px 14px"><p style="margin:0; font-size:12.5px; line-height:1.55; color:#0f172a">Assembles engagement numbers into a report by hand</p></div>
 
-        <div style="background:#FFFFFF; padding:14px 12px; display:flex; align-items:center"><p style="margin:0; font-size:10.5px; letter-spacing:0.02em; color:#6B6560">Feeling</p></div>
+        <div style="background:#FFFFFF; padding:14px 12px; display:flex; align-items:center"><p style="margin:0; font-size:10.5px; letter-spacing:0.02em; color:#64748b">Feeling</p></div>
         <div style="background:#FFFFFF; grid-column:span 3; position:relative; height:110px">
           <svg viewBox="0 0 600 110" preserveAspectRatio="none" style="position:absolute; inset:0; width:100%; height:100%">
             <path d="M 30 78 C 130 92, 160 80, 300 30 C 380 4, 440 40, 570 84" fill="none" stroke="#6B5CD6" stroke-width="2.5"></path>
           </svg>
           <p style="margin:0; position:absolute; left:8%; top:56px; transform:translateX(-50%); font-size:20px">😖</p>
-          <p style="margin:0; position:absolute; left:8%; top:84px; transform:translateX(-50%); font-size:11px; color:#6B6560; white-space:nowrap">worn down before work starts</p>
+          <p style="margin:0; position:absolute; left:8%; top:84px; transform:translateX(-50%); font-size:11px; color:#64748b; white-space:nowrap">worn down before work starts</p>
           <p style="margin:0; position:absolute; left:50%; top:4px; transform:translateX(-50%); font-size:20px">😊</p>
-          <p style="margin:0; position:absolute; left:50%; top:52px; transform:translateX(-50%); font-size:11px; color:#6B6560; white-space:nowrap">the part they came for</p>
+          <p style="margin:0; position:absolute; left:50%; top:52px; transform:translateX(-50%); font-size:11px; color:#64748b; white-space:nowrap">the part they came for</p>
           <p style="margin:0; position:absolute; left:91%; top:62px; transform:translateX(-50%); font-size:20px">😩</p>
-          <p style="margin:0; position:absolute; left:91%; top:90px; transform:translateX(-50%); font-size:11px; color:#6B6560; white-space:nowrap">unpaid admin at the end</p>
+          <p style="margin:0; position:absolute; left:91%; top:90px; transform:translateX(-50%); font-size:11px; color:#64748b; white-space:nowrap">unpaid admin at the end</p>
         </div>
 
-        <div style="background:#FFFFFF; padding:14px 12px"><p style="margin:0; font-size:10.5px; letter-spacing:0.02em; color:#6B6560">Pain</p></div>
+        <div style="background:#FFFFFF; padding:14px 12px"><p style="margin:0; font-size:10.5px; letter-spacing:0.02em; color:#64748b">Pain</p></div>
         <div style="background:#FFFFFF; padding:14px 14px"><p style="margin:0; font-size:12.5px; line-height:1.55; color:#5F4FD3">No way to start a deal without weeks of conversation</p></div>
-        <div style="background:#FFFFFF; padding:14px 14px"><p style="margin:0; font-size:12.5px; line-height:1.55; color:#141414">Revisions pile up: no shared expectations</p></div>
+        <div style="background:#FFFFFF; padding:14px 14px"><p style="margin:0; font-size:12.5px; line-height:1.55; color:#0f172a">Revisions pile up: no shared expectations</p></div>
         <div style="background:#FFFFFF; padding:14px 14px"><p style="margin:0; font-size:12.5px; line-height:1.55; color:#5F4FD3">Tracking tools priced for agencies, not individuals</p></div>
       </div>
-      <p style="margin:20px 0 0; font-size:12.5px; color:#6B6560; text-align:center">The two low points became the design brief: <em style="color:#5F4FD3">remove negotiation, fold measurement into the deal.</em></p>
-    </div>
+      <p style="margin:20px 0 0; font-size:12.5px; color:#64748b; text-align:center">The two low points became the design brief: <em style="color:#5F4FD3">remove negotiation, fold measurement into the deal.</em></p>
+    </div><p class="cm-hint">Swipe sideways to see the full diagram.</p></div>
   </section>
 
   <section id="strategy" style="max-width:820px; margin:0 auto; padding:200px 32px 0" data-screen-label="Strategy">
-    <div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
-    <p data-reveal="" style="margin:0 0 16px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#5F4FD3">(Strategy)</p>
+    <p data-reveal="" class="eyebrow" style="margin:0 0 16px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#5F4FD3">(Strategy)</p>
     <h2 data-reveal="" style="margin:0 0 24px; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">Assist the negotiation, run it, or delete it</h2>
-    <p data-reveal="" style="margin:0 0 18px; font-size:16.5px; line-height:1.75; color:#141414">“Fix the five weeks” had three plausible products inside it:</p>
+    <p data-reveal="" style="margin:0 0 18px; font-size:16.5px; line-height:1.75; color:#0f172a">“Fix the five weeks” had three plausible products inside it:</p>
     <div data-reveal="" class="opt-grid" style="margin:36px 0 0">
-      <article style="display:flex; flex-direction:column; gap:12px; padding:24px 22px 22px; border:1px solid #E3DED6; background:transparent">
+      <article style="display:flex; flex-direction:column; gap:12px; padding:24px 22px 22px; border:1px solid #e2e8f0; background:transparent">
         <div style="display:flex; align-items:center; justify-content:space-between; gap:10px">
-          <span style="font-size:26px; font-weight:600; line-height:1; letter-spacing:-0.03em; color:#C9C4BC">A</span>
-          <span style="font-size:11px; font-weight:400; letter-spacing:0.04em; color:#6B6560">(Ruled out)</span>
+          <span style="font-size:26px; font-weight:600; line-height:1; letter-spacing:-0.03em; color:#cbd5e1">A</span>
+          <span style="font-size:11px; font-weight:400; letter-spacing:0.04em; color:#64748b">(Ruled out)</span>
         </div>
-        <h3 style="margin:0; font-size:20px; font-weight:600; line-height:1.3; letter-spacing:-0.005em; color:#6B6560">A negotiation-assist tool</h3>
-        <p style="margin:0; font-size:13px; line-height:1.7; color:#6B6560">Templates, rate cards, in-app chat. Easiest to build — and it would have made the five weeks politer, not shorter.</p>
-        <p style="margin:auto 0 0; padding-top:14px; border-top:1px solid #E3DED6; font-size:12px; line-height:1.5; letter-spacing:0.02em; color:#6B6560">The haggling survives.</p>
+        <h3 style="margin:0; font-size:20px; font-weight:600; line-height:1.3; letter-spacing:-0.005em; color:#64748b">A negotiation-assist tool</h3>
+        <p style="margin:0; font-size:13px; line-height:1.7; color:#64748b">Templates, rate cards, in-app chat. Easiest to build — and it would have made the five weeks politer, not shorter.</p>
+        <p style="margin:auto 0 0; padding-top:14px; border-top:1px solid #e2e8f0; font-size:12px; line-height:1.5; letter-spacing:0.02em; color:#64748b">The haggling survives.</p>
       </article>
-      <article style="display:flex; flex-direction:column; gap:12px; padding:24px 22px 22px; border:1px solid #E3DED6; background:transparent">
+      <article style="display:flex; flex-direction:column; gap:12px; padding:24px 22px 22px; border:1px solid #e2e8f0; background:transparent">
         <div style="display:flex; align-items:center; justify-content:space-between; gap:10px">
-          <span style="font-size:26px; font-weight:600; line-height:1; letter-spacing:-0.03em; color:#C9C4BC">B</span>
-          <span style="font-size:11px; font-weight:400; letter-spacing:0.04em; color:#6B6560">(Ruled out)</span>
+          <span style="font-size:26px; font-weight:600; line-height:1; letter-spacing:-0.03em; color:#cbd5e1">B</span>
+          <span style="font-size:11px; font-weight:400; letter-spacing:0.04em; color:#64748b">(Ruled out)</span>
         </div>
-        <h3 style="margin:0; font-size:20px; font-weight:600; line-height:1.3; letter-spacing:-0.005em; color:#6B6560">An agency-lite service</h3>
-        <p style="margin:0; font-size:13px; line-height:1.7; color:#6B6560">Humans matching both sides. It solves trust instantly and scales exactly as fast as we could hire — with three people, <em>we</em> become the five weeks.</p>
-        <p style="margin:auto 0 0; padding-top:14px; border-top:1px solid #E3DED6; font-size:12px; line-height:1.5; letter-spacing:0.02em; color:#6B6560">Scales at the speed of hiring.</p>
+        <h3 style="margin:0; font-size:20px; font-weight:600; line-height:1.3; letter-spacing:-0.005em; color:#64748b">An agency-lite service</h3>
+        <p style="margin:0; font-size:13px; line-height:1.7; color:#64748b">Humans matching both sides. It solves trust instantly and scales exactly as fast as we could hire — with three people, <em>we</em> become the five weeks.</p>
+        <p style="margin:auto 0 0; padding-top:14px; border-top:1px solid #e2e8f0; font-size:12px; line-height:1.5; letter-spacing:0.02em; color:#64748b">Scales at the speed of hiring.</p>
       </article>
       <article style="display:flex; flex-direction:column; gap:12px; padding:24px 22px 22px; border:1px solid #6B5CD6; background:#FFFFFF">
         <div style="display:flex; align-items:center; justify-content:space-between; gap:10px">
           <span style="font-size:26px; font-weight:600; line-height:1; letter-spacing:-0.03em; color:#5F4FD3">C</span>
           <span style="font-size:11px; font-weight:400; letter-spacing:0.04em; color:#5F4FD3">(Chosen)</span>
         </div>
-        <h3 style="margin:0; font-size:20px; font-weight:600; line-height:1.3; letter-spacing:-0.005em; color:#141414">A self-serve marketplace with standardized deals</h3>
-        <p style="margin:0; font-size:13px; line-height:1.7; color:#6B6560">The only path where deal time does not scale with headcount — and the riskiest, because it bets everything on one assumption: both sides will accept terms nobody negotiated.</p>
-        <p style="margin:auto 0 0; padding-top:14px; border-top:1px solid #E3DED6; font-size:12px; line-height:1.5; letter-spacing:0.02em; color:#5F4FD3">One bet, tested before we built.</p>
+        <h3 style="margin:0; font-size:20px; font-weight:600; line-height:1.3; letter-spacing:-0.005em; color:#0f172a">A self-serve marketplace with standardized deals</h3>
+        <p style="margin:0; font-size:13px; line-height:1.7; color:#64748b">The only path where deal time does not scale with headcount — and the riskiest, because it bets everything on one assumption: both sides will accept terms nobody negotiated.</p>
+        <p style="margin:auto 0 0; padding-top:14px; border-top:1px solid #e2e8f0; font-size:12px; line-height:1.5; letter-spacing:0.02em; color:#5F4FD3">One bet, tested before we built.</p>
       </article>
     </div>
     
   </section><section id="process" style="max-width:820px; margin:0 auto; padding:200px 32px 0" data-screen-label="Process">
-    <div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
-    <p data-reveal="" style="margin:0 0 16px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#5F4FD3">(Solution · The mechanism)</p>
+    <p data-reveal="" class="eyebrow" style="margin:0 0 16px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#5F4FD3">(Solution · The mechanism)</p>
     <h2 data-reveal="" style="margin:0 0 56px; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">Remove the negotiation, keep the trust</h2>
 
-    <p data-reveal="" style="margin:0 0 32px; font-size:17px; line-height:1.75; color:#141414">There was no existing product to fix: no listings, no contracts, no reporting. The whole deal had to be invented as a sequence: publish the terms so nobody negotiates, turn delivery into a checklist so nobody reports, and hold both in one place so nobody hunts.</p>
+    <p data-reveal="" style="margin:0 0 32px; font-size:17px; line-height:1.75; color:#0f172a">There was no existing product to fix: no listings, no contracts, no reporting. The whole deal had to be invented as a sequence: publish the terms so nobody negotiates, turn delivery into a checklist so nobody reports, and hold both in one place so nobody hunts.</p>
 
-    <div data-reveal="" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px,1fr)); gap:36px 32px; padding-top:36px; border-top:1px solid #E3DED6; margin-bottom:72px">
+    <div data-reveal="" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px,1fr)); gap:36px 32px; padding-top:36px; border-top:1px solid #e2e8f0; margin-bottom:72px">
       <div style="display:flex; flex-direction:column; gap:10px">
         <p style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:500; font-size:32px; line-height:1; color:#5F4FD3">01</p>
         <h3 style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; letter-spacing:-0.005em; font-weight:600; font-size:20px; line-height:1.25">Tiers instead of negotiation</h3>
-        <p style="margin:0; font-size:13px; font-style:italic; color:#6B6560">What is it worth?</p>
+        <p style="margin:0; font-size:13px; font-style:italic; color:#64748b">What is it worth?</p>
         
       </div>
       <div style="display:flex; flex-direction:column; gap:10px">
         <p style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:500; font-size:32px; line-height:1; color:#5F4FD3">02</p>
         <h3 style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; letter-spacing:-0.005em; font-weight:600; font-size:20px; line-height:1.25">A checklist instead of a report</h3>
-        <p style="margin:0; font-size:13px; font-style:italic; color:#6B6560">How do I prove it?</p>
+        <p style="margin:0; font-size:13px; font-style:italic; color:#64748b">How do I prove it?</p>
         
       </div>
       <div style="display:flex; flex-direction:column; gap:10px">
         <p style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:500; font-size:32px; line-height:1; color:#5F4FD3">03</p>
         <h3 style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; letter-spacing:-0.005em; font-weight:600; font-size:20px; line-height:1.25">One page instead of a scattered deal</h3>
-        <p style="margin:0; font-size:13px; font-style:italic; color:#6B6560">Would I even go?</p>
+        <p style="margin:0; font-size:13px; font-style:italic; color:#64748b">Would I even go?</p>
         
       </div>
     </div>
 
-    <div data-reveal="" style="padding-top:36px; border-top:1px solid #E3DED6">
+    <div data-reveal="" style="padding-top:36px; border-top:1px solid #e2e8f0">
       <h3 style="margin:0 0 14px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; letter-spacing:-0.005em; font-weight:600; font-size:20px; line-height:1.25">How the idea became three screens</h3>
-      <p style="margin:0 0 28px; font-size:16.5px; line-height:1.75; color:#141414">Each screen exists because one question had to be answered before the next could be asked, and each answer forced what the screen had to hold.</p>
-      <div class="breakout sketch-wrap" style="background:#FFFFFF; border:1px solid #E3DED6; padding:40px 36px; display:flex; align-items:flex-start; justify-content:center; gap:36px; flex-wrap:wrap; background-image:repeating-linear-gradient(0deg, transparent 0, transparent 31px, rgba(38,34,27,0.05) 31px, rgba(38,34,27,0.05) 32px)">
+      <p style="margin:0 0 28px; font-size:16.5px; line-height:1.75; color:#0f172a">Each screen exists because one question had to be answered before the next could be asked, and each answer forced what the screen had to hold.</p>
+      <div class="fx-band fx-pale"><div class="breakout sketch-wrap" style="background:#FFFFFF; border:1px solid #e2e8f0; padding:40px 36px; display:flex; align-items:flex-start; justify-content:center; gap:36px; flex-wrap:wrap; background-image:repeating-linear-gradient(0deg, transparent 0, transparent 31px, rgba(38,34,27,0.05) 31px, rgba(38,34,27,0.05) 32px)">
         <svg viewBox="0 0 900 540" role="img" aria-label="Notebook sketch: tier picker, checklist deal, one-page layout" style="width:100%; max-width:900px; height:auto; overflow:visible; font-family:'Caveat', cursive">
-          <g fill="none" stroke="#4A443B" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <g fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
             <path d="M62,126 c-3,17 -2,38 0,60 c1,4 3,5 8,5 c25,1 51,0 76,-1 c4,0 6,-2 6,-6 c1,-20 1,-40 -1,-59 c0,-4 -2,-5 -7,-5 c-25,-1 -52,0 -77,2 c-4,0 -5,2 -5,4"></path>
             <path d="M172,113 c-4,25 -3,55 -1,80 c0,4 2,6 7,6 c25,2 52,1 78,0 c4,0 6,-2 6,-6 c2,-25 1,-54 -1,-79 c0,-4 -2,-6 -7,-6 c-25,-1 -53,0 -78,3"></path>
             <path d="M285,97 c-4,30 -3,66 -1,96 c0,4 2,6 7,6 c25,1 51,1 76,0 c5,0 7,-2 7,-6 c2,-30 1,-66 -1,-95 c-1,-5 -3,-6 -8,-6 c-25,-1 -51,0 -76,2 c-3,0 -4,1 -4,3"></path>
@@ -336,20 +611,20 @@ html body, [style*="background:#FAF7F2"], [style*="background: #FAF7F2"] {backgr
             <path d="M531,152 l6,9 l11,-14" stroke-width="1.9"></path>
             <path d="M529,186 l15,-1 l1,15 l-16,0 z" stroke-width="1.7"></path>
             <path d="M322,410 c33,-2 66,-2 99,-1" stroke="#6B5CD6" stroke-width="2.4"></path>
-            <path d="M322,432 c33,-2 68,-2 102,0" stroke="#9A948B" stroke-width="1.7"></path>
-            <path d="M322,454 c30,-2 62,-1 94,1" stroke="#9A948B" stroke-width="1.7"></path>
-            <path d="M322,476 c34,-1 69,-1 101,1" stroke="#9A948B" stroke-width="1.7"></path>
+            <path d="M322,432 c33,-2 68,-2 102,0" stroke="#94a3b8" stroke-width="1.7"></path>
+            <path d="M322,454 c30,-2 62,-1 94,1" stroke="#94a3b8" stroke-width="1.7"></path>
+            <path d="M322,476 c34,-1 69,-1 101,1" stroke="#94a3b8" stroke-width="1.7"></path>
             <path d="M239,52 c9,-1 18,-1 27,0 m-8,-6 c4,3 7,5 9,6 c-3,2 -6,4 -9,7" stroke-width="1.9"></path>
             <path d="M622,268 c9,-1 18,-1 27,1 m-8,-6 c4,3 7,4 9,6 c-3,2 -6,4 -9,7" stroke="#6B5CD6" stroke-width="1.9"></path>
-            <path d="M416,524 c9,-1 18,-1 27,0 m-8,-6 c4,3 7,5 9,6 c-3,2 -6,4 -9,7" stroke="#6B6560" stroke-width="1.9"></path>
+            <path d="M416,524 c9,-1 18,-1 27,0 m-8,-6 c4,3 7,5 9,6 c-3,2 -6,4 -9,7" stroke="#64748b" stroke-width="1.9"></path>
           </g>
-          <g fill="#141414" font-size="30" font-weight="500">
+          <g fill="#0f172a" font-size="30" font-weight="500">
             <text x="55" y="62" transform="rotate(-1.2 55 62)">pick a tier</text>
             <text x="276" y="60" transform="rotate(-1.2 276 60)">deal starts?</text>
             <text x="514" y="60" transform="rotate(0.8 514 60)">the deal = a checklist</text>
             <text x="304" y="318" transform="rotate(-0.9 304 318)">everything on one page?</text>
           </g>
-          <g fill="#5A5348" font-size="22" text-anchor="middle">
+          <g fill="#475569" font-size="22" text-anchor="middle">
             <text x="105" y="152">50+</text>
             <text x="105" y="174">likes</text>
             <text x="216" y="148">150+</text>
@@ -357,7 +632,7 @@ html body, [style*="background:#FAF7F2"], [style*="background: #FAF7F2"] {backgr
             <text x="330" y="140">400+</text>
             <text x="330" y="162">likes</text>
           </g>
-          <g fill="#141414" font-size="25">
+          <g fill="#0f172a" font-size="25">
             <text x="558" y="126">visit the store</text>
             <text x="558" y="164">post the real thing</text>
             <text x="558" y="202">screenshot likes</text>
@@ -365,65 +640,55 @@ html body, [style*="background:#FAF7F2"], [style*="background: #FAF7F2"] {backgr
             <text x="322" y="399" font-size="19">| tasks</text>
           </g>
           <g font-size="24">
-            <text x="60" y="248" fill="#6B6560" transform="rotate(-1.4 60 248)">no DMs, no haggling!!</text>
+            <text x="60" y="248" fill="#64748b" transform="rotate(-1.4 60 248)">no DMs, no haggling!!</text>
             <text x="514" y="276" fill="#6B5CD6" transform="rotate(0.6 514 276)">tasks done</text>
             <text x="660" y="276" fill="#6B5CD6" transform="rotate(0.6 660 276)">deal closed ✓</text>
-            <text x="306" y="532" fill="#6B6560" transform="rotate(-0.7 306 532)">tab bar</text>
-            <text x="454" y="532" fill="#6B6560" transform="rotate(-0.7 454 532)">thumb reach</text>
+            <text x="306" y="532" fill="#64748b" transform="rotate(-0.7 306 532)">tab bar</text>
+            <text x="454" y="532" fill="#64748b" transform="rotate(-0.7 454 532)">thumb reach</text>
           </g>
         </svg>
-      </div>
-    </div><div data-reveal="" style="padding-top:36px; border-top:1px solid #E3DED6">
+      </div><p class="cm-hint">Swipe sideways to see the full diagram.</p></div>
+    </div><div data-reveal="" style="padding-top:36px; border-top:1px solid #e2e8f0">
       
       <section id="incentive" data-screen-label="Solution — Why it works" style="transition: background-color 0.6s, color 0.6s, border-color 0.6s; max-width:820px; margin:0 auto; padding:200px 32px 0">
-    <div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div><p data-reveal="" style="transition: background-color 0.6s, color 0.6s, border-color 0.6s; margin: 0px 0px 16px; font-size: 12px; letter-spacing:0.02em; color: #5F4FD3;">(Solution · Why it works)</p><h2 data-reveal="" style="transition: background-color 0.6s, color 0.6s, border-color 0.6s; margin: 0px 0px 24px; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight: 600; font-size: clamp(22px,2.6vw,32px); line-height: 1.25; letter-spacing:-0.01em;">Why both sides accept a price nobody negotiated</h2><p data-reveal="" style="transition: background-color 0.6s, color 0.6s, border-color 0.6s; margin: 0px 0px 18px; font-size: 16.5px; line-height: 1.75; color: #141414;">Fixed tiers work only if each side gains more from the standard than from haggling. Businesses get a menu for an unpriceable question — <em>what is a post worth?</em> — at a floor far below any agency quote. Creators get published terms and never pitch themselves again.</p><p data-reveal="" style="transition: background-color 0.6s, color 0.6s, border-color 0.6s; margin: 0px; font-size: 16.5px; line-height: 1.75; color: #141414;">Each side trades a little pricing power for certainty — the one thing five weeks of DMs never produced. The tiers are not a price list; they are a peace treaty.</p></section>
+    <p data-reveal="" class="eyebrow" style="transition: background-color 0.6s, color 0.6s, border-color 0.6s; margin: 0px 0px 16px; font-size: 12px; letter-spacing:0.02em; color: #5F4FD3;">(Solution · Why it works)</p><h2 data-reveal="" style="transition: background-color 0.6s, color 0.6s, border-color 0.6s; margin: 0px 0px 24px; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight: 600; font-size: clamp(22px,2.6vw,32px); line-height: 1.25; letter-spacing:-0.01em;">Why both sides accept a price nobody negotiated</h2><p data-reveal="" style="transition: background-color 0.6s, color 0.6s, border-color 0.6s; margin: 0px 0px 18px; font-size: 16.5px; line-height: 1.75; color: #0f172a;">Fixed tiers work only if each side gains more from the standard than from haggling. Businesses get a menu for an unpriceable question — <em>what is a post worth?</em> — at a floor far below any agency quote. Creators get published terms and never pitch themselves again.</p><p data-reveal="" style="transition: background-color 0.6s, color 0.6s, border-color 0.6s; margin: 0px; font-size: 16.5px; line-height: 1.75; color: #0f172a;">Each side trades a little pricing power for certainty — the one thing five weeks of DMs never produced. The tiers are not a price list; they are a peace treaty.</p></section>
       
     </div>
   </section>
 
   <section id="exploration" style="max-width:820px; margin:0 auto; padding:200px 32px 0" data-screen-label="Design exploration">
-    <div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
-    <div data-reveal="" style="margin:0 0 16px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#5F4FD3"><div>(Process · Zero to one)</div></div>
+    <div data-reveal="" style="margin:0 0 16px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#5F4FD3"><div class="eyebrow">(Process · Zero to one)</div></div>
     <h2 data-reveal="" style="margin:0 0 56px; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">None of it arrived fully formed</h2>
 
     <div data-reveal="" style="margin-bottom:120px">
-      <p style="margin:0 0 10px"><span style="display:inline-block; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:500; font-size:10px; letter-spacing:0.02em; color:#6B6560">(Phase 01 · Structure)</span></p>
+      <p style="margin:0 0 10px"><span class="eyebrow-s" style="display:inline-block; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:500; font-size:10px; letter-spacing:0.02em; color:#64748b">(Phase 01 · Structure)</span></p>
       <h3 style="margin:0 0 18px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; letter-spacing:-0.005em; font-weight:600; font-size:20px; line-height:1.25">Product site map</h3>
-      <p style="margin:0 0 24px; font-size:16.5px; line-height:1.75; color:#141414">The whole app is three destinations, and the deal lives on one page: the Contract page carries Details, Tiers, and Tasks, so a collaboration never leaves it.</p>
-      <div class="breakout" style="position:relative; aspect-ratio:1240/536; overflow:visible"><img src="./deal-site-map.png" alt="Anonymous Agent app site map: Discover, My contracts and Settings tabs, with the contract flow under Discover" style="position:absolute; left:0; top:0; width:100%; height:100%; object-fit:contain; display:block; border:0"></div>
+      <p style="margin:0 0 24px; font-size:16.5px; line-height:1.75; color:#0f172a">The whole app is three destinations, and the deal lives on one page: the Contract page carries Details, Tiers, and Tasks, so a collaboration never leaves it.</p>
+      <div class="fx-band fx-pale fx-wide"><div class="breakout sm-card"><div class="smx" aria-label="Anonymous Agent app site map: Discover, My contracts and Settings tabs, with the contract flow under Discover"><div class="root"><div class="n"><b>Anonymous Agent</b><span>Creator contract marketplace</span></div></div><div class="cols"><div class="col"><div class="n tab"><b>Discover</b><span>Search · 8 categories · feed</span></div><ul class="kids"><li><div class="n "><b>Filters</b><span>Full screen · Apply or Reset</span></div></li><li><div class="n "><b>Contract</b><span>Business page · Verified business</span></div><ul><li><div class="n t"><b>Details tab</b><span>About · map · requirements · payout</span></div><ul><li><div class="n dash"><b>Select tier</b><span>Sheet · Entry, Standard, Premium</span></div></li></ul></li><li><div class="n t"><b>Tasks tab</b><span>Visit · upload photos · post proof</span></div><ul><li><div class="n "><b>Submitted</b><span>Done returns to My contracts</span></div></li></ul></li></ul></li></ul></div><div class="col"><div class="n tab"><b>My contracts</b><span>Manage your deals</span></div><ul class="kids"><li><div class="n t"><b>In progress</b><span>Tab · opens Contract, Tasks</span></div></li><li><div class="n t"><b>Completed</b><span>Tab · shows the paid date</span></div></li></ul></div><div class="col"><div class="n tab"><b>Settings</b><span>Account &amp; preferences</span></div><ul class="kids"><li><div class="n "><b>Account</b><span>Profile · Payout · Platforms</span></div></li><li><div class="n "><b>Help &amp; legal</b><span>Help &amp; support · Terms &amp; privacy</span></div></li></ul></div></div></div></div>
     </div>
 
     <div data-reveal="" style="margin-bottom:120px">
-      <p style="margin:0 0 10px"><span style="display:inline-block; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:500; font-size:10px; letter-spacing:0.02em; color:#6B6560">(Phase 02 · Ideate)</span></p>
+      <p style="margin:0 0 10px"><span class="eyebrow-s" style="display:inline-block; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:500; font-size:10px; letter-spacing:0.02em; color:#64748b">(Phase 02 · Ideate)</span></p>
       <h3 style="margin:0 0 18px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; letter-spacing:-0.005em; font-weight:600; font-size:20px; line-height:1.25">Decide the mechanism before the screens</h3>
-      <p style="margin:0 0 24px; font-size:16.5px; line-height:1.75; color:#141414">Ideation with the PM and engineering converged on the structural moves: tier-based contracts to kill negotiation, post-campaign Tasks to kill the report. Debating the mechanism, not the UI, made weak ideas cheap to throw away.</p>
+      <p style="margin:0 0 24px; font-size:16.5px; line-height:1.75; color:#0f172a">Ideation with the PM and engineering converged on the structural moves: tier-based contracts to kill negotiation, post-campaign Tasks to kill the report. Debating the mechanism, not the UI, made weak ideas cheap to throw away.</p>
       <div class="breakout" style="position:relative; aspect-ratio:1240/900; overflow:visible"><iframe data-mock-frame="1" data-fit-inner="1240" src="./deal-ideate-decisions.html" title="Ideation — design decisions" scrolling="no" style="position:absolute; left:0; top:0; width:1240px; height:900px; transform-origin:0 0; border:0; background:transparent; pointer-events:none"></iframe></div>
     </div>
 
   </section>
 
   <section id="finaldesign" style="max-width:820px; margin:0 auto; padding:200px 32px 0" data-screen-label="Final design">
-    <div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
-    <p data-reveal="" style="margin:0 0 56px"><span style="display:inline-block; font-size:12px; font-weight:300; letter-spacing:0.02em; color:#5F4FD3">(Final design)</span></p>
+    <p data-reveal="" style="margin:0 0 56px"><span class="eyebrow-s" style="display:inline-block; font-size:12px; font-weight:300; letter-spacing:0.02em; color:#5F4FD3">(Final design)</span></p>
     <div data-reveal="" style="width:100%"><div style="position:relative; aspect-ratio:1240/900; overflow:visible"><iframe data-mock-frame="1" data-lighten="1" data-fit-inner="1240" src="./deal-final-screens.html" title="Final screens showcase" scrolling="no" style="position:absolute; left:0; top:0; width:1240px; height:900px; transform-origin:0 0; border:0; background:transparent; pointer-events:none"></iframe></div></div>
   </section>
 
   <section id="reflection" style="max-width:820px; margin:0 auto; padding:200px 32px 200px" data-screen-label="Reflection">
-    <div data-reveal="" style="height:1px; background:#E3DED6; margin:0 0 30px"></div>
-    <p data-reveal="" style="margin:0 0 16px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#5F4FD3">(Reflection)</p>
-    <p data-reveal="" style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:400; font-size:16px; line-height:1.75; max-width:70ch; color:#141414">Three months meant choosing imperfect answers on purpose, and saying so. Likes are not a real business metric: gameable, blind to sales. But a legible, launchable metric both sides understood beat a rigorous one we could not ship. Growth suggests the trade was right; verified redemptions and repeat-rate tracking were how we would pay the debt down. Early-stage maturity is not the perfect answer; it is knowing which imperfections you are shipping, and why.</p>
+    <p data-reveal="" class="eyebrow" style="margin:0 0 16px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#5F4FD3">(Reflection)</p>
+    <p data-reveal="" style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:400; font-size:16px; line-height:1.75; max-width:70ch; color:#0f172a">Three months meant choosing imperfect answers on purpose, and saying so. Likes are not a real business metric: gameable, blind to sales. But a legible, launchable metric both sides understood beat a rigorous one we could not ship. Growth suggests the trade was right; verified redemptions and repeat-rate tracking were how we would pay the debt down. Early-stage maturity is not the perfect answer; it is knowing which imperfections you are shipping, and why.</p>
   </section>
 
-  <section style="background:#FAF7F2; color:#141414; border-top:1px solid #E3DED6" data-screen-label="Next project" data-force-light="1">
-    <div style="max-width:1240px; margin:0 auto; padding:120px 32px 120px">
-      <p style="margin:0 0 16px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#6B6560" data-force-light="1">(Next case study)</p>
-      <a href="the-end-of-the-paper-trail.html" style="font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-size:clamp(20px,2.2vw,30px); font-weight:500; letter-spacing:-0.01em; color:#141414; text-decoration:none; line-height:1.15; display:inline-block" style-hover="color:#5F4FD3" data-force-light="1">The End of the Paper Trail →</a>
-      
-    </div>
-  </section>
-  <footer class="sf" style=""><style>.sf-in{max-width:1280px;margin:0 auto;padding:0 32px 22px;font-size:12px;font-weight:300;color:#6B6560}
+  <section class="closer morecs" data-screen-label="Next project"><p class="mc-lab">Next projects</p><div class="mc-grid"><a class="mc" href="the-end-of-the-paper-trail.html"><video autoplay muted loop playsinline preload="metadata" poster="cv-paper-trail.webp" aria-label="The End of the Paper Trail cover"><source src="cv-paper-trail.webm" type="video/webm"><source src="cv-paper-trail.mp4" type="video/mp4"></video><span>The End of the Paper Trail</span></a><a class="mc" href="one-home-for-every-piece-of-information.html"><video autoplay muted loop playsinline preload="metadata" poster="cv-one-home.webp" aria-label="One Home for Every Piece of Information cover"><source src="cv-one-home.webm" type="video/webm"><source src="cv-one-home.mp4" type="video/mp4"></video><span>One Home for Every Piece of Information</span></a><a class="mc" href="one-case-one-owner.html"><video autoplay muted loop playsinline preload="metadata" poster="cv-one-case.webp" aria-label="One Case, One Owner cover"><source src="cv-one-case.webm" type="video/webm"><source src="cv-one-case.mp4" type="video/mp4"></video><span>One Case, One Owner</span></a></div><footer class="sf" style=""><style>.sf-in{max-width:1280px;margin:0 auto;padding:0 32px 22px;font-size:12px;font-weight:300;color:#64748b}
 .sf-r{display:flex;justify-content:space-between;align-items:center;gap:10px 24px;flex-wrap:wrap}.sf-r2{align-items:baseline}
-@media (max-width:680px){.sf-in{padding:0 20px 20px}}</style><div class="sf-in"><div class="sf-r sf-r2"><span>Designed and vibe coded by Yunlei</span><span>Seattle, WA &middot; <span data-sf-time="1">&mdash;</span> &middot; &copy; 2026</span></div></div></footer>
+@media (max-width:680px){.sf-in{padding:0 20px 20px}}</style><div class="sf-in"><div class="sf-r sf-r2"><span>Designed and vibe coded by Yunlei</span><span>Seattle, WA &middot; <span data-sf-time="1">&mdash;</span> &middot; &copy; 2026</span></div></div></footer></section>
 
 
   </div>
@@ -491,9 +756,9 @@ class Component extends DCLogic {
           if (f.dataset.lighten !== '1') return;
           const dark = isDark(bg);
           const map = {
-            ink: dark ? '#FAF7F2' : '#141414',
+            ink: dark ? '#ffffff' : '#0f172a',
             accent: dark ? '#8D89E8' : '#6B5CD6',
-            muted: dark ? 'rgba(247,242,234,0.62)' : '#6B6560'
+            muted: dark ? 'rgba(247,242,234,0.62)' : '#64748b'
           };
           Object.keys(map).forEach((role) => {
             d.querySelectorAll('[data-om-role="' + role + '"]').forEach((el) => {
@@ -504,7 +769,7 @@ class Component extends DCLogic {
             el.style.setProperty('background-color', dark ? 'rgba(247,242,234,0.07)' : '#FFFFFF', 'important');
           });
           d.querySelectorAll('[data-om-role="line"]').forEach((el) => {
-            el.style.setProperty('border-color', dark ? 'rgba(247,242,234,0.2)' : '#E3DED6', 'important');
+            el.style.setProperty('border-color', dark ? 'rgba(247,242,234,0.2)' : '#e2e8f0', 'important');
           });
         } catch (err) {}
       };
@@ -603,7 +868,7 @@ class Component extends DCLogic {
               if (om && near(om, [255, 255, 255], 60) && parseFloat(cs.borderTopWidth) > 0) {
                 el.dataset.omRoleLine = '1';
                 el.setAttribute('data-om-role', el.dataset.omRole || 'line');
-                if (el.getAttribute('data-om-role') !== 'line') el.style.setProperty('border-color', '#E3DED6', 'important');
+                if (el.getAttribute('data-om-role') !== 'line') el.style.setProperty('border-color', '#e2e8f0', 'important');
               }
             });
             root.style.setProperty('background', 'transparent', 'important');
@@ -681,6 +946,7 @@ class Component extends DCLogic {
     }
   }
   componentDidMount() {
+    (function(){if(window.__cur||!window.matchMedia||!matchMedia('(hover:hover) and (pointer:fine)').matches)return;window.__cur=1;var d=document,h=d.documentElement,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;var st=d.createElement('style');st.textContent='html.cur-on,html.cur-on *{cursor:none!important}html.cur-on iframe,html.cur-on input,html.cur-on textarea,html.cur-on select{cursor:auto!important}.cur-dot,.cur-ring{position:fixed;left:0;top:0;pointer-events:none;z-index:2147483000;border-radius:50%;mix-blend-mode:difference;opacity:0;transition:opacity .2s}.cur-dot{width:8px;height:8px;margin:-4px 0 0 -4px;background:#fff;transition:opacity .2s,width .25s,height .25s,margin .25s}.cur-ring{width:28px;height:28px;margin:-14px 0 0 -14px;border:1px solid #fff;box-sizing:border-box;transition:opacity .2s,width .3s cubic-bezier(.2,.8,.2,1),height .3s cubic-bezier(.2,.8,.2,1),margin .3s cubic-bezier(.2,.8,.2,1),background-color .3s,border-color .3s}html.cur-on.cur-seen .cur-dot,html.cur-on.cur-seen .cur-ring{opacity:1}html.cur-out .cur-dot,html.cur-out .cur-ring{opacity:0!important}html.cur-link .cur-ring{width:38px;height:38px;margin:-19px 0 0 -19px;background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.9)}html.cur-link .cur-dot{width:6px;height:6px;margin:-3px 0 0 -3px}html.cur-down .cur-ring{width:22px;height:22px;margin:-11px 0 0 -11px}html.cur-link.cur-down .cur-ring{width:32px;height:32px;margin:-16px 0 0 -16px}';d.head.appendChild(st);var dot=d.createElement('div'),ring=d.createElement('div');dot.className='cur-dot';ring.className='cur-ring';d.body.appendChild(ring);d.body.appendChild(dot);var x=0,y=0,rx=0,ry=0,on=0;var sel='a,button,[role=button],summary,label,select,[data-toc],.ptile,[onclick],video[controls]';h.classList.add('cur-on');d.addEventListener('mousemove',function(e){x=e.clientX;y=e.clientY;if(!on){on=1;rx=x;ry=y;h.classList.add('cur-seen')}h.classList.remove('cur-out');dot.style.transform='translate3d('+x+'px,'+y+'px,0)';var t=e.target;h.classList.toggle('cur-link',!!(t&&t.closest&&t.closest(sel)));h.classList.toggle('cur-out',!!(t&&t.tagName==='IFRAME'))},{passive:true});d.addEventListener('mouseout',function(e){if(!e.relatedTarget)h.classList.add('cur-out')});d.addEventListener('mousedown',function(){h.classList.add('cur-down')});d.addEventListener('mouseup',function(){h.classList.remove('cur-down')});(function loop(){rx+=(x-rx)*(rm?1:.2);ry+=(y-ry)*(rm?1:.2);ring.style.transform='translate3d('+rx+'px,'+ry+'px,0)';requestAnimationFrame(loop)})()})();
     (function(){var f=function(){var e=document.querySelectorAll('[data-sf-time]');if(!e.length)return;var t;try{t=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',hour:'numeric',minute:'2-digit',hour12:true}).format(new Date())}catch(x){return}for(var i=0;i<e.length;i++)if(e[i].textContent!==t)e[i].textContent=t};f();window.__sfT&&clearInterval(window.__sfT);window.__sfT=setInterval(f,15000);if(!window.__sfC){window.__sfC=1;document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('[data-sf-top]');if(!a)return;ev.preventDefault();var b=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth';var p=a.parentElement;while(p&&p!==document.body){var o=getComputedStyle(p).overflowY;if((o==='auto'||o==='scroll')&&p.scrollHeight>p.clientHeight+1)break;p=p.parentElement}if(p&&p!==document.body)p.scrollTo({top:0,behavior:b});else window.scrollTo({top:0,behavior:b})})}})();
     this._initTheme();
     this._fitMetrics();
@@ -743,7 +1009,7 @@ class Component extends DCLogic {
       links.forEach((l) => {
         const active = l.dataset.toc === current;
         const dot = l.querySelector('[data-toc-dot]');
-        l.style.color = active ? '#5F4FD3' : (l._hov ? '#141414' : '#6B6560');
+        l.style.color = active ? '#5F4FD3' : (l._hov ? '#0f172a' : '#64748b');
         l.classList.toggle('on', active);
         if (dot) { dot.style.opacity = active ? '1' : '0'; }
       });
