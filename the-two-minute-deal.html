@@ -309,7 +309,7 @@ html body figcaption,html body .fx-cap,html body .cm-fine{font-size:13.5px !impo
 html body .fx-band{display:flow-root;position:relative;box-shadow:0 0 0 100vmax var(--fxb);clip-path:inset(0 -100vmax);background:var(--fxb);margin:56px 0 !important;padding:64px 0}
 html body .fx-pale{--fxb:#f5f7fc}
 html body .fx-band .breakout{margin-left:auto !important;margin-right:auto !important}
-html body .fx-wide .breakout{width:min(1040px,calc(100vw - 48px)) !important;max-width:none !important;position:relative;left:50%;transform:translateX(-50%);margin:0 !important}
+html body .fx-wide .breakout{width:min(1040px,calc(100vw - 48px)) !important;max-width:none !important;position:static;transform:none;margin:0 0 0 calc(50% - min(1040px,calc(100vw - 48px))/2) !important}
 @media (min-width:900px){html body .jm p{font-size:15px !important;line-height:1.55 !important}
 html body .jm>div:first-child p:first-child{font-size:17px !important}
 html body .jm>div:first-child p:last-child{font-size:14px !important}
@@ -407,6 +407,7 @@ html body .site-main section#overview:not(#_):not(#__):not(#___){padding-bottom:
 html body .site-main #overview + section[id]:not(#_):not(#__){padding-top:136px !important}
 @media (max-width:900px){html body .site-main #overview + section[id]:not(#_):not(#__){padding-top:120px !important}}
 @media (max-width:600px){html body .site-main section#overview:not(#_):not(#__):not(#___){padding-bottom:24px !important}html body .site-main #overview + section[id]:not(#_):not(#__){padding-top:96px !important}}
+html body .pillnav .lbl{white-space:normal !important;width:max-content !important;max-width:clamp(100px,calc((100vw - 1040px)/2 - 64px),260px) !important;line-height:1.25 !important}
 </style>
 </helmet>
 
