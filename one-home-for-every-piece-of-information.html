@@ -364,7 +364,7 @@ html body .morecs a.mc img{display:block;width:100%;height:auto;aspect-ratio:4/3
 html body .morecs a.mc span{display:block;margin:16px 0 0;font-size:20px;line-height:1.25;font-weight:600;letter-spacing:-.01em;color:#0f172a}@media (max-width:900px){html body .morecs .mc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:560px){html body .morecs .mc-grid{grid-template-columns:1fr;gap:32px}}
 /* more-case-studies: live covers, scalable one-line titles */
 html body .morecs a.mc{container-type:inline-size}
-html body .morecs a.mc img,html body .morecs a.mc video{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:10px;background:#f1f5f9}
+html body .morecs a.mc img,html body .morecs a.mc iframe{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:10px;background:#f1f5f9}
 html body .morecs a.mc span{font-size:min(19px,4.6cqw) !important;white-space:nowrap !important;margin-top:14px !important}
 html body section.closer.morecs>.mc-grid{max-width:1040px !important;width:100% !important;padding:0 !important;margin:0 auto !important;box-sizing:border-box !important}
 html body section.closer.morecs{padding:0 24px 120px !important}
@@ -518,7 +518,9 @@ html body section.closer.morecs{position:relative;background:#161b33 !important;
 html body section.closer.morecs .mc-lab{width:min(1040px,100%);margin:0 auto 32px;font-size:13.5px;font-weight:500;letter-spacing:.02em;color:#9fb0d6}
 html body section.closer.morecs>.mc-grid{max-width:1040px !important;gap:32px}
 html body section.closer.morecs a.mc span{color:#f4f7ff !important;font-size:19px !important;margin-top:18px !important}
-html body section.closer.morecs a.mc img,html body section.closer.morecs a.mc video{background:#232b4d;border-radius:14px}
+html body section.closer.morecs a.mc img,html body section.closer.morecs a.mc iframe{background:#f1f5f9;border-radius:14px}
+html body .morecs a.mc iframe{border:0;pointer-events:none}
+html body .morecs a.mc img{object-fit:cover}
 html body section.closer.morecs footer.sf{display:block !important;width:min(1040px,100%);margin:112px auto 0 !important;padding:28px 0 40px !important;background:none !important;border-top:1px solid rgba(159,176,214,.22)}
 html body section.closer.morecs footer.sf .sf-in{max-width:none;padding:0 !important;color:#9fb0d6;font-size:13px;font-weight:400}
 html body section.closer.morecs footer.sf .sf-in span{color:#9fb0d6}@media (max-width:900px){html body section.closer.morecs{margin-top:112px !important;padding-top:80px !important}html body section.closer.morecs footer.sf{margin-top:72px !important}}
@@ -653,7 +655,7 @@ html body .pillnav .lbl{white-space:normal !important;width:max-content !importa
 <p data-reveal="" style="margin:40px 0 0; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight:500; line-height:1.3; color:#0f172a" class="cm-lead cm-bar">Research methods can also be <span style="color:#2F7E68">stakeholder strategy</span>.</p>
 </section>
 
-  <section class="closer morecs" data-screen-label="Next project"><p class="mc-lab">Next projects</p><div class="mc-grid"><a class="mc" href="the-end-of-the-paper-trail.html"><video autoplay muted loop playsinline preload="metadata" poster="cv-paper-trail.webp" aria-label="The End of the Paper Trail cover"><source src="cv-paper-trail.webm" type="video/webm"><source src="cv-paper-trail.mp4" type="video/mp4"></video><span>The End of the Paper Trail</span></a><a class="mc" href="one-case-one-owner.html"><video autoplay muted loop playsinline preload="metadata" poster="cv-one-case.webp" aria-label="One Case, One Owner cover"><source src="cv-one-case.webm" type="video/webm"><source src="cv-one-case.mp4" type="video/mp4"></video><span>One Case, One Owner</span></a><a class="mc" href="the-two-minute-deal.html"><img src="cv-deal.webp" alt="The Two-Minute Deal cover" loading="lazy"/><span>The Two-Minute Deal</span></a></div><footer class="sf" style=""><style>.sf-in{max-width:1280px;margin:0 auto;padding:0 32px 22px;font-size:12px;font-weight:300;color:#64748b}
+  <section class="closer morecs" data-screen-label="Next project"><p class="mc-lab">(Next projects)</p><div class="mc-grid"><a class="mc" href="the-end-of-the-paper-trail.html"><iframe src="cover-paper-trail.html" title="The End of the Paper Trail cover" loading="lazy" tabindex="-1" aria-hidden="true"></iframe><span>The End of the Paper Trail</span></a><a class="mc" href="one-case-one-owner.html"><iframe src="cover-one-case.html" title="One Case, One Owner cover" loading="lazy" tabindex="-1" aria-hidden="true"></iframe><span>One Case, One Owner</span></a><a class="mc" href="the-two-minute-deal.html"><img src="cover-deal-mockup.webp" alt="The Two-Minute Deal cover" loading="lazy"/><span>The Two-Minute Deal</span></a></div><footer class="sf" style=""><style>.sf-in{max-width:1280px;margin:0 auto;padding:0 32px 22px;font-size:12px;font-weight:300;color:#64748b}
 .sf-r{display:flex;justify-content:space-between;align-items:center;gap:10px 24px;flex-wrap:wrap}.sf-r2{align-items:baseline}@media (max-width:680px){.sf-in{padding:0 20px 20px}}</style><div class="sf-in"><div class="sf-r sf-r2"><span>Designed and vibe coded by Yunlei</span><span>Seattle, WA &middot; <span data-sf-time="1">&mdash;</span> &middot; &copy; 2026</span></div></div></footer></section>
 
 
