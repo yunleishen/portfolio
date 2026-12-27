@@ -858,10 +858,10 @@ html body .p1 .root b{margin-bottom:24px !important}
 html body .p1 .root{display:flex !important;justify-content:center;text-align:left !important}
 html body .p1 .root .ri{width:fit-content;max-width:min(13.9em,100%);text-align:left;text-wrap:balance}
 /* side nav adapts to dark backgrounds */
-html body .pillnav a.dk .dt{background:linear-gradient(90deg,rgba(255,255,255,.4) 8px,transparent 8px) !important}
-html body .pillnav a.on.dk .dt{background:linear-gradient(90deg,#fff 18px,transparent 18px) !important}
-html body .pillnav a.dk:hover .dt{background:linear-gradient(90deg,#fff 18px,transparent 18px) !important}
-html body .pillnav a.dk .lbl{background:#fff !important;color:#0f172a !important}
+html body .pillnav a.ndk .dt{background:linear-gradient(90deg,rgba(255,255,255,.4) 8px,transparent 8px) !important}
+html body .pillnav a.on.ndk .dt{background:linear-gradient(90deg,#fff 18px,transparent 18px) !important}
+html body .pillnav a.ndk:hover .dt{background:linear-gradient(90deg,#fff 18px,transparent 18px) !important}
+html body .pillnav a.ndk .lbl{background:none !important;color:#fff !important}
 html body .pillnav .dt{transition:background .25s}
 /* desktop: highlight stat cards in one row */
 @media (min-width:1025px){
@@ -1538,8 +1538,8 @@ class Component extends DCLogic {
       if (window.innerHeight + window.scrollY >= (document.documentElement.scrollHeight - 4)) current = ids[ids.length - 1];
       links.forEach((l) => l.classList.toggle('on', l.dataset.toc === current));
       try {
-        const dk = Array.from(document.querySelectorAll('.p1 .root, footer.sf:not(.sf-rail), section[data-screen-label="Next project"]')).map((e) => e.getBoundingClientRect());
-        links.forEach((l) => { const r = l.getBoundingClientRect(), y = r.top + r.height / 2; l.classList.toggle('dk', dk.some((b) => y >= b.top && y <= b.bottom)); });
+        const dk = Array.from(document.querySelectorAll('.p1 .root, footer.sf:not(.sf-rail), section[data-screen-label="Next project"], .fx-band.fx-dark')).map((e) => e.getBoundingClientRect());
+        links.forEach((l) => { const r = l.getBoundingClientRect(), y = r.top + r.height / 2; l.classList.toggle('ndk', dk.some((b) => y >= b.top && y <= b.bottom)); });
       } catch (e) {}
       if (current !== lastKey) {
         lastKey = current;
