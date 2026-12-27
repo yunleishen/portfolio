@@ -1033,7 +1033,7 @@ class Component extends DCLogic {
         if (dot) { dot.style.opacity = active ? '1' : '0'; }
       });
       try {
-        const dk = Array.from(document.querySelectorAll('footer.sf:not(.sf-rail), section[data-screen-label="Next project"]')).map((e) => e.getBoundingClientRect());
+        const dk = Array.from(document.querySelectorAll('footer.sf:not(.sf-rail), section[data-screen-label="Next project"], .fx-band.fx-dark')).map((e) => e.getBoundingClientRect());
         links.forEach((l) => { const r = l.getBoundingClientRect(), y = r.top + r.height / 2; l.classList.toggle('ndk', dk.some((b) => y >= b.top && y <= b.bottom)); });
       } catch (e) {}
       if (current !== this._tocCur) {

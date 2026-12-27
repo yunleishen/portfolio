@@ -1538,7 +1538,7 @@ class Component extends DCLogic {
       if (window.innerHeight + window.scrollY >= (document.documentElement.scrollHeight - 4)) current = ids[ids.length - 1];
       links.forEach((l) => l.classList.toggle('on', l.dataset.toc === current));
       try {
-        const dk = Array.from(document.querySelectorAll('.p1 .root, footer.sf:not(.sf-rail), section[data-screen-label="Next project"]')).map((e) => e.getBoundingClientRect());
+        const dk = Array.from(document.querySelectorAll('.p1 .root, footer.sf:not(.sf-rail), section[data-screen-label="Next project"], .fx-band.fx-dark')).map((e) => e.getBoundingClientRect());
         links.forEach((l) => { const r = l.getBoundingClientRect(), y = r.top + r.height / 2; l.classList.toggle('ndk', dk.some((b) => y >= b.top && y <= b.bottom)); });
       } catch (e) {}
       if (current !== lastKey) {
