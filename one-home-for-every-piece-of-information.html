@@ -570,6 +570,12 @@ html body .site-main section#overview:not(#_):not(#__):not(#___){padding-bottom:
 @media (max-width:900px){html body .site-main section#overview:not(#_):not(#__):not(#___){padding-bottom:48px !important}}
 @media (max-width:600px){html body .site-main section#overview:not(#_):not(#__):not(#___){padding-bottom:40px !important}}
 html body .pillnav .lbl{white-space:normal !important;width:max-content !important;max-width:clamp(100px,calc((100vw - 1040px)/2 - 64px),260px) !important;line-height:1.25 !important}
+/* side nav adapts to dark backgrounds */
+html body .pillnav a.ndk .dt{background:linear-gradient(90deg,rgba(255,255,255,.4) 8px,transparent 8px) !important}
+html body .pillnav a.on.ndk .dt{background:linear-gradient(90deg,#fff 18px,transparent 18px) !important}
+html body .pillnav a.ndk:hover .dt{background:linear-gradient(90deg,#fff 18px,transparent 18px) !important}
+html body .pillnav a.ndk .lbl{background:none !important;color:#fff !important}
+html body .pillnav .dt{transition:background .25s}
 </style>
 </helmet>
 
@@ -765,6 +771,10 @@ class Component extends DCLogic {
         l.classList.toggle('on', active);
         if (dot) { dot.style.opacity = active ? '1' : '0'; }
       });
+      try {
+        const dk = Array.from(document.querySelectorAll('footer.sf:not(.sf-rail), section[data-screen-label="Next project"]')).map((e) => e.getBoundingClientRect());
+        links.forEach((l) => { const r = l.getBoundingClientRect(), y = r.top + r.height / 2; l.classList.toggle('ndk', dk.some((b) => y >= b.top && y <= b.bottom)); });
+      } catch (e) {}
       if (current !== this._tocCur) {
         this._tocCur = current;
         const rail = document.querySelector('.rail-links'), al = links.find((l) => l.dataset.toc === current);
