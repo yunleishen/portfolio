@@ -2,6 +2,10 @@
    Loaded before each page's own <style>, which holds only what is unique to that page. */
 
 @property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+.logo-img { height: 26px; width: auto; display: block }
+.page-root { position: relative; z-index: 1 }
+.fig-svg { display: block; width: 100%; height: auto }
+.tag-gap { margin: 0 0 14px }
 [data-toc].on::before { content: ""; position: absolute; left: -12px; top: 9px; bottom: 9px; width: 2px; background: currentColor; border-radius: 1px }
 
 /* a11y: enlarge hit areas without changing layout */
@@ -50,7 +54,7 @@ html body { font-weight: 500; color: var(--ink) }
 .site-main section[id] { box-sizing: border-box; margin: 0 auto; position: relative }
 .site-main section#overview { padding: 150px 24px 40px }
 .cm-subhead { margin-top: 96px }
-.cm-p strong, .cm-p b, section[id]>p strong { color: var(--ink) !important; font-weight: 600 }
+.cm-p strong, .cm-p b, section[id]>p strong { color: var(--ink) !important }
 .cm-bar { border-left: 3px solid var(--ink); padding: 2px 0 2px 20px }
 .cm-lead, .cm-ftq, .cm-disp { font-weight: 600 !important; color: var(--ink) !important }
 .cm-figgap { margin-top: 36px }
@@ -107,24 +111,23 @@ footer.sf:not(.sf-rail) .sf-in span, footer.sf:not(.sf-rail) .sf-in a { font-siz
 .pillnav .lbl, .pillnav:hover .lbl, .pillnav:focus-within .lbl { position: absolute; left: 30px; top: 50%; transform: translateY(-50%); width: auto; overflow: visible; opacity: 0; font-size: 14px; font-weight: 500; color: var(--ink); background: none; padding: 0; pointer-events: none; transition: opacity .15s }
 .pillnav a:hover .lbl, .pillnav a:focus-visible .lbl { opacity: 1 }
 .pillnav a:hover .dt { background: linear-gradient(90deg,#475569 18px,transparent 18px) }
-.hl-stats .n, .hl-stats .n * { font-family: var(--sans) }
 .pillnav a::before, .pillnav .toc-stroke { display: none }
-.hl-lap, .fig.wide.mbk, section[id]>figure.hl-lap, .breakout, [data-reveal]>div[style*="aspect-ratio:1240"] { max-width: 800px; width: 100% }
+.hl-lap, .fig.wide.mbk, section[id]>figure.hl-lap, .breakout, [data-reveal]>div[style*="aspect-ratio:1240"] { max-width: 800px }
 html body .hl-lap, html body .fig.wide.mbk, html body section[id]>figure.hl-lap, html body .breakout, html body [data-reveal]>div[style*="aspect-ratio:1240"] { margin-left: auto; margin-right: auto }
 .cm-scroll { overflow-x: visible }
 .cm-bar [style*="letter-spacing"], .cm-bar p+p, .cm-bar span { color: var(--mute) !important }
 .site-main section[id]>.cm-figgap, .site-main section[id]>figure.cm-fig, .site-main section[id]>div:has(>figure.cm-fig), .site-main section[id]>div:has(>.cm-fig) { max-width: 800px }
 
 /* v4: no matte behind images; one 600px column for prose + figures */
-html body .panel, html body .panel.sm, html body .panel.dg, html body .panel[style], html body .cm-fig, html body .hl-fig, html body .cm-fig.p3-alt1, html body section[id]>figure { background: transparent !important; background-image: none !important; margin-left: auto; margin-right: auto }
-.panel, .panel.sm, .panel.dg, .panel[style], .cm-fig, .hl-fig, .cm-fig.p3-alt1, section[id]>figure { border-radius: 0; padding: 0; box-shadow: none; border: 0; width: 100%; max-width: 800px; box-sizing: border-box }
-.site-main section[id]>.breakout, .site-main section[id]>.hl-lap, .site-main section[id]>figure, .site-main section[id]>div:has(>iframe), .site-main section[id]>div:has(>img) { width: 100%; margin-left: auto; margin-right: auto }
+.panel, .panel.sm, .panel.dg, .panel[style], .cm-fig, .hl-fig, .cm-fig.p3-alt1, section[id]>figure { background: transparent; background-image: none; border-radius: 0; padding: 0; box-shadow: none; border: 0; width: 100%; max-width: 800px; box-sizing: border-box }
+html body .panel, html body .panel.sm, html body .panel.dg, html body .panel[style], html body .cm-fig, html body .hl-fig, html body .cm-fig.p3-alt1, html body section[id]>figure { margin-left: auto; margin-right: auto }
+.site-main section[id]>.breakout, .site-main section[id]>.hl-lap, .site-main section[id]>figure, .site-main section[id]>div:has(>iframe), .site-main section[id]>div:has(>img) { width: 100% }
 .cm-fig .cm-body>div, .cm-fig .p3-scr>div, .cm-fig .cm-flowrow, .cm-fig .p3-wrap, .hl-fig .cm-body>div { padding-left: 0 !important; padding-right: 0 !important }
 
 /* v7: one 800px content column everywhere except banded sections */
 .site-main section[id], section[id] { max-width: 864px }
 .site-main section[id]>p.eyebrow, .site-main section[id]>h2, .site-main section[id]>.intro, .site-main section[id]>.cm-lab, .site-main section[id]>.cm-h2 { max-width: 800px }
-.site-main section[id]>.hl-lap, .hl-lap { width: 100%; max-width: 800px }
+.site-main section[id]>.hl-lap, .hl-lap { width: 100% }
 
 /* single section divider */
 section[id]:not(#overview)::before { content: ""; position: absolute; top: 0; left: 50%; right: auto; transform: translateX(-50%); width: min(800px,calc(100% - 48px)); height: 1px; background: #e2e8f0; display: block }
@@ -257,7 +260,7 @@ section.closer.morecs p.mc-lab { margin: 0 auto 32px; width: min(1040px,100%); m
 @media (max-width:600px) {
   html body .site-main section[id]:not(#overview) h2[style] { font-size: 28px !important }
 }
-#impact>p.cm-p:last-child { font-size: 17px; line-height: 1.6 }
+#impact>p.cm-p:last-child { font-size: 17px }
 
 @media (max-width:900px) {
   section.closer.morecs { margin-top: 56px; padding-top: 72px }
@@ -280,7 +283,7 @@ section.closer.morecs p.mc-lab { margin: 0 auto 32px; width: min(1040px,100%); m
 .cm-fig:not(:has(.sm-svg))>.cm-body { width: 800px; max-width: none; box-sizing: border-box; zoom: min(1,tan(atan2(100cqw,800px))) }
 .fx-wide .cm-fig:not(:has(.sm-svg))>.cm-body { width: 1040px; zoom: min(1,tan(atan2(100cqw,1040px))) }
 html body .site-main section[id] p.sub-bar { margin: 0 8px 32px !important; font-family: 'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif !important; font-size: 24px !important }
-.site-main section[id] p.sub-bar { padding: 2px 0 2px 20px; letter-spacing: -0.005em; max-width: 30em; text-wrap: balance }
+.site-main section[id] p.sub-bar { padding: 2px 0 2px 20px; letter-spacing: -0.005em; max-width: 30em; text-wrap: balance; border-left: 3px solid #0f172a }
 html body .site-main section[id]:not(#_) p.sub-bar.sub-bar { line-height: 1.35 !important; font-weight: 600 !important; color: #0f172a !important }
 
 @media (max-width:900px) {
@@ -305,3 +308,4 @@ html body #overview aside.hero-r p.meta-note { font-family: inherit !important }
 .sf-in { margin: 0 auto }
 .sf-r { display: flex; justify-content: space-between; gap: 10px 24px; flex-wrap: wrap }
 .sf-r2 { align-items: baseline }
+.site-main .lab-gap { margin: 0 0 10px }

@@ -27,6 +27,46 @@
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&amp;family=Baskervville:ital,wght@0,400;0,500;0,600;1,400;1,600&amp;display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
+/* Styles unique to this page. Shared styles are in case.css. */
+.vid-card { margin: 0; overflow: hidden }
+.vid-wrap { display: flex; justify-content: center; padding: 0 32px }
+.vid-clip { display: block; max-width: 100%; aspect-ratio: 9/16; margin: -2% 0; background: transparent }
+.hl-spacer { height: 36px }
+.hl-col { flex-direction: column }
+.hl-note { margin: 0; font-size: 15px; line-height: 1.55 }
+.persona-head { display: flex; align-items: center; gap: 16px; margin-bottom: 20px }
+.persona-pic { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; flex-shrink: 0 }
+.persona-quote { margin: 0 0 16px; font-size: 14.5px; line-height: 1.7; color: #0f172a; font-style: italic }
+.persona-text { margin: 0 0 14px; font-size: 14.5px; line-height: 1.7; color: #0f172a }
+.persona-text-last { margin: 0; font-size: 14.5px; line-height: 1.7; color: #0f172a }
+.jm-flush { padding: 0 }
+.jm-top { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 20px; flex-wrap: wrap }
+.jm-head-sm { background: #f1f5f9; padding: 12px 12px }
+.jm-head { background: #f1f5f9; padding: 12px 14px }
+.jm-time { margin: 2px 0 0; font-size: 11.5px; color: #5F4FD3; font-weight: 600 }
+.jm-time-mute { margin: 2px 0 0; font-size: 11.5px; color: #64748b }
+.jm-cell-sm { background: #FFFFFF; padding: 14px 12px }
+.jm-cell { background: #FFFFFF; padding: 14px 14px }
+.jm-text { margin: 0; font-size: 12.5px; line-height: 1.55; color: #0f172a }
+.jm-feel { background: #FFFFFF; padding: 14px 12px; display: flex; align-items: center }
+.jm-chart { background: #FFFFFF; grid-column: span 3; position: relative; height: 110px }
+.jm-chart-svg { position: absolute; inset: 0; width: 100%; height: 100% }
+.jm-face-1 { margin: 0; position: absolute; left: 8%; top: 56px; transform: translateX(-50%); font-size: 20px }
+.jm-face-2 { margin: 0; position: absolute; left: 50%; top: 4px; transform: translateX(-50%); font-size: 20px }
+.jm-face-3 { margin: 0; position: absolute; left: 91%; top: 62px; transform: translateX(-50%); font-size: 20px }
+.jm-pain { margin: 0; font-size: 12.5px; line-height: 1.55; color: #5F4FD3 }
+.jm-caption { margin: 20px 0 0; font-size: 12.5px; color: #64748b; text-align: center }
+.opt-grid-gap { margin: 36px 0 0 }
+.opt-head { display: flex; align-items: center; justify-content: space-between; gap: 10px }
+.process-intro { margin: 0 0 32px }
+.step-col { display: flex; flex-direction: column; gap: 10px }
+.process-next { padding-top: 36px; border-top: 1px solid #e2e8f0 }
+.process-sketch { width: 100%; max-width: 900px; height: auto; overflow: visible; font-family: 'Caveat', cursive }
+.process-fade { transition: background-color 0.6s, color 0.6s, border-color 0.6s }
+.final-lab { margin: 0 0 16px }
+.final-full { width: 100% }
+.hl-lap, .fig.wide.mbk, section[id]>figure.hl-lap, .breakout, [data-reveal]>div[style*="aspect-ratio:1240"] { width: 100% }
+
 /* Styles unique to this page. Shared case study styles are in case.css. */
 [data-toc].on { color: #0f172a !important }
 
@@ -39,14 +79,14 @@
 @media (max-width:1024px) {
   .opt-grid { grid-template-columns: 1fr }
   .breakout, .site-main figure { overflow-x: auto !important; overscroll-behavior-x: contain }
-  .sketch-wrap { overflow-x: auto; padding: 28px 20px !important }
+  .sketch-wrap { padding: 28px 20px !important }
   .sketch-wrap svg { min-width: 620px }
   .site-main [style*="grid-template-columns: 1fr 1fr"], .site-main [style*="grid-template-columns:1fr 1fr"] { grid-template-columns: 1fr !important }
 }
 
 /* ===== v3 case page ===== */
 :root { --ground: #ffffff }
-html body, .site-main, .site-main>div { background: #fff !important; background-image: none !important }
+html body, .site-main, .site-main>div { background: #fff; background-image: none }
 html body, .site-main *:not(svg):not(svg *) { font-family: var(--sans) }
 .site-main { margin-left: 0 }
 
@@ -55,17 +95,17 @@ html body, .site-main *:not(svg):not(svg *) { font-family: var(--sans) }
 .site-main section[id]>* { max-width: 800px; margin-left: auto !important; margin-right: auto !important; box-sizing: border-box }
 .cm-p, section[id]>p:not(.cm-lab):not(.cm-wp):not(.cm-fine) { font-size: 17px !important; line-height: 1.6 !important; font-weight: 500 !important; color: var(--body) !important }
 #overview .hero-l>.sum { margin: 28px 0 0 !important; font-weight: 500; color: var(--body) !important; max-width: none !important }
-html body { background-image: none !important }
+html body { background-image: none }
 #highlights div[style*="auto-fit"] { grid-template-columns: 1fr 1fr !important; gap: 12px !important; max-width: 800px; margin: 0 auto }
 #highlights div[style*="auto-fit"]>div { background: var(--panel); border: 0 !important; border-radius: 28px; padding: 28px !important; display: block !important; gap: 0 !important }
 #highlights div[style*="auto-fit"]>div:last-child:nth-child(odd) { grid-column: 1/-1 }
 #highlights div[style*="auto-fit"] [data-fit-metric] { color: var(--ink) !important; font-weight: 600 !important; margin: 10px 0 !important }
 #highlights div[style*="auto-fit"] span { font-size: 13.5px !important; letter-spacing: 0 !important; font-weight: 500 !important; color: var(--mute) !important }
-#highlights div[style*="auto-fit"] p:last-child { font-size: 15px; color: var(--body) !important }
+#highlights div[style*="auto-fit"] p:last-child { color: var(--body) }
 #personas .breakout>div, #strategy div[style*="border:1px solid"] { border-radius: 28px }
 #personas .breakout>div { background: var(--panel) !important; border: 0 !important }
 #highlights [data-hero-video] { width: 38% }
-.site-main section[id]:not(#overview) h2[style] { font-size: clamp(30px,4vw,40px) !important; font-weight: 600; line-height: 1.12 !important; letter-spacing: -.025em !important; color: var(--ink) }
+.site-main section[id]:not(#overview) h2[style] { font-size: clamp(30px,4vw,40px) !important; line-height: 1.12 !important; letter-spacing: -.025em !important; color: var(--ink) }
 .site-main section[id]>div:has(.breakout), .site-main section[id]>div:has(iframe) { max-width: 800px }
 .site-main section[id]>div:has(.breakout)>:not(.breakout), .site-main section[id]>div:has(iframe)>:not(.breakout):not(div) { max-width: 800px; margin-left: auto !important; margin-right: auto !important }
 .site-main section[id] div[data-reveal]>p[style*="16.5px"], .site-main section[id]>p[style*="16.5px"] { font-size: 17px !important; line-height: 1.6 !important; color: var(--body) !important; font-weight: 500 }
@@ -93,7 +133,7 @@ section[id] .opt-grid p { font-size: 15px !important; line-height: 1.5 !importan
 
 @media (min-width:900px) {
   .jm p { line-height: 1.55; font-size: 16.5px !important }
-  .jm>p:last-child { margin-top: 26px !important }
+  .jm>p:last-child { margin-top: 26px }
 }
 .site-main .jm em[style], .jm em { color: #5F4FD3; font-style: italic }
 .fx-pale .sketch-wrap { border: 1px solid #dbe2f0 !important }
@@ -170,41 +210,42 @@ html body .site-main #overview + section[id] { padding-top: 136px !important }
   html body .site-main #overview + section[id] { padding-top: 96px !important }
 }
 .pillnav .lbl { max-width: clamp(100px,calc((100vw - 1040px)/2 - 64px),260px) }
+.site-main section.ov-box { container-type: inline-size }
 </style>
 
 </helmet>
 
 <div style="background:#ffffff; color:#0f172a; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; min-height:100vh" data-screen-label="Case Study — The Two-Minute Deal">
 
-  <header class="tnav"><div class="tn-in"><a class="tn-name" href="index.html" aria-label="Yunlei Shen — home"><img src="logo-s.svg" alt="" style="height:26px;width:auto;display:block"><span>Yunlei Shen</span></a><nav class="tn-pill" aria-label="Site"><a class="on" href="index.html">Work</a><a href="about.html">About</a></nav></div></header><div class="tfade" aria-hidden="true"></div><nav class="pillnav" aria-label="Sections"><a data-toc="overview" href="#overview" aria-label="Overview"><span class="dt"></span><span class="lbl">Overview</span></a><a data-toc="highlights" href="#highlights" aria-label="Highlights"><span class="dt"></span><span class="lbl">Highlights</span></a><a data-toc="personas" href="#personas" aria-label="Problem"><span class="dt"></span><span class="lbl">Problem</span></a><a data-toc="strategy" href="#strategy" aria-label="Strategy"><span class="dt"></span><span class="lbl">Strategy</span></a><a data-toc="process" href="#process" aria-label="Solution"><span class="dt"></span><span class="lbl">Solution</span></a><a data-toc="exploration" href="#exploration" aria-label="Process"><span class="dt"></span><span class="lbl">Process</span></a><a data-toc="finaldesign" href="#finaldesign" aria-label="Final design"><span class="dt"></span><span class="lbl">Final design</span></a><a data-toc="reflection" href="#reflection" aria-label="Reflection"><span class="dt"></span><span class="lbl">Reflection</span></a></nav>
+  <header class="tnav"><div class="tn-in"><a class="tn-name" href="index.html" aria-label="Yunlei Shen — home"><img class="logo-img" src="logo-s.svg" alt=""><span>Yunlei Shen</span></a><nav class="tn-pill" aria-label="Site"><a class="on" href="index.html">Work</a><a href="about.html">About</a></nav></div></header><div class="tfade" aria-hidden="true"></div><nav class="pillnav" aria-label="Sections"><a data-toc="overview" href="#overview" aria-label="Overview"><span class="dt"></span><span class="lbl">Overview</span></a><a data-toc="highlights" href="#highlights" aria-label="Highlights"><span class="dt"></span><span class="lbl">Highlights</span></a><a data-toc="personas" href="#personas" aria-label="Problem"><span class="dt"></span><span class="lbl">Problem</span></a><a data-toc="strategy" href="#strategy" aria-label="Strategy"><span class="dt"></span><span class="lbl">Strategy</span></a><a data-toc="process" href="#process" aria-label="Solution"><span class="dt"></span><span class="lbl">Solution</span></a><a data-toc="exploration" href="#exploration" aria-label="Process"><span class="dt"></span><span class="lbl">Process</span></a><a data-toc="finaldesign" href="#finaldesign" aria-label="Final design"><span class="dt"></span><span class="lbl">Final design</span></a><a data-toc="reflection" href="#reflection" aria-label="Reflection"><span class="dt"></span><span class="lbl">Reflection</span></a></nav>
   <div class="site-main" >
 
-  <div style="position:relative; z-index:1; background:#ffffff">
+  <div class="page-root">
 
-  <section id="overview" style="container-type:inline-size" data-screen-label="Hero"><div class="hero-grid"><div class="hero-l"><div class="hero-row">
+  <section class="ov-box" id="overview" data-screen-label="Hero"><div class="hero-grid"><div class="hero-l"><div class="hero-row">
       <p data-reveal="" style="margin:0; font-size:12px; font-weight:300; letter-spacing:0.02em; color:#64748b">06 &mdash; Anonymous Agent<span style="margin-left:14px; letter-spacing:0"><span >(MVP shipped)</span></span></p>
       <h1 data-reveal="" style="margin:0; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight:600; font-size:clamp(18px, 6.2cqw, 42px); white-space:nowrap; line-height:1.1; letter-spacing:-0.02em; color:#0f172a">The Two-Minute Deal</h1>
     </div><p class="sum" data-reveal="" style="margin:56px 0 0; max-width:40em; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-size:16.5px; line-height:1.75; color:#0f172a; text-wrap:pretty">For a nano-influencer and a local shop, a sponsorship used to start with a cold DM, and settling the terms could take up to five weeks. I designed a mobile marketplace where the same deal takes about two minutes, because the terms are already set and there’s nothing left to haggle over. After launch, daily active users rose by 20–30%.</p></div><aside class="hero-r"><div data-reveal="" class="hl-meta"><div><p class="k">(Company)</p><p class="v">Anonymous Agent</p></div><div><p class="k">(Role)</p><p class="v">Sole product designer</p></div><div><p class="k">(Scope)</p><p class="v">Product strategy &middot; Interaction design &middot; Design system</p></div><div><p class="k">(Team)</p><p class="v">Founder / PM &middot; Engineering</p></div></div></aside></div>
 </section>
-<section id="highlights"  data-screen-label="Highlights"><p data-reveal="" class="eyebrow" style="margin:0 0 16px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#5F4FD3">(Highlights)</p><h2 data-reveal="" style="margin:0 0 28px; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">A two-minute deal that both sides took up</h2><div data-reveal="" style="margin:0; overflow:hidden">
-      <div style="display:flex; justify-content:center; padding:0 32px">
-        <video data-hero-video="1" src="cafe-to-entry-flow.webm" autoplay muted loop playsinline preload="auto" aria-label="Anonymous Agent app flow: Cafe, Matcha Mori, Choose a tier, Entry" style="display:block; max-width:100%; aspect-ratio:9/16; margin:-2% 0; background:transparent"></video>
+<section id="highlights"  data-screen-label="Highlights"><p data-reveal="" class="eyebrow" style="margin:0 0 16px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#5F4FD3">(Highlights)</p><h2 data-reveal="" style="margin:0 0 28px; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">A two-minute deal that both sides took up</h2><div class="vid-card" data-reveal="">
+      <div class="vid-wrap">
+        <video class="vid-clip" data-hero-video="1" src="cafe-to-entry-flow.webm" autoplay muted loop playsinline preload="auto" aria-label="Anonymous Agent app flow: Cafe, Matcha Mori, Choose a tier, Entry"></video>
       </div>
-    </div><div style="height:36px"></div><div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(200px,100%), 1fr)); gap:16px">
-      <div data-reveal="" style="flex-direction:column">
+    </div><div class="hl-spacer"></div><div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(200px,100%), 1fr)); gap:16px">
+      <div class="hl-col" data-reveal="">
         <span style="font-size:12px; font-weight:300; letter-spacing:0.08em; color:#64748b">(Deal time)</span>
         <p data-fit-metric="1" style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:500; font-size:clamp(46px,5vw,68px); overflow-wrap:break-word; line-height:1; color:#5F4FD3">~2 min</p>
-        <p style="margin:0; font-size:15px; line-height:1.55; color:#0f172a">average time from opening a business’s Details page to confirming a contract</p>
+        <p class="hl-note">average time from opening a business’s Details page to confirming a contract</p>
       </div>
       <div data-reveal="" style="padding:6px 0 6px 28px; border-left:1px solid #e2e8f0; display:flex; flex-direction:column; gap:14px">
         <span style="font-size:12px; font-weight:300; letter-spacing:0.08em; color:#64748b">(Adoption)</span>
         <p data-fit-metric="1" style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:500; font-size:clamp(46px,5vw,68px); overflow-wrap:break-word; line-height:1; color:#5F4FD3">900+</p>
-        <p style="margin:0; font-size:15px; line-height:1.55; color:#0f172a">influencers and 132+ local businesses onboarded in the first six months</p>
+        <p class="hl-note">influencers and 132+ local businesses onboarded in the first six months</p>
       </div>
       <div data-reveal="" style="padding:6px 0 6px 28px; border-left:1px solid #e2e8f0; display:flex; flex-direction:column; gap:14px">
         <span style="font-size:12px; font-weight:300; letter-spacing:0.08em; color:#64748b">(Growth)</span>
         <p data-fit-metric="1" style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:500; font-size:clamp(46px,5vw,68px); overflow-wrap:break-word; line-height:1; color:#5F4FD3">20–30%</p>
-        <p style="margin:0; font-size:15px; line-height:1.55; color:#0f172a">increase in daily active users after launch</p>
+        <p class="hl-note">increase in daily active users after launch</p>
       </div>
       </div>
   </section>
@@ -216,32 +257,32 @@ html body .site-main #overview + section[id] { padding-top: 136px !important }
     <h2 data-reveal="" style="margin:0 0 24px; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">Started with the two people in every deal</h2>
     <div data-reveal="" class="breakout" style="display:grid; grid-template-columns:1fr 1fr; gap:16px">
       <div style="border:1px solid #e2e8f0; background:#ffffff; padding:28px">
-        <div style="display:flex; align-items:center; gap:16px; margin-bottom:20px">
-          <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2056%2056%22%3E%3Crect%20width%3D%2256%22%20height%3D%2256%22%20fill%3D%22%238F6B2E%22%2F%3E%3Ctext%20x%3D%2228%22%20y%3D%2236%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F7F2EA%22%3EM%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Maya" style="width:56px; height:56px; border-radius:50%; object-fit:cover; flex-shrink:0">
+        <div class="persona-head">
+          <img class="persona-pic" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2056%2056%22%3E%3Crect%20width%3D%2256%22%20height%3D%2256%22%20fill%3D%22%238F6B2E%22%2F%3E%3Ctext%20x%3D%2228%22%20y%3D%2236%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F7F2EA%22%3EM%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Maya">
           <div>
             <p style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:600; letter-spacing:-0.022em; font-size:22px; line-height:1.2">Maya, 26</p>
             <p style="margin:2px 0 0; font-size:12px; letter-spacing:0.02em; color:#64748b">Nano-influencer · 4.8K followers</p>
           </div>
         </div>
-        <p style="margin:0 0 16px; font-size:14.5px; line-height:1.7; color:#0f172a; font-style:italic">“I spend more time pitching myself in DMs than actually making content.”</p>
+        <p class="persona-quote">“I spend more time pitching myself in DMs than actually making content.”</p>
         <p style="margin:0 0 6px; font-size:11px; letter-spacing:0.02em; color:#5F4FD3">Goals</p>
-        <p style="margin:0 0 14px; font-size:14.5px; line-height:1.7; color:#0f172a">Steady local sponsorships that fit her audience, with clear terms up front.</p>
+        <p class="persona-text">Steady local sponsorships that fit her audience, with clear terms up front.</p>
         <p style="margin:0 0 6px; font-size:11px; letter-spacing:0.02em; color:#5F4FD3">Frustrations</p>
-        <p style="margin:0; font-size:14.5px; line-height:1.7; color:#0f172a">Weeks of cold outreach and haggling; brands ghost when they hear her follower count.</p>
+        <p class="persona-text-last">Weeks of cold outreach and haggling; brands ghost when they hear her follower count.</p>
       </div>
       <div style="border:1px solid #e2e8f0; background:#ffffff; padding:28px">
-        <div style="display:flex; align-items:center; gap:16px; margin-bottom:20px">
-          <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2056%2056%22%3E%3Crect%20width%3D%2256%22%20height%3D%2256%22%20fill%3D%22%233E3930%22%2F%3E%3Ctext%20x%3D%2228%22%20y%3D%2236%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F7F2EA%22%3ED%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Daniel" style="width:56px; height:56px; border-radius:50%; object-fit:cover; flex-shrink:0">
+        <div class="persona-head">
+          <img class="persona-pic" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2056%2056%22%3E%3Crect%20width%3D%2256%22%20height%3D%2256%22%20fill%3D%22%233E3930%22%2F%3E%3Ctext%20x%3D%2228%22%20y%3D%2236%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F7F2EA%22%3ED%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Daniel">
           <div>
             <p style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:600; letter-spacing:-0.022em; font-size:22px; line-height:1.2">Daniel, 41</p>
             <p style="margin:2px 0 0; font-size:12px; letter-spacing:0.02em; color:#64748b">Café owner · 2 locations</p>
           </div>
         </div>
-        <p style="margin:0 0 16px; font-size:14.5px; line-height:1.7; color:#0f172a; font-style:italic">“Agencies quote me thousands. I just want locals to know we exist.”</p>
+        <p class="persona-quote">“Agencies quote me thousands. I just want locals to know we exist.”</p>
         <p style="margin:0 0 6px; font-size:11px; letter-spacing:0.02em; color:#5F4FD3">Goals</p>
-        <p style="margin:0 0 14px; font-size:14.5px; line-height:1.7; color:#0f172a">Affordable creators nearby, and one simple signal that a campaign worked.</p>
+        <p class="persona-text">Affordable creators nearby, and one simple signal that a campaign worked.</p>
         <p style="margin:0 0 6px; font-size:11px; letter-spacing:0.02em; color:#5F4FD3">Frustrations</p>
-        <p style="margin:0; font-size:14.5px; line-height:1.7; color:#0f172a">Can’t find cost-effective creators; no time or tools to track results himself.</p>
+        <p class="persona-text-last">Can’t find cost-effective creators; no time or tools to track results himself.</p>
       </div>
     </div>
   </section>
@@ -251,50 +292,50 @@ html body .site-main #overview + section[id] { padding-top: 136px !important }
     <h2 data-reveal="" style="margin:0 0 24px; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">Both were losing weeks in the same places</h2>
     <p data-reveal="" style="margin:0 0 18px; font-size:16.5px; line-height:1.75; color:#0f172a">Maya and Daniel want to work together, yet interviews and surveys showed them stuck at the same points. Agreeing terms took up to five weeks, reporting took another, and neither could afford professional tools.</p>
     <p data-reveal="" style="margin:0 0 32px; font-size:16.5px; line-height:1.75; color:#0f172a">Mapping the journey split it into three phases: negotiation, creation and measurement. The goal was to <em>make working together itself simpler.</em></p>
-    <div class="fx-band fx-pale fx-wide"><div data-reveal="" class="breakout jm" style="padding:0">
-      <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin-bottom:20px; flex-wrap:wrap">
+    <div class="fx-band fx-pale fx-wide"><div data-reveal="" class="breakout jm jm-flush">
+      <div class="jm-top">
         <p style="margin:0; font-size:13px; font-weight:600; letter-spacing:0.02em; color:#0f172a">Influencer journey map, before the app</p>
         <p style="margin:0; font-size:12px; color:#64748b">≈ 6 weeks lost per campaign</p>
       </div>
       <div style="display:grid; grid-template-columns:88px 1fr 1fr 1fr; gap:1px; background:#e2e8f0; border:1px solid #e2e8f0">
-        <div style="background:#f1f5f9; padding:12px 12px"></div>
-        <div style="background:#f1f5f9; padding:12px 14px">
+        <div class="jm-head-sm"></div>
+        <div class="jm-head">
           <p style="margin:0; font-size:13px; font-weight:600; color:#0f172a">1 · Negotiation</p>
-          <p style="margin:2px 0 0; font-size:11.5px; color:#5F4FD3; font-weight:600">up to 5 weeks</p>
+          <p class="jm-time">up to 5 weeks</p>
         </div>
-        <div style="background:#f1f5f9; padding:12px 14px">
+        <div class="jm-head">
           <p style="margin:0; font-size:13px; font-weight:600; color:#0f172a">2 · Content creation</p>
-          <p style="margin:2px 0 0; font-size:11.5px; color:#64748b">days</p>
+          <p class="jm-time-mute">days</p>
         </div>
-        <div style="background:#f1f5f9; padding:12px 14px">
+        <div class="jm-head">
           <p style="margin:0; font-size:13px; font-weight:600; color:#0f172a">3 · Measurement</p>
-          <p style="margin:2px 0 0; font-size:11.5px; color:#5F4FD3; font-weight:600">another week</p>
+          <p class="jm-time">another week</p>
         </div>
 
-        <div style="background:#FFFFFF; padding:14px 12px"><p style="margin:0; font-size:10.5px; letter-spacing:0.02em; color:#64748b">Doing</p></div>
-        <div style="background:#FFFFFF; padding:14px 14px"><p style="margin:0; font-size:12.5px; line-height:1.55; color:#0f172a">Cold DMs, repeated intros, haggling over price and terms</p></div>
-        <div style="background:#FFFFFF; padding:14px 14px"><p style="margin:0; font-size:12.5px; line-height:1.55; color:#0f172a">Visits the business, creates and posts, reworks through revision rounds</p></div>
-        <div style="background:#FFFFFF; padding:14px 14px"><p style="margin:0; font-size:12.5px; line-height:1.55; color:#0f172a">Assembles engagement numbers into a report by hand</p></div>
+        <div class="jm-cell-sm"><p style="margin:0; font-size:10.5px; letter-spacing:0.02em; color:#64748b">Doing</p></div>
+        <div class="jm-cell"><p class="jm-text">Cold DMs, repeated intros, haggling over price and terms</p></div>
+        <div class="jm-cell"><p class="jm-text">Visits the business, creates and posts, reworks through revision rounds</p></div>
+        <div class="jm-cell"><p class="jm-text">Assembles engagement numbers into a report by hand</p></div>
 
-        <div style="background:#FFFFFF; padding:14px 12px; display:flex; align-items:center"><p style="margin:0; font-size:10.5px; letter-spacing:0.02em; color:#64748b">Feeling</p></div>
-        <div style="background:#FFFFFF; grid-column:span 3; position:relative; height:110px">
-          <svg viewBox="0 0 600 110" preserveAspectRatio="none" style="position:absolute; inset:0; width:100%; height:100%">
+        <div class="jm-feel"><p style="margin:0; font-size:10.5px; letter-spacing:0.02em; color:#64748b">Feeling</p></div>
+        <div class="jm-chart">
+          <svg class="jm-chart-svg" viewBox="0 0 600 110" preserveAspectRatio="none">
             <path d="M 30 78 C 130 92, 160 80, 300 30 C 380 4, 440 40, 570 84" fill="none" stroke="#6B5CD6" stroke-width="2.5"></path>
           </svg>
-          <p style="margin:0; position:absolute; left:8%; top:56px; transform:translateX(-50%); font-size:20px">😖</p>
+          <p class="jm-face-1">😖</p>
           <p style="margin:0; position:absolute; left:8%; top:84px; transform:translateX(-50%); font-size:11px; color:#64748b; white-space:nowrap">worn down before work starts</p>
-          <p style="margin:0; position:absolute; left:50%; top:4px; transform:translateX(-50%); font-size:20px">😊</p>
+          <p class="jm-face-2">😊</p>
           <p style="margin:0; position:absolute; left:50%; top:52px; transform:translateX(-50%); font-size:11px; color:#64748b; white-space:nowrap">the part they came for</p>
-          <p style="margin:0; position:absolute; left:91%; top:62px; transform:translateX(-50%); font-size:20px">😩</p>
+          <p class="jm-face-3">😩</p>
           <p style="margin:0; position:absolute; left:91%; top:90px; transform:translateX(-50%); font-size:11px; color:#64748b; white-space:nowrap">unpaid admin at the end</p>
         </div>
 
-        <div style="background:#FFFFFF; padding:14px 12px"><p style="margin:0; font-size:10.5px; letter-spacing:0.02em; color:#64748b">Pain</p></div>
-        <div style="background:#FFFFFF; padding:14px 14px"><p style="margin:0; font-size:12.5px; line-height:1.55; color:#5F4FD3">No way to start a deal without weeks of conversation</p></div>
-        <div style="background:#FFFFFF; padding:14px 14px"><p style="margin:0; font-size:12.5px; line-height:1.55; color:#0f172a">Revisions pile up: no shared expectations</p></div>
-        <div style="background:#FFFFFF; padding:14px 14px"><p style="margin:0; font-size:12.5px; line-height:1.55; color:#5F4FD3">Tracking tools priced for agencies, not individuals</p></div>
+        <div class="jm-cell-sm"><p style="margin:0; font-size:10.5px; letter-spacing:0.02em; color:#64748b">Pain</p></div>
+        <div class="jm-cell"><p class="jm-pain">No way to start a deal without weeks of conversation</p></div>
+        <div class="jm-cell"><p class="jm-text">Revisions pile up: no shared expectations</p></div>
+        <div class="jm-cell"><p class="jm-pain">Tracking tools priced for agencies, not individuals</p></div>
       </div>
-      <p style="margin:20px 0 0; font-size:12.5px; color:#64748b; text-align:center">Creating content was the part people enjoyed. So the brief covered the other two: <em >get rid of negotiation, and build reporting into the deal.</em></p>
+      <p class="jm-caption">Creating content was the part people enjoyed. So the brief covered the other two: <em >get rid of negotiation, and build reporting into the deal.</em></p>
     </div><p class="cm-hint">Swipe sideways to see the full diagram.</p></div>
   </section>
 
@@ -302,9 +343,9 @@ html body .site-main #overview + section[id] { padding-top: 136px !important }
     <p data-reveal="" class="eyebrow" style="margin:0 0 16px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#5F4FD3">(Strategy)</p>
     <h2 data-reveal="" style="margin:0 0 24px; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">Picked fixed deals over helping people negotiate</h2>
     <p data-reveal="" style="margin:0 0 18px; font-size:16.5px; line-height:1.75; color:#0f172a">“Fix the five weeks” could have meant three different products:</p>
-    <div data-reveal="" class="opt-grid" style="margin:36px 0 0">
+    <div data-reveal="" class="opt-grid opt-grid-gap">
       <article style="display:flex; flex-direction:column; gap:12px; padding:24px 22px 22px; border:1px solid #e2e8f0; background:transparent">
-        <div style="display:flex; align-items:center; justify-content:space-between; gap:10px">
+        <div class="opt-head">
           <span style="font-size:26px; font-weight:600; line-height:1; letter-spacing:-0.03em; color:#cbd5e1">A</span>
           <span style="font-size:11px; font-weight:400; letter-spacing:0.04em; color:#64748b">(Ruled out)</span>
         </div>
@@ -313,7 +354,7 @@ html body .site-main #overview + section[id] { padding-top: 136px !important }
         <p style="margin:auto 0 0; padding-top:14px; border-top:1px solid #e2e8f0; font-size:12px; line-height:1.5; letter-spacing:0.02em; color:#64748b">The haggling stays.</p>
       </article>
       <article style="display:flex; flex-direction:column; gap:12px; padding:24px 22px 22px; border:1px solid #e2e8f0; background:transparent">
-        <div style="display:flex; align-items:center; justify-content:space-between; gap:10px">
+        <div class="opt-head">
           <span style="font-size:26px; font-weight:600; line-height:1; letter-spacing:-0.03em; color:#cbd5e1">B</span>
           <span style="font-size:11px; font-weight:400; letter-spacing:0.04em; color:#64748b">(Ruled out)</span>
         </div>
@@ -322,7 +363,7 @@ html body .site-main #overview + section[id] { padding-top: 136px !important }
         <p style="margin:auto 0 0; padding-top:14px; border-top:1px solid #e2e8f0; font-size:12px; line-height:1.5; letter-spacing:0.02em; color:#64748b">Only grows when we hire.</p>
       </article>
       <article style="display:flex; flex-direction:column; gap:12px; padding:24px 22px 22px; border:1px solid #6B5CD6; background:#FFFFFF">
-        <div style="display:flex; align-items:center; justify-content:space-between; gap:10px">
+        <div class="opt-head">
           <span style="font-size:26px; font-weight:600; line-height:1; letter-spacing:-0.03em; color:#5F4FD3">C</span>
           <span style="font-size:11px; font-weight:400; letter-spacing:0.04em; color:#5F4FD3">(Chosen)</span>
         </div>
@@ -335,22 +376,22 @@ html body .site-main #overview + section[id] { padding-top: 136px !important }
     <p data-reveal="" class="eyebrow" style="margin:0 0 16px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#5F4FD3">(Solution · The mechanism)</p>
     <h2 data-reveal="" style="margin:0 0 56px; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">Took negotiation out of the deal</h2>
 
-    <p data-reveal="" style="margin:0 0 32px; font-size:17px; line-height:1.75; color:#0f172a">With no listings, contracts or reports to build on, I had to design the whole deal from scratch, in three parts.</p>
+    <p class="process-intro" data-reveal="">With no listings, contracts or reports to build on, I had to design the whole deal from scratch, in three parts.</p>
 
     <div data-reveal="" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px,1fr)); gap:36px 32px; padding-top:36px; border-top:1px solid #e2e8f0; margin-bottom:72px">
-      <div style="display:flex; flex-direction:column; gap:10px">
+      <div class="step-col">
         <p style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:500; font-size:32px; line-height:1; color:#5F4FD3">01</p>
         <h3 style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; letter-spacing:-0.005em; font-weight:600; font-size:20px; line-height:1.25">Turned prices into tiers</h3>
         <p style="margin:0; font-size:13px; font-style:italic; color:#64748b">What is it worth?</p>
         
       </div>
-      <div style="display:flex; flex-direction:column; gap:10px">
+      <div class="step-col">
         <p style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:500; font-size:32px; line-height:1; color:#5F4FD3">02</p>
         <h3 style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; letter-spacing:-0.005em; font-weight:600; font-size:20px; line-height:1.25">Let a checklist do the reporting</h3>
         <p style="margin:0; font-size:13px; font-style:italic; color:#64748b">How do I prove it?</p>
         
       </div>
-      <div style="display:flex; flex-direction:column; gap:10px">
+      <div class="step-col">
         <p style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:500; font-size:32px; line-height:1; color:#5F4FD3">03</p>
         <h3 style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; letter-spacing:-0.005em; font-weight:600; font-size:20px; line-height:1.25">Kept the whole deal on one page</h3>
         <p style="margin:0; font-size:13px; font-style:italic; color:#64748b">Would I even go?</p>
@@ -358,11 +399,11 @@ html body .site-main #overview + section[id] { padding-top: 136px !important }
       </div>
     </div>
 
-    <div data-reveal="" style="padding-top:36px; border-top:1px solid #e2e8f0">
+    <div class="process-next" data-reveal="">
       <h3 style="margin:0 0 14px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; letter-spacing:-0.005em; font-weight:600; font-size:20px; line-height:1.25">How the idea became three screens</h3>
       <p style="margin:0 0 28px; font-size:16.5px; line-height:1.75; color:#0f172a">The three screens follow the order people ask questions in. Each answer decided what had to be on that screen.</p>
       <div class="fx-band fx-pale"><div class="breakout sketch-wrap" style="background:#FFFFFF; border:1px solid #e2e8f0; padding:40px 36px; display:flex; align-items:flex-start; justify-content:center; gap:36px; flex-wrap:wrap; background-image:repeating-linear-gradient(0deg, transparent 0, transparent 31px, rgba(38,34,27,0.05) 31px, rgba(38,34,27,0.05) 32px)">
-        <svg viewBox="0 0 900 540" role="img" aria-label="Notebook sketch: tier picker, checklist deal, one-page layout" style="width:100%; max-width:900px; height:auto; overflow:visible; font-family:'Caveat', cursive">
+        <svg class="process-sketch" viewBox="0 0 900 540" role="img" aria-label="Notebook sketch: tier picker, checklist deal, one-page layout">
           <g fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
             <path d="M62,126 c-3,17 -2,38 0,60 c1,4 3,5 8,5 c25,1 51,0 76,-1 c4,0 6,-2 6,-6 c1,-20 1,-40 -1,-59 c0,-4 -2,-5 -7,-5 c-25,-1 -52,0 -77,2 c-4,0 -5,2 -5,4"></path>
             <path d="M172,113 c-4,25 -3,55 -1,80 c0,4 2,6 7,6 c25,2 52,1 78,0 c4,0 6,-2 6,-6 c2,-25 1,-54 -1,-79 c0,-4 -2,-6 -7,-6 c-25,-1 -53,0 -78,3"></path>
@@ -415,7 +456,7 @@ html body .site-main #overview + section[id] { padding-top: 136px !important }
       </div><p class="cm-hint">Swipe sideways to see the full diagram.</p></div>
     </div><div data-reveal="">
       
-      <section id="incentive" data-screen-label="Solution — Why it works" style="transition: background-color 0.6s, color 0.6s, border-color 0.6s">
+      <section class="process-fade" id="incentive" data-screen-label="Solution — Why it works">
     <p data-reveal="" class="eyebrow" style="transition: background-color 0.6s, color 0.6s, border-color 0.6s; margin: 0px 0px 16px; font-size: 12px; letter-spacing:0.02em; color: #5F4FD3;">(Solution · Why it works)</p><h2 data-reveal="" style="transition: background-color 0.6s, color 0.6s, border-color 0.6s; margin: 0px 0px 24px; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight: 600; font-size: clamp(22px,2.6vw,32px); line-height: 1.25; letter-spacing:-0.01em;">Why both sides would accept a fixed price</h2><p data-reveal="" style="transition: background-color 0.6s, color 0.6s, border-color 0.6s; margin: 0px 0px 18px; font-size: 16.5px; line-height: 1.75; color: #0f172a;">Tiers are set by likes: a creator picks the level they can deliver, and the price comes with it. That only works if both sides come out ahead of haggling. A business gets a price list for a question that’s hard to price, <em>what is a post worth?</em> and the entry tier costs far less than any agency. A creator sees the terms up front and doesn’t have to pitch.</p><p data-reveal="" style="transition: background-color 0.6s, color 0.6s, border-color 0.6s; margin: 0px; font-size: 16.5px; line-height: 1.75; color: #0f172a;">Both give up some say over the price. In return they know where they stand, which five weeks of DMs never gave them.</p></section>
       
     </div>
@@ -426,14 +467,14 @@ html body .site-main #overview + section[id] { padding-top: 136px !important }
     <h2 data-reveal="" style="margin:0 0 56px; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">Building it from zero</h2>
 
     <div data-reveal="" >
-      <p style="margin:0 0 10px"><span class="eyebrow-s" style="display:inline-block; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:500; font-size:10px; letter-spacing:0.02em; color:#64748b">(Phase 01 · Structure)</span></p>
+      <p class="lab-gap"><span class="eyebrow-s" style="display:inline-block; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:500; font-size:10px; letter-spacing:0.02em; color:#64748b">(Phase 01 · Structure)</span></p>
       <h3 style="margin:0 0 18px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; letter-spacing:-0.005em; font-weight:600; font-size:20px; line-height:1.25">Product site map</h3>
       <p style="margin:0 0 24px; font-size:16.5px; line-height:1.75; color:#0f172a">The app has just three tabs. A deal stays on its Contract page from start to finish, with Details, Tiers and Tasks all there.</p>
       <div class="fx-band fx-pale fx-wide"><div class="breakout sm-card"><div class="smx" aria-label="Anonymous Agent app site map: Discover, My contracts and Settings tabs, with the contract flow under Discover"><div class="root"><div class="n"><b>Anonymous Agent</b><span>Creator contract marketplace</span></div></div><div class="cols"><div class="col"><div class="n tab"><b>Discover</b><span>Search · 8 categories · feed</span></div><ul class="kids"><li><div class="n "><b>Filters</b><span>Full screen · Apply or Reset</span></div></li><li><div class="n "><b>Contract</b><span>Business page · Verified business</span></div><ul><li><div class="n t"><b>Details tab</b><span>About · map · requirements · payout</span></div><ul><li><div class="n dash"><b>Select tier</b><span>Sheet · Entry, Standard, Premium</span></div></li></ul></li><li><div class="n t"><b>Tasks tab</b><span>Visit · upload photos · post proof</span></div><ul><li><div class="n "><b>Submitted</b><span>Done returns to My contracts</span></div></li></ul></li></ul></li></ul></div><div class="col"><div class="n tab"><b>My contracts</b><span>Manage your deals</span></div><ul class="kids"><li><div class="n t"><b>In progress</b><span>Tab · opens Contract, Tasks</span></div></li><li><div class="n t"><b>Completed</b><span>Tab · shows the paid date</span></div></li></ul></div><div class="col"><div class="n tab"><b>Settings</b><span>Account &amp; preferences</span></div><ul class="kids"><li><div class="n "><b>Account</b><span>Profile · Payout · Platforms</span></div></li><li><div class="n "><b>Help &amp; legal</b><span>Help &amp; support · Terms &amp; privacy</span></div></li></ul></div></div></div></div>
     </div>
 
     <div data-reveal="" >
-      <p style="margin:0 0 10px"><span class="eyebrow-s" style="display:inline-block; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:500; font-size:10px; letter-spacing:0.02em; color:#64748b">(Phase 02 · Ideate)</span></p>
+      <p class="lab-gap"><span class="eyebrow-s" style="display:inline-block; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:500; font-size:10px; letter-spacing:0.02em; color:#64748b">(Phase 02 · Ideate)</span></p>
       <h3 style="margin:0 0 18px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; letter-spacing:-0.005em; font-weight:600; font-size:20px; line-height:1.25">Agreed how it should work before drawing it</h3>
       <p style="margin:0 0 24px; font-size:16.5px; line-height:1.75; color:#0f172a">The PM, engineering and I settled the two big moves first: tiered contracts in place of negotiation, and tasks in place of a report afterwards. Arguing about how it worked before any UI existed meant weak ideas cost little to drop.</p>
       <div class="breakout" style="position:relative; aspect-ratio:1240/900; overflow:visible"><iframe data-mock-frame="1" data-fit-inner="1240" src="./deal-ideate-decisions.html" title="Ideation — design decisions" scrolling="no" style="position:absolute; left:0; top:0; width:1240px; height:900px; transform-origin:0 0; border:0; background:transparent; pointer-events:none"></iframe></div>
@@ -442,9 +483,9 @@ html body .site-main #overview + section[id] { padding-top: 136px !important }
   </section>
 
   <section id="finaldesign"  data-screen-label="Final design">
-    <p data-reveal="" style="margin:0 0 16px"><span class="eyebrow-s" style="display:inline-block; font-size:12px; font-weight:300; letter-spacing:0.02em; color:#5F4FD3">(Final design)</span></p>
+    <p class="final-lab" data-reveal=""><span class="eyebrow-s" style="display:inline-block; font-size:12px; font-weight:300; letter-spacing:0.02em; color:#5F4FD3">(Final design)</span></p>
 <h2 data-reveal="" style="margin:0 0 56px; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">The three final screens</h2>
-    <div data-reveal="" style="width:100%"><div style="position:relative; aspect-ratio:1240/900; overflow:visible"><iframe data-mock-frame="1" data-lighten="1" data-fit-inner="1240" src="./deal-final-screens.html" title="Final screens showcase" scrolling="no" style="position:absolute; left:0; top:0; width:1240px; height:900px; transform-origin:0 0; border:0; background:transparent; pointer-events:none"></iframe></div></div>
+    <div class="final-full" data-reveal=""><div style="position:relative; aspect-ratio:1240/900; overflow:visible"><iframe data-mock-frame="1" data-lighten="1" data-fit-inner="1240" src="./deal-final-screens.html" title="Final screens showcase" scrolling="no" style="position:absolute; left:0; top:0; width:1240px; height:900px; transform-origin:0 0; border:0; background:transparent; pointer-events:none"></iframe></div></div>
   </section>
 
   <section id="reflection"  data-screen-label="Reflection">

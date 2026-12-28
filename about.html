@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="./site.css">
 <meta property="og:title" content="About · Yunlei Shen">
 <meta property="og:description" content="About Yunlei Shen, a product designer working at the intersection of complex user needs and business strategy.">
 <meta property="og:type" content="website">
@@ -25,111 +26,82 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&amp;family=Baskervville:ital,wght@0,400;0,500;0,600;1,400;1,600&amp;display=swap" rel="stylesheet">
 <style>
-/* calm product links, system cursor */
-
-a[href^="mailto:"],a[href*="linkedin.com"],a[href$=".pdf"]{text-decoration:underline !important;text-decoration-thickness:1px !important;text-underline-offset:4px !important}
-[data-toc].on{color:#0f172a !important}
-[data-toc].on::before{content:"";position:absolute;left:-12px;top:9px;bottom:9px;width:2px;background:currentColor;border-radius:1px}
-
-/* logo no underline */
-a[aria-label$="home"]::before,a[aria-label$="home"]::after{content:none !important}
-a[aria-label$="home"]{text-decoration:none !important}
+/* Styles unique to this page. Shared styles are in site.css. */
+[data-toc].on { color: #0f172a !important }
 
 /* about photo frame */
-.hero-photo-col{position:relative}
-.hero-photo-col>img{position:relative}
+.hero-photo-col { position: relative }
+.hero-photo-col>img { position: relative }
+::selection { background: #0f172a; color: #ffffff }
 
-
-
-
-
-
-/* a11y: enlarge hit areas without changing layout */
-a[href="index.html"],a[href="about.html"],a[href^="mailto:"],a[href*="linkedin.com"],a[href$=".pdf"]{position:relative}
-a[href="index.html"]::after,a[href="about.html"]::after,a[href^="mailto:"]::after,a[href*="linkedin.com"]::after,a[href$=".pdf"]::after{content:"";position:absolute;inset:-7px -5px}
-
-html { scroll-behavior: smooth; }
-body { margin: 0; background: #ffffff; -webkit-font-smoothing: antialiased; }
-::selection { background: #0f172a; color: #ffffff; }
-a { color: #0f172a; }
-a:hover { color: #0f172a; }
-@media (max-width: 1024px) {
-  .hero-grid { grid-template-columns: 1fr !important; }
-  .hero-photo-col { max-width: 260px; }
+@media (max-width:1024px) {
+  .hero-photo-col { max-width: 260px }
 }
-/* paper-grain */
-html body, [style*="background:#ffffff"], [style*="background: #ffffff"] {background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22360%22%20height%3D%22360%22%20viewBox%3D%220%200%20360%20360%22%3E%3Cfilter%20id%3D%22g%22%20x%3D%220%22%20y%3D%220%22%20width%3D%22100%25%22%20height%3D%22100%25%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.85%22%20numOctaves%3D%223%22%20seed%3D%227%22%20stitchTiles%3D%22stitch%22%2F%3E%3CfeColorMatrix%20values%3D%220%200%200%200%200.36%20%200%200%200%200%200.30%20%200%200%200%200%200.22%20%200.26%200%200%200%20-0.108%22%2F%3E%3C%2Ffilter%3E%3Cfilter%20id%3D%22f%22%20x%3D%220%22%20y%3D%220%22%20width%3D%22100%25%22%20height%3D%22100%25%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.02%200.6%22%20numOctaves%3D%222%22%20seed%3D%223%22%20stitchTiles%3D%22stitch%22%2F%3E%3CfeColorMatrix%20values%3D%220%200%200%200%201%20%200%200%200%200%200.99%20%200%200%200%200%200.96%20%200%200.28%200%200%20-0.12%22%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%22360%22%20height%3D%22360%22%20filter%3D%22url%28%23g%29%22%2F%3E%3Crect%20width%3D%22360%22%20height%3D%22360%22%20filter%3D%22url%28%23f%29%22%2F%3E%3C%2Fsvg%3E"),url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221600%22%20height%3D%221600%22%20viewBox%3D%220%200%201600%201600%22%3E%3Cfilter%20id%3D%22t%22%20x%3D%220%22%20y%3D%220%22%20width%3D%22100%25%22%20height%3D%22100%25%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.0035%22%20numOctaves%3D%223%22%20seed%3D%2211%22%20stitchTiles%3D%22stitch%22%2F%3E%3CfeColorMatrix%20values%3D%220%200%200%200%200.55%20%200%200%200%200%200.46%20%200%200%200%200%200.33%20%200.13%200%200%200%20-0.055%22%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%221600%22%20height%3D%221600%22%20filter%3D%22url%28%23t%29%22%2F%3E%3C%2Fsvg%3E") !important;background-size:360px 360px,1600px 1600px !important;background-repeat:repeat !important;background-attachment:fixed !important}
-/* fun-ills */
+html body, [data-screen-label="About"], [data-screen-label="About"] * { font-family: var(--sans) !important }
+[data-screen-label="About"] { font-weight: 500 }
+.tnav { border: 0 }
+a.tn-name { pointer-events: auto; display: inline-flex; align-items: center; gap: 10px; font-size: 16px; font-weight: 600; letter-spacing: -.01em; color: var(--ink); text-decoration: none }
+.tn-pill a { display: flex; align-items: center; padding: 0 16px; border-radius: 999px; font-size: 14px; font-weight: 500; color: var(--body); text-decoration: none }
+.tn-pill a.on { background: #fff; color: var(--ink) }
+.tn-pill a::after, a.tn-name::after { display: none }
+[data-screen-label="About hero"] { max-width: 848px; padding: 150px 24px 40px; box-sizing: border-box }
+[data-screen-label="About hero"]>p { font-size: 13.5px; font-weight: 500; letter-spacing: 0; color: var(--mute); margin: 0 0 20px }
+[data-screen-label="About hero"] h1 { font-size: clamp(34px,5.2vw,52px); font-weight: 600; line-height: 1.1; letter-spacing: -.035em; color: var(--ink); margin: 0 0 48px; max-width: 700px }
+.hero-grid { grid-template-columns: 240px 1fr; gap: 40px }
+.ph-matte img { border: 0; box-shadow: none; border-radius: 16px }
+.hero-grid>div:last-child { gap: 28px }
+.hero-grid>div:last-child>div:first-child { font-size: 17px; line-height: 1.6; color: var(--body); max-width: 600px; font-weight: 500; display: flex; flex-direction: column; gap: 16px }
+.hero-grid a[href] { font-size: 15px; font-weight: 600; background: none; padding: 0; border-radius: 0; text-decoration: underline !important; color: var(--ink) }
+.hero-grid a[href]::after { display: none }
+footer.sf { background: none }
+footer.sf .sf-in { font-size: 13px; font-weight: 500; color: var(--mute); padding: 0 24px 40px; box-sizing: border-box; max-width: 848px }
 
-/* ===== v3 about ===== */
-:root{--ground:#ffffff;--panel:#f1f5f9;--ink:#0f172a;--body:#475569;--mute:#64748b;--hair:#e2e8f0;--sans:'Inter','Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
-html body,html body [style*="background:#ffffff"],html body [style*="background: #ffffff"]{background:#fff !important;background-image:none !important}
-html body, html body [data-screen-label="About"], html body [data-screen-label="About"] *{font-family:var(--sans) !important}
-html body [data-screen-label="About"]{color:var(--ink);font-weight:500}
-html body .tnav{position:fixed;top:0;left:0;right:0;z-index:90;height:72px;pointer-events:none;border:0}
-html body .tn-in{position:relative;max-width:848px;margin:0 auto;height:72px;padding:0 24px;box-sizing:border-box;display:flex;align-items:center}
-html body a.tn-name{pointer-events:auto;display:inline-flex;align-items:center;gap:10px;font-size:16px;font-weight:600;letter-spacing:-.01em;color:var(--ink) !important;text-decoration:none !important}
-html body .tn-pill{pointer-events:auto;position:absolute;left:50%;top:16px;transform:translateX(-50%);display:flex;gap:2px;height:40px;box-sizing:border-box;padding:4px;border-radius:999px;background:#f1f5f9}
-html body .tn-pill a{display:flex;align-items:center;padding:0 16px;border-radius:999px;font-size:14px;font-weight:500;color:var(--body) !important;text-decoration:none !important}
-html body .tn-pill a.on{background:#fff;color:var(--ink) !important}
-html body .tn-pill a::after,html body a.tn-name::after{display:none !important}
-html body .tfade{position:fixed;top:0;left:0;right:0;height:104px;z-index:80;pointer-events:none;background:linear-gradient(to bottom,#fff 38%,rgba(255,255,255,0))}
-html body [data-screen-label="About hero"]{max-width:848px !important;padding:150px 24px 40px !important}
-html body [data-screen-label="About hero"]>p{font-size:13.5px !important;font-weight:500 !important;letter-spacing:0 !important;color:var(--mute) !important;margin:0 0 20px !important}
-html body [data-screen-label="About hero"] h1{font-size:clamp(34px,5.2vw,52px) !important;font-weight:600 !important;line-height:1.1 !important;letter-spacing:-.035em !important;color:var(--ink) !important;margin:0 0 48px !important;max-width:700px}
-html body .hero-grid{grid-template-columns:240px 1fr !important;gap:40px !important}
-html body .ph-matte{background:var(--panel);border-radius:28px;padding:20px}
-html body .ph-matte img{border-radius:16px;border:0;box-shadow:none;width:100%}
-html body .hero-grid>div:last-child{gap:28px !important}
-html body .hero-grid>div:last-child>div:first-child{font-size:17px !important;line-height:1.6 !important;color:var(--body) !important;max-width:600px !important;font-weight:500;display:flex;flex-direction:column;gap:16px}
-html body .hero-grid a[href]{font-size:15px !important;font-weight:600 !important;color:var(--ink) !important;text-decoration:none !important;background:var(--panel);padding:9px 16px;border-radius:999px}
-html body .hero-grid a[href]::after{display:none}
-html body .hero-grid>div:last-child>div:last-child{gap:8px !important}
-html body footer.sf{background:none !important}
-html body footer.sf .sf-in{max-width:800px !important;padding:0 0 40px !important;font-size:13px !important;font-weight:500 !important;color:var(--mute) !important}
-@media (max-width:848px){html body footer.sf .sf-in{padding:0 24px 40px !important;max-width:none !important}}
-@media (max-width:700px){html body .hero-grid{grid-template-columns:1fr !important}html body .ph-matte{max-width:240px}html body [data-screen-label="About hero"]{padding:120px 20px 24px !important}.tn-name span{display:none}}
-html body [data-screen-label="About hero"]{box-sizing:border-box}
-
-html body footer.sf .sf-in{max-width:848px !important;padding:0 24px 40px !important;box-sizing:border-box}
-html body footer.sf .sf-in{max-width:848px !important}
-html,html body{background:#ffffff !important;background-image:none !important}
-html body .hero-grid a[href]{background:none !important;padding:0 !important;border-radius:0 !important;text-decoration:underline !important;text-underline-offset:5px;text-decoration-thickness:1px;color:var(--ink) !important}
-html body .hero-grid>div:last-child>div:last-child{gap:10px 28px !important}
-
-html body .ph-matte{background:transparent !important;padding:0 !important;border-radius:0 !important}html body .ph-matte img{border-radius:16px !important}
-/* nav pill right-aligned */
-html body .tn-pill{left:auto !important;right:24px !important;transform:none !important}
-html body .tfade{height:76px !important;background:#fff !important}
+@media (max-width:700px) {
+  .hero-grid { grid-template-columns: 1fr }
+  .ph-matte { max-width: 240px }
+  [data-screen-label="About hero"] { padding: 120px 20px 24px }
+}
+html, html body { background: #ffffff; background-image: none }
+.hero-grid>div:last-child>div:last-child { gap: 10px 28px }
+.ph-matte { background: transparent; padding: 0; border-radius: 0 }
 
 /* experience timeline */
-html body .xp-wrap{max-width:848px;margin:0 auto;padding:24px 24px 96px;box-sizing:border-box}
-html body .xp-h{font-size:13.5px;font-weight:500;color:var(--mute);margin:0 0 14px}
-html body .xp-h2{margin-top:56px}
-html body .xp-list{border-top:1px solid var(--hair)}
-html body .xp-row{display:grid;grid-template-columns:190px 1fr auto;gap:24px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--hair)}
-html body .xp-row p{margin:0}
-html body .xp-y{font-size:15px;font-weight:500;color:var(--mute);font-variant-numeric:tabular-nums}
-html body .xp-c{font-size:17px;font-weight:600;color:var(--ink);letter-spacing:-.01em}
-html body .xp-t{font-size:15px;font-weight:500;color:var(--body);text-align:right}
-@media (max-width:700px){html body .xp-row{grid-template-columns:1fr auto;gap:4px 16px}html body .xp-y{grid-column:1/-1}html body .xp-t{text-align:right}}
+.xp-wrap { max-width: 848px; margin: 0 auto; padding: 24px 24px 96px; box-sizing: border-box }
+.xp-h { font-size: 13.5px; font-weight: 500; color: var(--mute); margin: 0 0 14px }
+.xp-h2 { margin-top: 56px }
+.xp-list { border-top: 1px solid var(--hair) }
+.xp-row { display: grid; grid-template-columns: 190px 1fr auto; gap: 24px; align-items: baseline; padding: 20px 0; border-bottom: 1px solid var(--hair) }
+.xp-row p { margin: 0 }
+.xp-y { font-size: 15px; font-weight: 500; color: var(--mute); font-variant-numeric: tabular-nums }
+.xp-c { font-size: 17px; font-weight: 600; color: var(--ink); letter-spacing: -.01em }
+.xp-t { font-size: 15px; font-weight: 500; color: var(--body); text-align: right }
+
+@media (max-width:700px) {
+  .xp-row { grid-template-columns: 1fr auto; gap: 4px 16px }
+  .xp-y { grid-column: 1/-1 }
+  .xp-t { text-align: right }
+}
+a[href^="mailto:"][style*="underline"], a[href*="linkedin.com"][style*="underline"], a[href$=".pdf"][style*="underline"] { transition: color .2s ease,text-underline-offset .2s ease,text-decoration-thickness .2s ease }
+a[href^="mailto:"][style*="underline"]:hover, a[href*="linkedin.com"][style*="underline"]:hover, a[href$=".pdf"][style*="underline"]:hover { color: #3E72EF; text-underline-offset: 8px !important; text-decoration-thickness: 2px !important }
+.sf-in { margin: 0 auto }
 </style>
-<style>html body .tn-pill a{transition:background-color .2s ease,color .2s ease}html body .tn-pill a:not(.on):hover{background:rgba(15,23,42,.07);color:var(--ink) !important}html body .tn-pill a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}</style><style>html body a[href^="mailto:"][style*="underline"],html body a[href*="linkedin.com"][style*="underline"],html body a[href$=".pdf"][style*="underline"]{transition:color .2s ease,text-underline-offset .2s ease,text-decoration-thickness .2s ease}html body a[href^="mailto:"][style*="underline"]:hover,html body a[href*="linkedin.com"][style*="underline"]:hover,html body a[href$=".pdf"][style*="underline"]:hover{color:#3E72EF !important;text-underline-offset:8px !important;text-decoration-thickness:2px !important}</style></helmet>
+
+</helmet>
 
 <div style="background:#ffffff; color:#0f172a; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; min-height:100vh" data-screen-label="About">
 
   <header class="tnav"><div class="tn-in"><a class="tn-name" href="index.html" aria-label="Yunlei Shen — home"><img src="logo-s.svg" alt="" style="height:26px;width:auto;display:block"><span>Yunlei Shen</span></a><nav class="tn-pill" aria-label="Site"><a href="index.html">Work</a><a class="on" href="about.html">About</a></nav></div></header><div class="tfade" aria-hidden="true"></div>
 
-  <section style="max-width:1280px; margin:0 auto; padding:72px 32px 88px" data-screen-label="About hero">
-    <p data-reveal="" style="margin:0 0 28px; font-size:12px; font-weight:300; letter-spacing:0.02em; color:#64748b">(About) &mdash; Yunlei Shen &middot; Seattle, WA</p>
-    <h1 data-reveal="" style="margin:0 0 56px; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight:600; font-size:clamp(30px, 4.2vw, 60px); line-height:1.1; letter-spacing:-0.02em; text-wrap:balance">Me, outside of UX.</h1>
-    <div class="hero-grid" data-reveal="" style="display:grid; grid-template-columns:minmax(200px, 260px) 1fr; gap:56px; align-items:start">
+  <section style="margin:0 auto" data-screen-label="About hero">
+    <p data-reveal="">(About) &mdash; Yunlei Shen &middot; Seattle, WA</p>
+    <h1 data-reveal="" style="text-wrap:balance">Me, outside of UX.</h1>
+    <div class="hero-grid" data-reveal="" style="display:grid; align-items:start">
       <div class="hero-photo-col"><div class="ph-matte">
         <img src="portrait.jpg" alt="Portrait of Yunlei Shen" fetchpriority="high" style="display:block; width:100%; aspect-ratio:1/1; object-fit:cover; box-sizing:border-box">
       </div></div>
-      <div style="display:flex; flex-direction:column; gap:44px">
-        <div style="margin:0; font-size:14px; line-height:1.8; max-width:640px; text-wrap:pretty"><div>The bravest thing I’ve done was jump out of a perfectly good airplane, 4,200 meters up, entirely on purpose. The most unnerving was a wrong turn off-road in Africa that ended at a lions’ den. The lions were home.</div><div>The most patient thing I’ve done is grow 30 roses while two David Austin climbers slowly take over my porch. The most hopeful is still checking the mailbox for my Hogwarts letter, a few decades late.</div><div>The most addictive thing I’ve eaten is sweet-and-sour pickled radish, and a bowl is gone in minutes. The most loyal thing I’ve done is eat breakfast with Medium every morning for four years, my go-to when I’m stuck.</div></div>
-        <div data-reveal="" style="display:flex; flex-wrap:wrap; gap:10px 28px; font-size:15px; font-weight:400">
+      <div style="display:flex; flex-direction:column">
+        <div style="margin:0; text-wrap:pretty"><div>The bravest thing I’ve done was jump out of a perfectly good airplane, 4,200 meters up, entirely on purpose. The most unnerving was a wrong turn off-road in Africa that ended at a lions’ den. The lions were home.</div><div>The most patient thing I’ve done is grow 30 roses while two David Austin climbers slowly take over my porch. The most hopeful is still checking the mailbox for my Hogwarts letter, a few decades late.</div><div>The most addictive thing I’ve eaten is sweet-and-sour pickled radish, and a bowl is gone in minutes. The most loyal thing I’ve done is eat breakfast with Medium every morning for four years, my go-to when I’m stuck.</div></div>
+        <div data-reveal="" style="display:flex; flex-wrap:wrap; font-size:15px; font-weight:400">
           <a href="mailto:yunlei921128@gmail.com" style="text-decoration:underline; text-underline-offset:5px; text-decoration-thickness:1.2px">Email&nbsp;&#8599;</a>
           <a href="https://www.linkedin.com/in/yunlei-shen/" target="_blank" rel="noopener" style="text-decoration:underline; text-underline-offset:5px; text-decoration-thickness:1.2px">LinkedIn&nbsp;&#8599;</a>
           <a href="yunlei-shen-cv-2026.pdf" target="_blank" rel="noopener" style="text-decoration:underline; text-underline-offset:5px; text-decoration-thickness:1.2px">Resume&nbsp;&#8599;</a>
@@ -140,9 +112,7 @@ html body .xp-t{font-size:15px;font-weight:500;color:var(--body);text-align:righ
 
   <section data-screen-label="Experience"><div class="xp-wrap"><div class="xp-h" data-reveal="">(Experience)</div><div class="xp-list"><div data-reveal="" class="xp-row"><p class="xp-y">2023 &ndash; 2026</p><p class="xp-c">Veteran Benefits Guide</p><p class="xp-t">Product Designer</p></div><div data-reveal="" class="xp-row"><p class="xp-y">2022 &ndash; 2023</p><p class="xp-c">Anonymous Agent</p><p class="xp-t">Product Designer</p></div><div data-reveal="" class="xp-row"><p class="xp-y">2022</p><p class="xp-c">Young &amp; Hungry Creative</p><p class="xp-t">UX Design Intern</p></div><div data-reveal="" class="xp-row"><p class="xp-y">2015 &ndash; 2019</p><p class="xp-c">China CITIC Bank</p><p class="xp-t">UX Designer</p></div></div><div class="xp-h xp-h2" data-reveal="">(Education)</div><div class="xp-list"><div data-reveal="" class="xp-row"><p class="xp-y">2020 &ndash; 2022</p><p class="xp-c">Academy of Art University</p><p class="xp-t">M.A., Interaction &amp; UX/UI Design</p></div><div data-reveal="" class="xp-row"><p class="xp-y">2011 &ndash; 2015</p><p class="xp-c">Zhejiang University of Technology</p><p class="xp-t">B.F.A., Digital Arts</p></div></div></div></section>
 
-  <footer class="sf" style=""><style>.sf-in{max-width:1280px;margin:0 auto;padding:0 32px 22px;font-size:12px;font-weight:300;color:#64748b}
-.sf-r{display:flex;justify-content:space-between;align-items:center;gap:10px 24px;flex-wrap:wrap}.sf-r2{align-items:baseline}
-@media (max-width:680px){.sf-in{padding:0 20px 20px}}</style><div class="sf-in"><div class="sf-r sf-r2"><span>&copy; 2026 Yunlei Shen &middot; Designed and vibe coded by me</span><span>Seattle, WA &middot; <span data-sf-time="1">&mdash;</span></span></div></div></footer>
+  <footer class="sf" style=""><div class="sf-in"><div class="sf-r sf-r2"><span>&copy; 2026 Yunlei Shen &middot; Designed and vibe coded by me</span><span>Seattle, WA &middot; <span data-sf-time="1">&mdash;</span></span></div></div></footer>
 
 </div>
 </x-dc>
