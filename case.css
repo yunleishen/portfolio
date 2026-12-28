@@ -209,7 +209,7 @@ figcaption, .fx-cap, .cm-fine { font-size: 13.5px; line-height: 1.5; font-weight
 
 /* v15 closing dark section */
 section.closer.morecs { position: relative; background: #161b33; box-shadow: 0 0 0 100vmax #161b33; clip-path: inset(0 -100vmax); margin: 160px auto 0; padding: 112px 24px 0; color: #f4f7ff; display: block; text-align: left; margin-top: 72px }
-section.closer.morecs .mc-lab { font-size: 13.5px; font-weight: 500 }
+section.closer.morecs .mc-lab { font-size: 13.5px; font-weight: 500; color: #7495CD }
 section.closer.morecs a.mc span { color: #f4f7ff; font-size: 19px; margin-top: 18px }
 section.closer.morecs a.mc img, section.closer.morecs a.mc iframe { background: #f1f5f9; border-radius: 14px }
 .morecs a.mc iframe { border: 0; pointer-events: none }
