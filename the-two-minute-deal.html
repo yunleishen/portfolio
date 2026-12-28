@@ -104,7 +104,7 @@ html body .site-main{margin-left:0 !important}
 .tnav{position:fixed;top:0;left:0;right:0;z-index:90;height:72px;pointer-events:none}
 .tn-in{position:relative;max-width:848px;margin:0 auto;height:72px;padding:0 24px;box-sizing:border-box;display:flex;align-items:center}
 .tn-name{pointer-events:auto;display:inline-flex;align-items:center;gap:10px;font-size:16px;font-weight:600;letter-spacing:-.01em;color:var(--ink) !important;text-decoration:none}
-.tn-pill{pointer-events:auto;position:absolute;left:50%;top:16px;transform:translateX(-50%);display:flex;gap:2px;height:40px;box-sizing:border-box;padding:4px;border-radius:999px;background:var(--panel)}
+.tn-pill{pointer-events:auto;position:absolute;left:50%;top:16px;transform:translateX(-50%);display:flex;gap:2px;height:40px;box-sizing:border-box;padding:4px;border-radius:999px;background:#f1f5f9}
 .tn-pill a{display:flex;align-items:center;padding:0 16px;border-radius:999px;font-size:14px;font-weight:500;color:var(--body) !important;text-decoration:none}
 .tn-pill a.on{background:#fff;color:var(--ink) !important}
 .tfade{position:fixed;top:0;left:0;right:0;height:104px;z-index:80;pointer-events:none;background:linear-gradient(to bottom,#ffffff 38%,rgba(255,255,255,0))}
@@ -128,7 +128,7 @@ html body #overview .hero-row>p:first-child *{color:var(--mute) !important}
 .hero-l{min-width:0}
 .hero-r{padding-top:46px}
 html body #overview .hero-row{display:block !important}
-html body #overview .hero-row>p:first-child{font-size:13.5px !important;letter-spacing:0 !important;text-transform:none !important;color:var(--mute) !important;font-weight:500 !important;margin:0 0 14px !important}
+
 html body #overview .hero-row>p:first-child span{color:var(--mute) !important}
 html body #overview h1{font-size:clamp(40px,6.4vw,60px) !important;font-weight:600 !important;line-height:1.04 !important;letter-spacing:-.035em !important;white-space:normal !important;color:var(--ink) !important;margin:0 0 20px !important;max-width:none !important;text-wrap:balance}
 html body #overview .hero-row>p:last-child{font-size:21px !important;line-height:1.45 !important;font-weight:500 !important;color:var(--body) !important;max-width:none !important;margin:0 !important}
@@ -154,7 +154,7 @@ html body #reflection::before{display:none !important}
 html body .pillnav{counter-reset:nv;position:fixed !important;left:14px !important;top:38% !important;bottom:auto !important;transform:translateY(-50%) !important;display:block !important;box-sizing:border-box;width:46px;padding:16px 18px !important;background:transparent !important;border:0 !important;border-radius:20px !important;box-shadow:none !important;overflow:hidden;transition:width .2s ease,background .2s,box-shadow .2s;z-index:95}
 html body .pillnav a{display:flex !important;align-items:center;gap:0;height:26px;padding:0 !important;background:none !important;border-radius:0 !important;counter-increment:nv;color:var(--body) !important;white-space:nowrap}
 html body .pillnav .dt{display:block !important;flex:none;width:8px !important;height:2px !important;border-radius:2px !important;background:#cbd5e1 !important;transition:width .2s,background .2s}
-html body .pillnav a.on .dt{width:18px !important;background:var(--ink) !important}
+html body .pillnav a.on .dt{width:18px !important;background:#475569 !important}
 html body .pillnav .lbl{position:static !important;transform:none !important;background:none !important;color:var(--ink) !important;padding:0 !important;opacity:0;width:0;overflow:hidden;font-size:14px !important;font-weight:500 !important;pointer-events:none}
 html body .pillnav .lbl::before{content:counter(nv,decimal-leading-zero);display:inline-block;width:34px;color:var(--mute);font-weight:500}
 html body .pillnav:hover,html body .pillnav:focus-within{width:325px;background:#fff !important;box-shadow:0 18px 50px -12px rgba(15,23,42,.18),0 2px 8px rgba(15,23,42,.06) !important}
@@ -180,7 +180,7 @@ html body #impact>p:last-child,html body #impact>p[style*="border-left"]{text-tr
 
 html body .pillnav{width:54px}
 html body .pillnav .dt{width:18px !important;background:linear-gradient(90deg,#cbd5e1 8px,transparent 8px) !important}
-html body .pillnav a.on .dt{width:18px !important;background:linear-gradient(90deg,#0f172a 18px,transparent 18px) !important}
+html body .pillnav a.on .dt{width:18px !important;background:linear-gradient(90deg,#475569 18px,transparent 18px) !important;transform:scale(1.35) !important}
 html body .pillnav:hover,html body .pillnav:focus-within{width:325px}
 
 /* nav: hover shows only the hovered item's label, no panel */
@@ -191,15 +191,14 @@ html body .pillnav:hover a .dt,html body .pillnav:focus-within a .dt{margin-righ
 html body .pillnav .lbl,html body .pillnav:hover .lbl,html body .pillnav:focus-within .lbl{position:absolute !important;left:30px !important;top:50% !important;transform:translateY(-50%) !important;width:auto !important;overflow:visible !important;opacity:0 !important;font-size:14px !important;font-weight:500 !important;color:var(--ink) !important;background:none !important;padding:0 !important;pointer-events:none;white-space:nowrap;transition:opacity .15s}
 html body .pillnav .lbl::before{display:none !important;content:none !important}
 html body .pillnav a:hover .lbl,html body .pillnav a:focus-visible .lbl{opacity:1 !important}
-html body .pillnav a:hover .dt{background:linear-gradient(90deg,#0f172a 18px,transparent 18px) !important}
+html body .pillnav a:hover .dt{background:linear-gradient(90deg,#475569 18px,transparent 18px) !important}
 
 html body{background-image:none !important}
 html body .site-main section[id]{padding-bottom:112px !important}
-html body .site-main section#reflection{padding-bottom:120px !important}
+
 html body .pillnav a::before,html body .pillnav .toc-stroke{display:none !important}
 
 html body #impact{margin-top:0 !important}
-html body .site-main :is([style*="color:#3E6FD9" i],[style*="color: #3E6FD9" i],[style*="color:#5F4FD3" i],[style*="color: #5F4FD3" i],[style*="color:#2F7E68" i],[style*="color: #2F7E68" i]):not(svg *):not(.p3-role){color:var(--ink) !important}
 html body #highlights div[style*="auto-fit"]{grid-template-columns:1fr 1fr !important;gap:12px !important;max-width:800px;margin:0 auto}
 html body #highlights div[style*="auto-fit"]>div{background:var(--panel) !important;border:0 !important;border-radius:28px !important;padding:28px !important;display:block !important}
 html body #highlights div[style*="auto-fit"]>div:last-child:nth-child(odd){grid-column:1/-1}
@@ -239,7 +238,7 @@ html body section[id]:not(#overview)::before{content:"" !important;position:abso
 html body section[id]{position:relative}
 /* uniform section rhythm */
 html body .site-main section[id]:not(#overview){padding-top:112px !important;padding-bottom:112px !important}
-html body .site-main section#reflection{padding-bottom:120px !important}
+
 html body .site-main section#incentive::before{width:800px !important}
 html body .site-main section#impact::before{width:min(800px,calc(100% - 48px)) !important}
 /* no trailing margin inside sections */
@@ -342,11 +341,11 @@ html body section.closer.morecs a.mc img,html body section.closer.morecs a.mc if
 html body .morecs a.mc iframe{border:0;pointer-events:none}
 html body .morecs a.mc img{object-fit:cover}
 html body section.closer.morecs footer.sf{display:block !important;width:min(1040px,100%);margin:112px auto 0 !important;padding:28px 0 40px !important;background:none !important;border-top:1px solid rgba(159,176,214,.22)}
-html body section.closer.morecs footer.sf .sf-in{max-width:none;padding:0 !important;color:#9fb0d6;font-size:13px;font-weight:400}
-html body section.closer.morecs footer.sf .sf-in span{color:#9fb0d6}
+html body section.closer.morecs footer.sf .sf-in{max-width:none;padding:0 !important;color:#7495CD;font-size:13px;font-weight:400}
+html body section.closer.morecs footer.sf .sf-in span{color:#7495CD}
 @media (max-width:900px){html body section.closer.morecs{margin-top:112px !important;padding-top:80px !important}html body section.closer.morecs footer.sf{margin-top:72px !important}}
 html body section.closer.morecs footer.sf:not(.sf-rail) .sf-in{max-width:none !important;padding:0 !important}
-html body section.closer.morecs footer.sf:not(.sf-rail) .sf-in span,html body section.closer.morecs footer.sf:not(.sf-rail) .sf-in a{color:#9fb0d6 !important}
+html body section.closer.morecs footer.sf:not(.sf-rail) .sf-in span,html body section.closer.morecs footer.sf:not(.sf-rail) .sf-in a{color:#7495CD !important}
 html body section.closer.morecs footer.sf:not(.sf-rail){padding:28px 0 40px !important;margin:112px auto 0 !important}
 @media (max-width:900px){html body section.closer.morecs footer.sf:not(.sf-rail){margin-top:72px !important}}
 html body section.closer.morecs{display:block !important;text-align:left !important}
@@ -417,13 +416,13 @@ html body .site-main #overview + section[id]:not(#_):not(#__){padding-top:136px 
 @media (max-width:600px){html body .site-main section#overview:not(#_):not(#__):not(#___){padding-bottom:24px !important}html body .site-main #overview + section[id]:not(#_):not(#__){padding-top:96px !important}}
 html body .pillnav .lbl{white-space:normal !important;width:max-content !important;max-width:clamp(100px,calc((100vw - 1040px)/2 - 64px),260px) !important;line-height:1.25 !important}
 /* side nav adapts to dark backgrounds */
-html body .pillnav a.ndk .dt{background:linear-gradient(90deg,rgba(255,255,255,.4) 8px,transparent 8px) !important}
+html body .pillnav a.ndk .dt{background:linear-gradient(90deg,rgba(255,255,255,.6) 8px,transparent 8px) !important}
 html body .pillnav a.on.ndk .dt{background:linear-gradient(90deg,#fff 18px,transparent 18px) !important}
 html body .pillnav a.ndk:hover .dt{background:linear-gradient(90deg,#fff 18px,transparent 18px) !important}
 html body .pillnav a.ndk .lbl{background:none !important;color:#fff !important}
 html body .pillnav .dt{transition:background .25s}
 </style>
-</helmet>
+<style>html body .tn-pill a{transition:background-color .2s ease,color .2s ease}html body .tn-pill a:not(.on):hover{background:rgba(15,23,42,.07);color:var(--ink) !important}html body .tn-pill a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}</style></helmet>
 
 <div style="background:#ffffff; color:#0f172a; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; min-height:100vh" data-screen-label="Case Study — The Two-Minute Deal">
 
@@ -702,7 +701,11 @@ html body .pillnav .dt{transition:background .25s}
 
   <section id="reflection" style="max-width:820px; margin:0 auto; padding:200px 32px 200px" data-screen-label="Reflection">
     <p data-reveal="" class="eyebrow" style="margin:0 0 16px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:300; font-size:12px; letter-spacing:0.02em; color:#5F4FD3">(Reflection)</p>
-    <p data-reveal="" style="margin:0; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:400; font-size:16px; line-height:1.75; max-width:70ch; color:#0f172a">With three months, some answers had to be imperfect, and I tried to be open about which. We set the tiers by likes, knowing likes can be gamed and say nothing about sales. But both sides understood them and we could launch with them, which a more rigorous measure wouldn’t have allowed. The growth suggests it was a reasonable call. Verified redemptions and repeat-rate tracking were how we planned to make up for it. At that stage, what mattered to me was knowing where the product fell short and why we shipped it anyway.</p>
+    <h2 data-reveal="" style="margin:0 0 28px; font-family:'Martina Plantijn','Plantijn','Plantin','Baskervville','Baskerville','Libre Baskerville',Georgia,serif; font-weight:600; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-0.01em">Imperfect answers, stated openly</h2>
+    <p data-reveal="" style="margin:0 0 20px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:400; font-size:16px; line-height:1.75; max-width:70ch; color:#0f172a">With three months, some answers had to be imperfect, and I tried to be open about which. We set the tiers by likes, knowing likes can be gamed and say nothing about sales.</p>
+    <p data-reveal="" style="margin:0 0 20px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:400; font-size:16px; line-height:1.75; max-width:70ch; color:#0f172a">But both sides understood them and we could launch with them, which a more rigorous measure wouldn’t have allowed. The growth suggests it was a reasonable call.</p>
+    <p data-reveal="" style="margin:0 0 20px; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:400; font-size:16px; line-height:1.75; max-width:70ch; color:#0f172a">Verified redemptions and repeat-rate tracking were how we planned to make up for it. At that stage, what mattered to me was knowing where the product fell short and why we shipped it anyway.</p>
+    <p data-reveal="" style="margin:44px 0 0; padding-left:20px; border-left:3px solid #0f172a; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-weight:500; font-size:22px; line-height:1.35; color:#0f172a">Ship the imperfect answer, and say so.</p>
   </section>
 
   <section class="closer morecs" data-screen-label="Next project"><p class="mc-lab">(Next projects)</p><div class="mc-grid"><a class="mc" href="the-end-of-the-paper-trail.html"><iframe src="./cover-paper-trail.html?v=3" title="The End of the Paper Trail cover" loading="lazy" tabindex="-1" aria-hidden="true"></iframe><span>The End of the Paper Trail</span></a><a class="mc" href="one-home-for-every-piece-of-information.html"><iframe src="./cover-one-info.html?v=3" title="One Home for Every Piece of Information cover" loading="lazy" tabindex="-1" aria-hidden="true"></iframe><span>One Home for Every Piece of Information</span></a><a class="mc" href="one-case-one-owner.html"><iframe src="./cover-one-case.html?v=3" title="One Case, One Owner cover" loading="lazy" tabindex="-1" aria-hidden="true"></iframe><span>One Case, One Owner</span></a></div><footer class="sf" style=""><style>.sf-in{max-width:1280px;margin:0 auto;padding:0 32px 22px;font-size:12px;font-weight:300;color:#64748b}

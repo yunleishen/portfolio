@@ -333,7 +333,7 @@ html body .hm a{color:var(--ink) !important}
 .tnav{position:fixed;top:0;left:0;right:0;z-index:90;height:72px;pointer-events:none}
 .tn-in{position:relative;max-width:848px;margin:0 auto;height:72px;padding:0 24px;box-sizing:border-box;display:flex;align-items:center}
 html body .hm .tn-name{pointer-events:auto;display:inline-flex;align-items:center;gap:10px;font-size:16px;font-weight:600;letter-spacing:-.01em;color:var(--ink) !important;text-decoration:none !important}
-.tn-pill{pointer-events:auto;position:absolute;left:50%;top:16px;transform:translateX(-50%);display:flex;gap:2px;height:40px;box-sizing:border-box;padding:4px;border-radius:999px;background:var(--panel)}
+.tn-pill{pointer-events:auto;position:absolute;left:50%;top:16px;transform:translateX(-50%);display:flex;gap:2px;height:40px;box-sizing:border-box;padding:4px;border-radius:999px;background:#f1f5f9}
 html body .hm .tn-pill a{display:flex;align-items:center;padding:0 16px;border-radius:999px;font-size:14px;font-weight:500;color:var(--body) !important;text-decoration:none !important}
 html body .hm .tn-pill a.on{background:#fff;color:var(--ink) !important}
 .tfade{position:fixed;top:0;left:0;right:0;height:104px;z-index:80;pointer-events:none;background:linear-gradient(to bottom,#ffffff 38%,rgba(255,255,255,0))}
@@ -559,7 +559,7 @@ html body .v3 .lf.k0 img{animation:v3l0 9.6s linear infinite}html body .v3 .lf.k
 @media (prefers-reduced-motion:reduce){html body .v3 .lf img,html body .v3 .lf .gh{animation:none !important}html body .v3 .lf.k0 img{opacity:1;transform:translate(var(--x),var(--y)) scale(var(--s));box-shadow:0 4.2cqw 5cqw -1cqw rgba(15,23,42,.36),0 .6cqw 1.4cqw rgba(15,23,42,.2)}}
 html body .ptile[data-c="0"] .pcover,html body .ptile[data-c="1"] .pcover,html body .ptile[data-c="2"] .pcover,html body .ptile[data-c="3"] .pcover{inset:0 !important}
 </style>
-</helmet>
+<style>html body .tn-pill a{transition:background-color .2s ease,color .2s ease}html body .tn-pill a:not(.on):hover{background:rgba(15,23,42,.07);color:var(--ink) !important}html body .tn-pill a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}</style></helmet>
 
 <div class="hm" data-screen-label="Home">
   <header class="tnav"><div class="tn-in"><a class="tn-name" href="index.html" aria-label="Yunlei Shen — home"><img src="logo-s.svg" alt="" style="height:26px;width:auto;display:block"><span>Yunlei Shen</span></a><nav class="tn-pill" aria-label="Site"><a class="on" href="index.html">Work</a><a href="about.html">About</a></nav></div></header><div class="tfade" aria-hidden="true"></div>
