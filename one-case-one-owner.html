@@ -572,7 +572,7 @@ html body .pb-t{font-size:13.5px;color:#8590ad;font-weight:500}
 html body .pb-stage{font-size:13.5px;color:#8590ad;font-weight:500}
 html body .pb-stage b{color:#2f55d4;font-weight:600}
 html body .pb-leg{display:flex;align-items:center;gap:8px;margin:6px 0 22px;font-size:13.5px;color:#8590ad;font-weight:500;line-height:1.4}
-html body .pb-lg{flex:none;width:9px;height:9px;border-radius:50%;background:#0f172a}
+html body .pb-lg{flex:none;width:9px;height:9px;border-radius:50%;background:#3E6FD9}
 html body .pb-grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));row-gap:28px}
 html body .pb-s{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 3px}
 html body .pb-s::before{content:"";position:absolute;top:13px;left:0;right:0;height:2px;background:#e6ebf6}
@@ -1185,7 +1185,7 @@ class Component extends DCLogic {
         }
         root.querySelectorAll('[data-om-teal]').forEach((el) => {
           el.dataset.omLit = '1';
-          el.style.setProperty('color', dark ? '#f4f7ff' : '#0f172a', 'important');
+          el.style.setProperty('color', dark ? '#57C7B8' : '#3E6FD9', 'important');
         });
         const strong = dark ? '#f1f5f9' : '#1A1B25';
         const muted = dark ? 'rgba(242,237,228,0.78)' : 'rgb(138,143,163)';
@@ -1222,7 +1222,7 @@ class Component extends DCLogic {
       + '*::-webkit-scrollbar{width:0!important;height:0!important;display:none!important}'
       + 'html,body{background:' + pageBg() + '!important}'
       + '#dc-root,#dc-root>.sc-host,#dc-root>.sc-host>div{background:transparent!important}'
-      + '[data-om-teal]{color:' + (isDark() ? '#f4f7ff' : '#0f172a') + '!important;transition:none!important}'
+      + '[data-om-teal]{color:' + (isDark() ? '#57C7B8' : '#3E6FD9') + '!important;transition:none!important}'
       ;
     const apply = () => {
       try {
