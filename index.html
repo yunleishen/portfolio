@@ -450,6 +450,13 @@ html body .prow:not(.soon) .pcover .cvw{transition:transform .9s cubic-bezier(.4
 @media (hover:hover) and (pointer:fine){html body .soon-tile .sbadge{display:none !important}html body .prow.soon:hover .soon-tile .pcover{opacity:1}}
 html body .soon-tip{position:fixed;left:0;top:0;z-index:2147483001;pointer-events:none;opacity:0;transition:opacity .18s ease;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.94);box-shadow:0 0 0 1px var(--hair),0 6px 18px rgba(15,23,42,.08);font:600 14px/1 var(--sans,Inter,system-ui,sans-serif);letter-spacing:-.01em;color:var(--ink);white-space:nowrap;will-change:transform}
 html body .soon-tip.on{opacity:1}
+html body .hm-hero .sl-sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+html body .hm-hero .slot{white-space:normal}
+html body .hm-hero .sl-w{white-space:nowrap}
+html body .hm-hero .sl-c{position:relative;display:inline-block;height:1.4em;line-height:1.4em;margin:-.15em 0;vertical-align:top;clip-path:inset(0 -.25em)}
+html body .hm-hero .sl-z{visibility:hidden}
+html body .hm-hero .sl-r{position:absolute;left:0;top:0;width:100%;text-align:center;will-change:transform}
+html body .hm-hero .sl-g{display:block;height:1.4em}
 @keyframes tn1{0%,9.643%{background-color:#007FAD;border-color:#007FAD;color:#fff}11.429%,92.143%{background-color:#3FB35F;border-color:#3FB35F;color:#fff}97.143%,100%{background-color:#007FAD;border-color:#007FAD;color:#fff}}
 @keyframes tk1{0%,10%{opacity:0}11.429%,92.143%{opacity:1}97.143%,100%{opacity:0}}
 @keyframes tu1{0%,10%{opacity:1}11.429%,92.143%{opacity:0}97.143%,100%{opacity:1}}
@@ -559,7 +566,7 @@ html body .ptile[data-c="0"] .pcover,html body .ptile[data-c="1"] .pcover,html b
 
   <section class="hm-hero" id="top" data-screen-label="Hero">
     <div class="hm-intro2">
-    <h1 class="hero-copy" style="font-weight: 600; margin:0">Hi, I&rsquo;m Yunlei, a Seattle-based product designer.<span class="hero-sub"><i><span style="white-space: nowrap"><u>9 years</u></span></i> across CRM, B2C, B2B and fintech, turning <span style="white-space:nowrap">messy</span> workflows into products people don&rsquo;t have to think about.</span></h1>
+    <h1 class="hero-copy" style="font-weight: 600; margin:0">Hi there! I&rsquo;m <span class="slot">Yunlei Shen</span>.<span class="hero-sub"><i><span style="white-space: nowrap"><u>9 years</u></span></i> across CRM, B2C, B2B and fintech, turning <span style="white-space:nowrap">messy</span> workflows into products people don&rsquo;t have to think about.</span></h1>
     </div>
   <div class="hm-work" id="work" data-screen-label="Work">
         <p class="wk-eyebrow">(Selected Work)</p><div class="rows" id="rows">
@@ -573,7 +580,7 @@ html body .ptile[data-c="0"] .pcover,html body .ptile[data-c="1"] .pcover,html b
   </div>
   <footer class="sf hm-foot" style="flex:none"><style>.sf-in{max-width:1280px;margin:0 auto;padding:0 32px 22px;font-size:12px;font-weight:300;color:#6B6560}
 .sf-r{display:flex;justify-content:space-between;align-items:center;gap:10px 24px;flex-wrap:wrap}.sf-r2{align-items:baseline}
-@media (max-width:680px){.sf-in{padding:0 20px 20px}}</style><div class="sf-in"><div class="sf-r sf-r2"><span>Designed and vibe coded by Yunlei</span><span>Seattle, WA &middot; <span data-sf-time="1">&mdash;</span> &middot; &copy; 2026</span></div></div></footer>
+@media (max-width:680px){.sf-in{padding:0 20px 20px}}</style><div class="sf-in"><div class="sf-r sf-r2"><span>&copy; 2026 Yunlei Shen &middot; Designed and vibe coded by me</span><span>Seattle, WA &middot; <span data-sf-time="1">&mdash;</span></span></div></div></footer>
   </section>
 
   <div id="pstash" hidden>
@@ -636,6 +643,8 @@ class Component extends DCLogic {
         if (!(e.target.closest && e.target.closest('.prow.soon'))) soons.forEach(function (x) { x.classList.remove('is-on'); });
       });
     })();
+    /* hero name: each letter rolls up like an odometer through the few letters before it, then settles */
+    (function(){var host=document.querySelector('.hm-hero .slot');if(!host||host.getAttribute('data-sl'))return;host.setAttribute('data-sl','1');if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;var txt=host.textContent,reels=[],n=0,STEPS=5;host.textContent='';var sr=document.createElement('span');sr.className='sl-sr';sr.textContent=txt;host.appendChild(sr);txt.split(' ').forEach(function(w,wi){if(wi)host.appendChild(document.createTextNode(' '));var ws=document.createElement('span');ws.className='sl-w';ws.setAttribute('aria-hidden','true');for(var k=0;k<w.length;k++){var ch=w.charAt(k),c=document.createElement('span');c.className='sl-c';var z=document.createElement('span');z.className='sl-z';z.textContent=ch;var r=document.createElement('span');r.className='sl-r';var code=ch.charCodeAt(0),lo=code>=97?97:65,isL=/[A-Za-z]/.test(ch);for(var j=STEPS;j>=0;j--){var g=document.createElement('span');g.className='sl-g';g.textContent=isL?String.fromCharCode(lo+((code-lo-j)%26+26)%26):ch;r.appendChild(g)}c.appendChild(z);c.appendChild(r);ws.appendChild(c);reels.push([r,n]);n++}host.appendChild(ws)});void host.offsetWidth;requestAnimationFrame(function(){reels.forEach(function(x){var r=x[0];r.style.transition='transform 1.15s cubic-bezier(.16,1,.3,1) '+(0.15+x[1]*0.055).toFixed(3)+'s';r.style.transform='translateY(-'+(STEPS*1.4).toFixed(2)+'em)'})})})();
     /* coming-soon: a small "Coming soon" tag follows the pointer (fine pointers only) */
     (function () {
       if (!window.matchMedia || matchMedia('(hover: none)').matches) return;
