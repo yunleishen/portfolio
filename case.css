@@ -283,9 +283,11 @@ section.closer.morecs p.mc-lab { margin: 0 auto 32px; width: min(1000px,100%); m
   .rf-row { grid-template-columns: 1fr; padding: 16px 0 }
   .rf-row .cm-disp { font-size: 20px }
 }
+/* Safari misreads 100cqw inside zoom and draws figures too large. Going through a registered length fixes it. */
+@property --fit-w { syntax: "<length>"; inherits: false; initial-value: 800px }
 .cm-fig:not(:has(.sm-svg)) { container-type: inline-size }
-.cm-fig:not(:has(.sm-svg))>.cm-body { width: 800px; max-width: none; box-sizing: border-box; zoom: tan(atan2(100cqw,800px)) }
-.fx-wide .cm-fig:not(:has(.sm-svg))>.cm-body { width: 1000px; zoom: min(1,tan(atan2(100cqw,1000px))) }
+.cm-fig:not(:has(.sm-svg))>.cm-body { width: 800px; max-width: none; box-sizing: border-box; --fit-w: 100cqw; zoom: tan(atan2(var(--fit-w),800px)) }
+.fx-wide .cm-fig:not(:has(.sm-svg))>.cm-body { width: 1000px; --fit-w: 100cqw; zoom: min(1,tan(atan2(var(--fit-w),1000px))) }
 html body .site-main section[id] p.sub-bar { margin: 0 8px 32px !important; font-family: 'Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif !important; font-size: 24px !important }
 .site-main section[id] p.sub-bar { padding: 2px 0 2px 20px; letter-spacing: -0.005em; max-width: 30em; text-wrap: balance; border-left: 3px solid #0f172a }
 html body .site-main section[id]:not(#_) p.sub-bar.sub-bar { line-height: 1.35 !important; font-weight: 600 !important; color: #0f172a !important }
