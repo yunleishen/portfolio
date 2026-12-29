@@ -206,8 +206,8 @@ html body .fx-lapv { margin: 48px auto 0 }
 html body .cm-stats>div:last-child { border-top: 0 !important }
 .cm-stats>div:first-child { padding: 28px }
 .hl-fig:has(.fx-hl) { container-type: inline-size }
-.hl-fig>.fx-hl { width: 800px; max-width: none; box-sizing: border-box; zoom: tan(atan2(100cqw,800px)) }
-.cm-fig>.cs-matte { width: 800px; max-width: none; box-sizing: border-box; zoom: tan(atan2(100cqw,800px)) }
+.hl-fig>.fx-hl { width: 800px; max-width: none; box-sizing: border-box; --fit-w: 100cqw; zoom: tan(atan2(var(--fit-w),800px)) }
+.cm-fig>.cs-matte { width: 800px; max-width: none; box-sizing: border-box; --fit-w: 100cqw; zoom: tan(atan2(var(--fit-w),800px)) }
 .site-main #overview + section[id]::before { display: none; content: none }
 .site-main section#overview { padding-bottom: 64px }
 
