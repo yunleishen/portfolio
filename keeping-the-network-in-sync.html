@@ -548,9 +548,9 @@ class Component extends DCLogic {
     check();
   }
   _initToc() {
-    const ids = ['overview', 'highlights', 'personas', 'strategy', 'process', 'exploration', 'finaldesign', 'reflection'];
     const links = Array.from(document.querySelectorAll('[data-toc]'));
     if (!links.length) return;
+    const ids = links.map((l) => l.dataset.toc);
     const paint = () => {
       let current = ids[0];
       for (const id of ids) {
