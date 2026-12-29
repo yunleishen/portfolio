@@ -81,7 +81,7 @@ html body .cm-figgap { margin-bottom: 36px }
 /* left dash nav */
 .pillnav { counter-reset: nv; position: fixed; left: 14px; top: 38%; bottom: auto; transform: translateY(-50%); display: block; box-sizing: border-box; padding: 16px 18px; background: transparent; border: 0; border-radius: 20px; box-shadow: none; transition: width .2s ease,background .2s,box-shadow .2s; z-index: 95; width: 54px; overflow: visible }
 .pillnav a { display: flex; align-items: center; gap: 0; height: 26px; padding: 0; background: none; border-radius: 0; counter-increment: nv; color: var(--body) !important; white-space: nowrap; position: relative }
-.pillnav .dt { display: block; flex: none; height: 2px; border-radius: 2px; width: 18px; background: linear-gradient(90deg,#cbd5e1 8px,transparent 8px); transition: background .25s }
+.pillnav .dt { display: block; flex: none; height: 2px; border-radius: 2px; width: var(--dl,18px); background: #cbd5e1; transition: background .25s }
 .pillnav .lbl::before { width: 34px; color: var(--mute); font-weight: 500; display: none; content: none }
 .pillnav:hover a.on .lbl { font-weight: 600 }
 
@@ -103,14 +103,14 @@ footer.sf:not(.sf-rail) .sf-in span, footer.sf:not(.sf-rail) .sf-in a { font-siz
   .tn-name span { display: none }
 }
 #impact>p:last-child, #impact>p[style*="border-left"] { text-transform: none; letter-spacing: 0 }
-.pillnav a.on .dt { width: 18px; background: linear-gradient(90deg,#475569 18px,transparent 18px); transform: scale(1.35) }
+.pillnav a.on .dt { background: #475569 }
 
 /* nav: hover shows only the hovered item's label, no panel */
 .pillnav:hover, .pillnav:focus-within { width: 54px; background: transparent; box-shadow: none }
 .pillnav:hover a .dt, .pillnav:focus-within a .dt { margin-right: 0 }
-.pillnav .lbl, .pillnav:hover .lbl, .pillnav:focus-within .lbl { position: absolute; left: 30px; top: 50%; transform: translateY(-50%); width: auto; overflow: visible; opacity: 0; font-size: 14px; font-weight: 500; color: var(--ink); background: none; padding: 0; pointer-events: none; transition: opacity .15s }
+.pillnav .lbl, .pillnav:hover .lbl, .pillnav:focus-within .lbl { position: absolute; left: calc(var(--dl,18px) + 12px); top: 50%; transform: translateY(-50%); width: auto; overflow: visible; opacity: 0; font-size: 14px; font-weight: 500; color: var(--ink); background: none; padding: 0; pointer-events: none; transition: opacity .15s }
 .pillnav a:hover .lbl, .pillnav a:focus-visible .lbl { opacity: 1 }
-.pillnav a:hover .dt { background: linear-gradient(90deg,#475569 18px,transparent 18px) }
+.pillnav a:hover .dt { background: #475569 }
 .pillnav a::before, .pillnav .toc-stroke { display: none }
 .hl-lap, .fig.wide.mbk, section[id]>figure.hl-lap, .breakout, [data-reveal]>div[style*="aspect-ratio:1240"] { max-width: 800px }
 html body .hl-lap, html body .fig.wide.mbk, html body section[id]>figure.hl-lap, html body .breakout, html body [data-reveal]>div[style*="aspect-ratio:1240"] { margin-left: auto; margin-right: auto }
@@ -147,7 +147,7 @@ section[id]:not(#overview)>:last-child, section[id]:not(#overview)>:last-child>:
 .morecs a.mc:hover { transform: translateY(-4px) }
 .morecs a.mc span { display: block; margin: 16px 0 0; font-weight: 600; letter-spacing: -.01em; line-height: 1.3; white-space: normal }
 .morecs a.mc img, .morecs a.mc iframe { display: block; width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover }
-section.closer.morecs>.mc-grid { width: 100%; padding: 0; margin: 0 auto; box-sizing: border-box; max-width: 1040px; gap: 32px }
+section.closer.morecs>.mc-grid { width: 100%; padding: 0; margin: 0 auto; box-sizing: border-box; max-width: 800px; gap: 32px }
 
 /* stat numbers: clearly below section headings (40px) */
 .sc .sn, .bento .sn, .hl-stats .n, .cm-stats .n, .cm-stats p[style*="clamp(64px"] { font-size: 32px !important; line-height: 1.1 !important }
@@ -202,9 +202,9 @@ figcaption, .fx-cap, .cm-fine { font-size: 13.5px; line-height: 1.5; font-weight
 .fx-dark { --fxb: #161b33 }
 .fx-band .cm-figgap { margin-top: 0; margin-bottom: 0 }
 .fx-band .cm-fig { max-width: none; overflow: visible }
-.fx-band .breakout.fx-wide { max-width: none; width: 1040px; margin-left: -120px; box-sizing: border-box; overflow: visible }
+.fx-band .breakout.fx-wide { max-width: none; width: min(1040px, calc(100vw - 192px)); margin-left: calc((100% - min(1040px, calc(100vw - 192px))) / 2); box-sizing: border-box; overflow: visible }
 
-@media (max-width:1100px) {
+@media (max-width:999px) {
   .fx-band .breakout.fx-wide { width: calc(100vw - 48px); margin-left: calc((100% - (100vw - 48px)) / 2) }
 }
 .rp-av { flex: none; display: flex; align-items: center; justify-content: center; border-radius: 50% }
@@ -217,7 +217,7 @@ section.closer.morecs a.mc span { color: #f4f7ff; font-size: 19px; margin-top: 1
 section.closer.morecs a.mc img, section.closer.morecs a.mc iframe { background: #f1f5f9; border-radius: 14px }
 .morecs a.mc iframe { border: 0; pointer-events: none }
 .morecs a.mc img { object-fit: cover }
-section.closer.morecs footer.sf { display: block; width: min(1040px,100%); background: none; border-top: 1px solid rgba(159,176,214,.22) }
+section.closer.morecs footer.sf { display: block; width: min(800px,100%); background: none; border-top: 1px solid rgba(159,176,214,.22) }
 section.closer.morecs footer.sf .sf-in { color: #7495CD; font-size: 13px; font-weight: 400 }
 section.closer.morecs footer.sf:not(.sf-rail) .sf-in { max-width: none; padding: 0 }
 section.closer.morecs footer.sf:not(.sf-rail) .sf-in span, section.closer.morecs footer.sf:not(.sf-rail) .sf-in a { color: #7495CD }
@@ -226,7 +226,7 @@ section.closer.morecs footer.sf:not(.sf-rail) { padding: 28px 0 40px; margin: 11
 @media (max-width:900px) {
   section.closer.morecs footer.sf:not(.sf-rail) { margin-top: 72px }
 }
-section.closer.morecs p.mc-lab { margin: 0 auto 32px; width: min(1040px,100%); max-width: none; text-transform: none; letter-spacing: .02em }
+section.closer.morecs p.mc-lab { margin: 0 auto 32px; width: min(800px,100%); max-width: none; text-transform: none; letter-spacing: .02em }
 
 @media (max-width:900px) {
   html body section[id]:not(#overview) { padding-top: 96px !important }
@@ -299,9 +299,9 @@ html body #overview aside.hero-r p.meta-note { font-family: inherit !important }
 .pillnav .lbl { white-space: normal; width: max-content; line-height: 1.25 }
 
 /* side nav adapts to dark backgrounds */
-.pillnav a.ndk .dt { background: linear-gradient(90deg,rgba(255,255,255,.6) 8px,transparent 8px) }
-.pillnav a.on.ndk .dt { background: linear-gradient(90deg,#fff 18px,transparent 18px) }
-.pillnav a.ndk:hover .dt { background: linear-gradient(90deg,#fff 18px,transparent 18px) }
+.pillnav a.ndk .dt { background: rgba(255,255,255,.6) }
+.pillnav a.on.ndk .dt { background: #fff }
+.pillnav a.ndk:hover .dt { background: #fff }
 .pillnav a.ndk .lbl { background: none; color: #fff }
 .tn-pill a:not(.on):hover { background: rgba(15,23,42,.07); color: var(--ink) }
 .tn-pill a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px }
@@ -309,3 +309,15 @@ html body #overview aside.hero-r p.meta-note { font-family: inherit !important }
 .sf-r { display: flex; justify-content: space-between; gap: 10px 24px; flex-wrap: wrap }
 .sf-r2 { align-items: baseline }
 .site-main .lab-gap { margin: 0 0 10px }
+
+/* back to top (button is added by case.js) */
+.to-top { position: fixed; right: 24px; bottom: 24px; z-index: 96; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; padding: 0; border: 1px solid #e2e8f0; border-radius: 50%; background: #fff; color: #0f172a; box-shadow: 0 6px 18px rgba(15,23,42,.08); cursor: pointer; opacity: 0; transform: translateY(8px); pointer-events: none; transition: opacity .25s, transform .25s, background .2s, border-color .2s }
+.to-top.on { opacity: 1; transform: none; pointer-events: auto }
+.to-top:hover { background: #f1f5f9; border-color: #cbd5e1 }
+.to-top:focus-visible { outline: 2px solid #0f172a; outline-offset: 2px }
+@media (max-width:700px) {
+  .to-top { right: 16px; bottom: 16px; width: 40px; height: 40px }
+}
+@media print {
+  .to-top { display: none }
+}

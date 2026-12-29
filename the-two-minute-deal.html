@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="./case.css">
+<script src="./case.js" defer></script>
 <meta property="og:title" content="The Two-Minute Deal · Yunlei Shen">
 <meta property="og:description" content="Case study: a mobile marketplace where small creators and local businesses agree on a deal in about two minutes.">
 <meta property="og:type" content="website">
@@ -129,7 +130,7 @@ section[id] .opt-grid p { font-size: 15px !important; line-height: 1.5 !importan
 /* v14 bands */
 .fx-band { margin: 56px 0; padding: 64px 0 }
 .fx-band .breakout { margin-left: auto; margin-right: auto }
-.fx-wide .breakout { width: min(1040px,calc(100vw - 48px)); max-width: none; position: static; transform: none; margin: 0 0 0 calc(50% - min(1040px,calc(100vw - 48px))/2) }
+.fx-wide .breakout { width: min(1040px,calc(100vw - 192px)); max-width: none; position: static; transform: none; margin: 0 0 0 calc(50% - min(1040px,calc(100vw - 192px))/2) }
 
 @media (min-width:900px) {
   .jm p { line-height: 1.55; font-size: 16.5px !important }
@@ -197,7 +198,11 @@ html body .sm-card { overflow: hidden !important }
 @media (max-width:700px) {
   .cm-hint { display: block; font-size: 13px }
 }
-.fx-wide .cm-hint { width: min(1040px,calc(100vw - 48px)); box-sizing: border-box }
+.fx-wide .cm-hint { width: min(1040px,calc(100vw - 192px)); box-sizing: border-box }
+@media (max-width:999px) {
+  .fx-wide .breakout { width: calc(100vw - 48px); margin-left: calc(50% - (100vw - 48px)/2) }
+  .fx-wide .cm-hint { width: calc(100vw - 48px) }
+}
 .site-main section#overview { padding-bottom: 40px }
 html body .site-main #overview + section[id] { padding-top: 136px !important }
 
