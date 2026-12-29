@@ -79,7 +79,7 @@
 }
 
 @media (max-width:1024px) {
-  .site-main section#context, .site-main section#problem, .site-main section#research, .site-main section#structure, .site-main section#layout, .site-main section#testing, .site-main section#impact, .site-main section#reflection { padding-left: 32px; padding-right: 32px }
+  .site-main section#context, .site-main section#problem, .site-main section#research, .site-main section#structure, .site-main section#layout, .site-main section#testing, .site-main section#impact, .site-main section#reflection { padding-left: var(--gx); padding-right: var(--gx) }
 }
 
 @media (max-width:600px) {
@@ -94,9 +94,9 @@ html body, .site-main *:not(svg):not(svg *) { font-family: var(--sans) }
 .site-main { margin-left: 0 }
 
 /* columns */
-.site-main section[id] { padding: 112px 24px 0; container-type: normal }
-.site-main section[id]>* { max-width: 800px; margin-left: auto !important; margin-right: auto !important; box-sizing: border-box }
-.site-main section[id]>.breakout, .site-main section[id]>.cm-figgap, .site-main section[id]>figure, .site-main section[id]>.hl-lap, .site-main section[id]>.hl-stats, .site-main section[id]>div:has(>figure), .site-main section[id]>div:has(>iframe) { max-width: 800px }
+.site-main section[id] { padding: 112px var(--gx) 0; container-type: normal }
+.site-main section[id]>* { max-width: 1000px; margin-left: auto !important; margin-right: auto !important; box-sizing: border-box }
+.site-main section[id]>.breakout, .site-main section[id]>.cm-figgap, .site-main section[id]>figure, .site-main section[id]>.hl-lap, .site-main section[id]>.hl-stats, .site-main section[id]>div:has(>figure), .site-main section[id]>div:has(>iframe) { max-width: 1000px }
 .cm-p, section[id]>p:not(.cm-lab):not(.cm-wp):not(.cm-fine) { font-size: 17px; line-height: 1.6 !important; margin-bottom: 24px; color: var(--body) !important }
 html body .cm-p, html body section[id]>p:not(.cm-lab):not(.cm-wp):not(.cm-fine) { font-weight: 500 !important }
 #overview .hero-l>.sum { margin: 28px 0 0; font-weight: 500; color: var(--body); max-width: none }
@@ -104,7 +104,7 @@ html body .cm-p, html body section[id]>p:not(.cm-lab):not(.cm-wp):not(.cm-fine) 
 
 /* impact band */
 #impact { margin: 112px 0 0; margin-top: 0; background: transparent }
-#impact>* { max-width: 800px }
+#impact>* { max-width: 1000px }
 html body { background-image: none; --panel: #f1f5f9 }
 .site-main :is(.cm-lab,.cm-wp,#overview .hero-row>p) :is([style*="color"]) { color: var(--mute) !important }
 .cm-stats { gap: 12px !important; border: 0 !important; margin: 36px auto !important }
@@ -114,8 +114,8 @@ html body { background-image: none; --panel: #f1f5f9 }
 html body .cm-stats>div p+p { font-weight: 500 !important }
 .hl-fig { margin: 44px auto 0 }
 .hl-fig>div { border: 0; border-radius: 12px }
-.site-main section[id]>div:has(.breakout), .site-main section[id]>div:has(iframe) { max-width: 800px }
-.site-main section[id]>figure.hl-fig, .site-main section[id]>figure.cm-fig { max-width: 800px }
+.site-main section[id]>div:has(.breakout), .site-main section[id]>div:has(iframe) { max-width: 1000px }
+.site-main section[id]>figure.hl-fig, .site-main section[id]>figure.cm-fig { max-width: 1000px }
 
 @media (max-width:700px) {
   .site-main section[id] { padding-left: 20px; padding-right: 20px }
@@ -167,7 +167,7 @@ html body .cm-stats>div p+p { font-weight: 500 !important }
 .fx-lay-t { margin: 0 0 18px; font-weight: 600; line-height: 1.2; color: #0f172a; font-size: 17px }
 .fx-lay-i img { display: block; width: 100%; height: auto; border: 1px solid #cbd5e1; border-radius: 14px }
 .fx-lay-q { margin: 0; padding-left: 20px; border-left: 4px solid #0f172a; font-style: italic; font-weight: 600; color: #0f172a }
-#layout .breakout.fx-wide { max-width: 800px; width: 100%; box-sizing: border-box }
+#layout .breakout.fx-wide { max-width: 1000px; width: 100%; box-sizing: border-box }
 #layout .cm-fig { max-width: none; overflow: visible }
 
 /* highlights sitemap */
@@ -179,7 +179,7 @@ figure.hl-fig>.fx-hl { padding: 36px 28px 34px; box-shadow: none; background: #f
 /* v8: laptop video, next-studies width */
 .hl-lap .lap-screen video { display: block; width: 100%; height: auto; border-radius: 3px; background: #fff }
 html body .fx-lapv { margin: 48px auto 0 }
-.hl-lap .lap-base { margin: 0 -4% }
+.hl-lap .lap-base { margin: 0 }
 .cm-ftq, .fx-band .cm-ftq, .fx-lay-q { font-size: 22px; line-height: 1.3 !important }
 
 /* v12: card-sort figure, minimal */
@@ -206,8 +206,8 @@ html body .fx-lapv { margin: 48px auto 0 }
 html body .cm-stats>div:last-child { border-top: 0 !important }
 .cm-stats>div:first-child { padding: 28px }
 .hl-fig:has(.fx-hl) { container-type: inline-size }
-.hl-fig>.fx-hl { width: 800px; max-width: none; box-sizing: border-box; zoom: min(1,tan(atan2(100cqw,800px))) }
-.cm-fig>.cs-matte { width: 800px; max-width: none; box-sizing: border-box; zoom: min(1,tan(atan2(100cqw,800px))) }
+.hl-fig>.fx-hl { width: 800px; max-width: none; box-sizing: border-box; zoom: tan(atan2(100cqw,800px)) }
+.cm-fig>.cs-matte { width: 800px; max-width: none; box-sizing: border-box; zoom: tan(atan2(100cqw,800px)) }
 .site-main #overview + section[id]::before { display: none; content: none }
 .site-main section#overview { padding-bottom: 64px }
 
@@ -218,7 +218,7 @@ html body .cm-stats>div:last-child { border-top: 0 !important }
 @media (max-width:600px) {
   .site-main section#overview { padding-bottom: 40px }
 }
-.pillnav .lbl { max-width: clamp(100px,calc((100vw - 1040px)/2 - 64px),260px) }
+.pillnav .lbl { max-width: clamp(100px,calc((100vw - 1000px)/2 - 64px),260px) }
 .rp-av { background: #e2e8f0; color: #64748b }
 .rp-g { padding: 8px 14px 8px 8px; font-size: 14.5px; font-weight: 500; color: #475569; line-height: 1.25 }
 .rp-g .rp-av { width: 34px; height: 34px }
