@@ -16,10 +16,12 @@ html { scroll-behavior: smooth }
 body { margin: 0; -webkit-font-smoothing: antialiased }
 
 /* ===== v3 about ===== */
+:root { --gx: 24px }
+@media (min-width:1000px) { :root { --gx: clamp(80px, calc(50vw - 380px), 200px) } }
 :root { --ground: #ffffff; --panel: #f1f5f9; --ink: #0f172a; --body: #475569; --mute: #64748b; --hair: #e2e8f0; --sans: 'Inter','Geist',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif }
 .tnav { position: fixed; top: 0; left: 0; right: 0; z-index: 90; height: 72px; pointer-events: none }
-.tn-in { position: relative; max-width: 1048px; margin: 0 auto; height: 72px; padding: 0 24px; box-sizing: border-box; display: flex; align-items: center }
-.tn-pill { pointer-events: auto; position: absolute; top: 16px; display: flex; gap: 2px; height: 40px; box-sizing: border-box; padding: 4px; border-radius: 999px; background: #f1f5f9; left: auto; right: 24px; transform: none }
+.tn-in { position: relative; max-width: calc(1000px + 2 * var(--gx)); margin: 0 auto; height: 72px; padding: 0 var(--gx); box-sizing: border-box; display: flex; align-items: center }
+.tn-pill { pointer-events: auto; position: absolute; top: 16px; display: flex; gap: 2px; height: 40px; box-sizing: border-box; padding: 4px; border-radius: 999px; background: #f1f5f9; left: auto; right: var(--gx); transform: none }
 .tfade { position: fixed; top: 0; left: 0; right: 0; z-index: 80; pointer-events: none; height: 76px; background: #fff }
 
 @media (max-width:700px) {

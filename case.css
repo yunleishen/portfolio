@@ -14,7 +14,7 @@ a[href="index.html"]::after, a[href="about.html"]::after, a[href^="mailto:"]::af
 html { scroll-behavior: smooth }
 /* side gutter: stays clear of the left section nav (shown from 1000px up) */
 :root { --gx: 24px }
-@media (min-width:1000px) { :root { --gx: 80px } }
+@media (min-width:1000px) { :root { --gx: clamp(80px, calc(50vw - 380px), 200px) } }
 body { margin: 0; -webkit-font-smoothing: antialiased }
 ::selection { background: #0f172a }
 .breakout { box-sizing: border-box }
@@ -72,6 +72,7 @@ html body .cm-figgap { margin-bottom: 36px }
 #overview .hero-l .sum { font-family: var(--sans) !important }
 .hl-meta { background: none; border-radius: 0; max-width: none; overflow: visible }
 .hl-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; border: 0; margin: 44px auto 0 }
+.hl-stats:has(>div:only-child) { grid-template-columns: minmax(0,1fr) }
 .hl-stats>div, .hl-stats>div+div { background: var(--panel); border: 0; border-radius: 28px; padding: 28px }
 .hl-stats>div:nth-child(3):last-child, .hl-stats>div:nth-child(odd):last-child { grid-column: 1/-1 }
 .hl-stats .n { font-weight: 600; letter-spacing: -.03em; color: var(--ink) !important; margin: 0 0 10px }
@@ -145,7 +146,7 @@ section[id]:not(#overview)>:last-child, section[id]:not(#overview)>:last-child>:
 
 /* more case studies */
 .closer.morecs { max-width: none; width: 100%; box-sizing: border-box }
-.morecs .mc-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); border-top: 0 }
+.morecs .mc-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); border-top: 0 }
 .morecs a.mc { display: block; text-decoration: none; color: var(--ink,#0f172a); transition: transform .35s cubic-bezier(.2,.8,.2,1); container-type: inline-size }
 .morecs a.mc:hover { transform: translateY(-4px) }
 .morecs a.mc span { display: block; margin: 16px 0 0; font-weight: 600; letter-spacing: -.01em; line-height: 1.3; white-space: normal }
@@ -324,3 +325,76 @@ html body #overview aside.hero-r p.meta-note { font-family: inherit !important }
 @media print {
   .to-top { display: none }
 }
+
+/* ===== snapshot pages (Network Portal, Provider Portal) ===== */
+.site-main .snap-h2 { margin: 0 0 28px; font-family: 'Martina Plantijn','Plantijn','Plantin','Baskervville',Georgia,serif; font-weight: 600; font-size: clamp(30px,4vw,40px); line-height: 1.12; letter-spacing: -.025em; color: var(--ink) }
+.snap-fig { margin: 0 auto; max-width: 1000px }
+.snap-fig img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--hair) }
+.snap-fig figcaption { margin: 14px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--mute) }
+.snap-two { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; max-width: 1000px; margin: 0 auto }
+.snap-cards { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; max-width: 1000px; margin: 0 auto }
+.snap-card { background: var(--panel); border-radius: 28px; padding: 28px }
+.snap-card .n { margin: 0 0 14px; font-size: 13.5px; font-weight: 500; color: var(--mute) }
+.snap-card h3 { margin: 0 0 10px; font-size: 19px; line-height: 1.3; font-weight: 600; letter-spacing: -.01em; color: var(--ink) }
+.snap-card p:last-child { margin: 0; font-size: 15px; line-height: 1.55; font-weight: 500; color: var(--body) }
+.snap-ba { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; max-width: 1000px; margin: 0 auto }
+.snap-ba .snap-card ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px }
+.snap-ba .snap-card li { font-size: 15px; line-height: 1.5; font-weight: 500; color: var(--body) }
+.snap-note { margin: 20px auto 0; max-width: 1000px; font-size: 13.5px; line-height: 1.5; color: var(--mute) }
+@media (max-width:900px) {
+  .snap-two, .snap-cards, .snap-ba { grid-template-columns: 1fr }
+}
+
+/* snapshot pages: flow diagrams */
+.snap-flow { display: flex; align-items: stretch; max-width: 1000px; margin: 0 auto 32px }
+.snap-flow .fl-node { flex: 1 1 0; min-width: 0; box-sizing: border-box; background: var(--panel); border-radius: 20px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px; justify-content: center }
+.snap-flow .fl-node b { font-size: 16.5px; line-height: 1.3; font-weight: 600; letter-spacing: -.005em; color: var(--ink) }
+.snap-flow .fl-node small { font-size: 13.5px; line-height: 1.45; font-weight: 500; color: var(--body) }
+.snap-flow .fl-hot { background: #EAF0FD; box-shadow: inset 0 0 0 1px #c9d8fa }
+.snap-flow .fl-link { flex: none; width: 76px; position: relative; display: flex; align-items: center; justify-content: center }
+.snap-flow .fl-link::before { content: ""; position: absolute; left: 8px; right: 8px; top: 50%; border-top: 2px solid #cbd5e1 }
+.snap-flow .fl-link::after { content: ""; position: absolute; right: 8px; top: 50%; width: 8px; height: 8px; border-top: 2px solid #94a3b8; border-right: 2px solid #94a3b8; transform: translate(0,-50%) rotate(45deg) }
+.snap-flow .fl-link span { position: relative; z-index: 1; background: #fff; padding: 0 6px; font-size: 12px; font-weight: 500; color: var(--mute); transform: translateY(-18px) }
+.fl-tag { display: inline-block; align-self: flex-start; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #fff; box-shadow: 0 0 0 1px var(--hair); color: var(--body) }
+.fl-tag.auto { background: #EAF0FD; box-shadow: 0 0 0 1px #c9d8fa; color: #2F5BD2 }
+.snap-cap { margin: -12px auto 28px; max-width: 1000px; font-size: 13.5px; line-height: 1.5; color: var(--mute) }
+.snap-chain .snap-card { position: relative }
+.snap-chain .snap-card:not(:last-child)::after { content: ""; position: absolute; top: 50%; right: -23px; width: 30px; height: 30px; border-radius: 50%; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 5l7 7-7 7'/%3E%3C/svg%3E") center/14px no-repeat; box-shadow: 0 0 0 1px var(--hair); transform: translateY(-50%); z-index: 1 }
+.snap-vs { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; max-width: 1000px; margin: 0 auto 32px }
+.snap-vs .snap-card { display: flex; flex-direction: column; gap: 16px }
+.snap-vs .snap-card .n { margin: 0 }
+.vs-form { display: grid; gap: 10px; padding: 20px; background: #fff; border-radius: 16px; box-shadow: 0 0 0 1px var(--hair) }
+.vs-form i { display: block; height: 10px; border-radius: 5px; background: #cbd5e1 }
+.vs-form i:nth-child(3n+1) { width: 38% ; background: #94a3b8 }
+.vs-form i:nth-child(3n+2) { width: 100% }
+.vs-form i:nth-child(3n) { width: 72% }
+.vs-steps { margin: 0; padding: 20px; list-style: none; display: grid; gap: 10px; background: #fff; border-radius: 16px; box-shadow: 0 0 0 1px var(--hair) }
+.vs-steps li { display: flex; align-items: center; gap: 12px; font-size: 14.5px; font-weight: 500; color: var(--mute) }
+.vs-steps li b { flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 600; background: var(--panel); color: var(--mute) }
+.vs-steps li.on { color: var(--ink); font-weight: 600 }
+.vs-steps li.on b { background: #3E72EF; color: #fff }
+.snap-vs .vs-note { margin: 0; font-size: 14px; line-height: 1.5; font-weight: 500; color: var(--body) }
+@media (max-width:900px) {
+  .snap-flow { flex-direction: column }
+  .snap-flow .fl-link { width: auto; height: 44px }
+  .snap-flow .fl-link::before { left: 50%; right: auto; top: 6px; bottom: 6px; border-top: 0; border-left: 2px solid #cbd5e1 }
+  .snap-flow .fl-link::after { right: auto; left: 50%; top: auto; bottom: 6px; transform: translate(-50%,0) rotate(135deg) }
+  .snap-flow .fl-link span { transform: none; margin-left: 96px }
+  .snap-chain .snap-card:not(:last-child)::after { display: none }
+  .snap-vs { grid-template-columns: 1fr }
+}
+
+/* snapshot pages: trade-off and outcome without filled panels */
+.snap-trade { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 40px; max-width: 1000px; margin: 40px auto 0 }
+.snap-trade>div { border-top: 1px solid var(--hair); padding-top: 18px }
+.snap-trade>.st-pick { border-top: 2px solid var(--ink) }
+.snap-trade .n { margin: 0 0 12px; font-size: 13.5px; font-weight: 500; color: var(--mute) }
+.snap-trade h3 { margin: 0 0 8px; font-size: 22px; line-height: 1.25; font-weight: 600; letter-spacing: -.015em; color: var(--ink) }
+.snap-trade p:last-child { margin: 0; font-size: 15px; line-height: 1.55; font-weight: 500; color: var(--body) }
+.snap-ba { gap: 40px }
+.snap-ba .snap-card { background: none; border-radius: 0; padding: 18px 0 0; border-top: 1px solid var(--hair) }
+.snap-ba .snap-card:last-child { border-top: 2px solid var(--ink) }
+@media (max-width:900px) { .snap-trade, .snap-ba { grid-template-columns: 1fr; gap: 28px } }
+.snap-big { max-width: 1000px; margin: 0 auto 32px }
+.snap-big .v { margin: 0; font-size: clamp(40px,6vw,64px); line-height: 1.05; font-weight: 600; letter-spacing: -.03em; color: var(--ink) }
+.snap-big .c { margin: 12px 0 0; font-size: 15px; font-weight: 500; color: var(--body) }
