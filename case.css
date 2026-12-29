@@ -12,7 +12,7 @@
 a[href="index.html"], a[href="about.html"], a[href^="mailto:"], a[href*="linkedin.com"], a[href$=".pdf"] { position: relative }
 a[href="index.html"]::after, a[href="about.html"]::after, a[href^="mailto:"]::after, a[href*="linkedin.com"]::after, a[href$=".pdf"]::after { content: ""; position: absolute; inset: -7px -5px }
 html { scroll-behavior: smooth }
-/* side gutter: stays clear of the left section nav (shown from 1000px up) */
+/* side gutter: stays clear of the left section nav (shown from 1160px up) */
 :root { --gx: 24px }
 @media (min-width:1000px) { :root { --gx: clamp(80px, calc(50vw - 380px), 200px) } }
 body { margin: 0; -webkit-font-smoothing: antialiased }
@@ -83,13 +83,13 @@ html body .cm-figgap { margin-bottom: 36px }
 #impact { max-width: none; width: 100%; padding: 128px max(var(--gx),calc((100% - 1000px)/2)) 140px }
 
 /* left dash nav */
-.pillnav { counter-reset: nv; position: fixed; left: 14px; top: 38%; bottom: auto; transform: translateY(-50%); display: block; box-sizing: border-box; padding: 16px 18px; background: transparent; border: 0; border-radius: 20px; box-shadow: none; transition: width .2s ease,background .2s,box-shadow .2s; z-index: 95; width: 54px; overflow: visible }
+.pillnav { counter-reset: nv; position: fixed; left: max(14px, calc(50% - 686px)); top: 38%; bottom: auto; transform: translateY(-50%); display: block; box-sizing: border-box; padding: 16px 18px; background: transparent; border: 0; border-radius: 20px; box-shadow: none; transition: width .2s ease,background .2s,box-shadow .2s; z-index: 95; width: 54px; overflow: visible }
 .pillnav a { display: flex; align-items: center; gap: 0; height: 26px; padding: 0; background: none; border-radius: 0; counter-increment: nv; color: var(--body) !important; white-space: nowrap; position: relative }
 .pillnav .dt { display: block; flex: none; height: 2px; border-radius: 2px; width: var(--dl,18px); background: #cbd5e1; transition: background .25s }
 .pillnav .lbl::before { width: 34px; color: var(--mute); font-weight: 500; display: none; content: none }
 .pillnav:hover a.on .lbl { font-weight: 600 }
 
-@media (max-width:999px) {
+@media (max-width:1159px) {
   .pillnav { display: none }
 }
 
@@ -317,7 +317,7 @@ html body #overview aside.hero-r p.meta-note { font-family: inherit !important }
 .site-main .lab-gap { margin: 0 0 10px }
 
 /* back to top (button is added by case.js) */
-.to-top { position: fixed; right: 24px; bottom: 24px; z-index: 96; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; padding: 0; border: 1px solid #e2e8f0; border-radius: 50%; background: #fff; color: #0f172a; box-shadow: 0 6px 18px rgba(15,23,42,.08); cursor: pointer; opacity: 0; transform: translateY(8px); pointer-events: none; transition: opacity .25s, transform .25s, background .2s, border-color .2s }
+.to-top { position: fixed; right: max(24px, calc(50% - 676px)); bottom: 24px; z-index: 96; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; padding: 0; border: 1px solid #e2e8f0; border-radius: 50%; background: #fff; color: #0f172a; box-shadow: 0 6px 18px rgba(15,23,42,.08); cursor: pointer; opacity: 0; transform: translateY(8px); pointer-events: none; transition: opacity .25s, transform .25s, background .2s, border-color .2s }
 .to-top.on { opacity: 1; transform: none; pointer-events: auto }
 .to-top:hover { background: #f1f5f9; border-color: #cbd5e1 }
 .to-top:focus-visible { outline: 2px solid #0f172a; outline-offset: 2px }
