@@ -92,12 +92,12 @@ html body, .site-main *:not(svg):not(svg *) { font-family: var(--sans) }
 .site-main { margin-left: 0 }
 
 /* columns */
-.site-main section[id] { padding: 112px 24px 0; container-type: normal }
-.site-main section[id]>* { max-width: 800px; margin-left: auto !important; margin-right: auto !important; box-sizing: border-box }
+.site-main section[id] { padding: 112px var(--gx) 0; container-type: normal }
+.site-main section[id]>* { max-width: 1000px; margin-left: auto !important; margin-right: auto !important; box-sizing: border-box }
 .cm-p, section[id]>p:not(.cm-lab):not(.cm-wp):not(.cm-fine) { font-size: 17px !important; line-height: 1.6 !important; font-weight: 500 !important; color: var(--body) !important }
 #overview .hero-l>.sum { margin: 28px 0 0 !important; font-weight: 500; color: var(--body) !important; max-width: none !important }
 html body { background-image: none }
-#highlights div[style*="auto-fit"] { grid-template-columns: 1fr 1fr !important; gap: 12px !important; max-width: 800px; margin: 0 auto }
+#highlights div[style*="auto-fit"] { grid-template-columns: 1fr 1fr !important; gap: 12px !important; max-width: 1000px; margin: 0 auto }
 #highlights div[style*="auto-fit"]>div { background: var(--panel); border: 0 !important; border-radius: 28px; padding: 28px !important; display: block !important; gap: 0 !important }
 #highlights div[style*="auto-fit"]>div:last-child:nth-child(odd) { grid-column: 1/-1 }
 #highlights div[style*="auto-fit"] [data-fit-metric] { color: var(--ink) !important; font-weight: 600 !important; margin: 10px 0 !important }
@@ -107,17 +107,17 @@ html body { background-image: none }
 #personas .breakout>div { background: var(--panel) !important; border: 0 !important }
 #highlights [data-hero-video] { width: 38% }
 .site-main section[id]:not(#overview) h2[style] { font-size: clamp(30px,4vw,40px) !important; line-height: 1.12 !important; letter-spacing: -.025em !important; color: var(--ink) }
-.site-main section[id]>div:has(.breakout), .site-main section[id]>div:has(iframe) { max-width: 800px }
-.site-main section[id]>div:has(.breakout)>:not(.breakout), .site-main section[id]>div:has(iframe)>:not(.breakout):not(div) { max-width: 800px; margin-left: auto !important; margin-right: auto !important }
+.site-main section[id]>div:has(.breakout), .site-main section[id]>div:has(iframe) { max-width: 1000px }
+.site-main section[id]>div:has(.breakout)>:not(.breakout), .site-main section[id]>div:has(iframe)>:not(.breakout):not(div) { max-width: 1000px; margin-left: auto !important; margin-right: auto !important }
 .site-main section[id] div[data-reveal]>p[style*="16.5px"], .site-main section[id]>p[style*="16.5px"] { font-size: 17px !important; line-height: 1.6 !important; color: var(--body) !important; font-weight: 500 }
-#personas .breakout { max-width: 800px }
+#personas .breakout { max-width: 1000px }
 
 @media (max-width:700px) {
   .site-main section[id] { padding-left: 20px; padding-right: 20px }
 }
 section#incentive { max-width: none; padding-left: 0; padding-right: 0; width: 100% }
-section[id] p[style*="ch"] { max-width: 800px !important }
-.site-main section#incentive::before { width: 800px }
+section[id] p[style*="ch"] { max-width: 1000px !important }
+.site-main section#incentive::before { width: 1000px }
 section[id] .eyebrow-s { font-family: var(--sans) !important; font-size: 13.5px !important; font-weight: 500 !important; letter-spacing: 0 !important; color: #64748b !important }
 section[id] .opt-grid p { font-size: 15px !important; line-height: 1.5 !important; font-weight: 500; color: #475569 !important }
 
@@ -130,7 +130,7 @@ section[id] .opt-grid p { font-size: 15px !important; line-height: 1.5 !importan
 /* v14 bands */
 .fx-band { margin: 56px 0; padding: 64px 0 }
 .fx-band .breakout { margin-left: auto; margin-right: auto }
-.fx-wide .breakout { width: min(1040px,calc(100vw - 192px)); max-width: none; position: static; transform: none; margin: 0 0 0 calc(50% - min(1040px,calc(100vw - 192px))/2) }
+.fx-wide .breakout { width: min(1000px,calc(100vw - 2 * var(--gx))); max-width: none; position: static; transform: none; margin: 0 0 0 calc(50% - min(1000px,calc(100vw - 2 * var(--gx)))/2) }
 
 @media (min-width:900px) {
   .jm p { line-height: 1.55; font-size: 16.5px !important }
@@ -148,7 +148,7 @@ html body .sm-card { overflow: hidden !important }
 }
 .fx-pale .sm-card { background: transparent; padding: 0; border-radius: 0 }
 #highlights [data-fit-metric] { font-size: 32px !important; line-height: 1.1 !important; letter-spacing: -.01em; overflow-wrap: normal !important; white-space: nowrap }
-.smx { --ln: #8a80cf; --ink: #1c1740; --sub: #5f5b86; max-width: 1040px; margin: 0 auto; color: var(--ink) }
+.smx { --ln: #8a80cf; --ink: #1c1740; --sub: #5f5b86; max-width: 1000px; margin: 0 auto; color: var(--ink) }
 .smx .n { box-sizing: border-box; display: block; border-radius: 14px; padding: 16px 20px; background: #fff; border: 1px solid #cfc8ec; min-height: 68px }
 .smx .n b { display: block; font-weight: 600; font-size: 16.5px; line-height: 1.3; letter-spacing: -.005em }
 .smx .n span { display: block; margin-top: 4px; font-size: 13px; line-height: 1.4; font-weight: 400; color: var(--sub); letter-spacing: 0 }
@@ -198,7 +198,7 @@ html body .sm-card { overflow: hidden !important }
 @media (max-width:700px) {
   .cm-hint { display: block; font-size: 13px }
 }
-.fx-wide .cm-hint { width: min(1040px,calc(100vw - 192px)); box-sizing: border-box }
+.fx-wide .cm-hint { width: min(1000px,calc(100vw - 2 * var(--gx))); box-sizing: border-box }
 @media (max-width:999px) {
   .fx-wide .breakout { width: calc(100vw - 48px); margin-left: calc(50% - (100vw - 48px)/2) }
   .fx-wide .cm-hint { width: calc(100vw - 48px) }
@@ -214,7 +214,7 @@ html body .site-main #overview + section[id] { padding-top: 136px !important }
   .site-main section#overview { padding-bottom: 24px }
   html body .site-main #overview + section[id] { padding-top: 96px !important }
 }
-.pillnav .lbl { max-width: clamp(100px,calc((100vw - 1040px)/2 - 64px),260px) }
+.pillnav .lbl { max-width: clamp(100px,calc((100vw - 1000px)/2 - 64px),260px) }
 .site-main section.ov-box { container-type: inline-size }
 </style>
 

@@ -63,7 +63,7 @@
 .cm-ft { line-height: 1.25 }
 
 @media (max-width:1024px) {
-  .site-main section#context, .site-main section#problem, .site-main section#discovery, .site-main section#options, .site-main section#model, .site-main section#handoffs, .site-main section#impact, .site-main section#reflection { padding-left: 32px; padding-right: 32px }
+  .site-main section#context, .site-main section#problem, .site-main section#discovery, .site-main section#options, .site-main section#model, .site-main section#handoffs, .site-main section#impact, .site-main section#reflection { padding-left: var(--gx); padding-right: var(--gx) }
 }
 
 @media (max-width:600px) {
@@ -165,9 +165,9 @@ html body, .site-main *:not(svg):not(svg *) { font-family: var(--sans) }
 .site-main { margin-left: 0 }
 
 /* columns */
-.site-main section[id] { padding: 112px 24px 0; container-type: normal }
-.site-main section[id]>* { max-width: 800px; box-sizing: border-box; margin-left: auto !important; margin-right: auto !important }
-.site-main section[id]>.breakout, .site-main section[id]>.cm-figgap, .site-main section[id]>figure, .site-main section[id]>.hl-lap, .site-main section[id]>.hl-stats, .site-main section[id]>div:has(>figure), .site-main section[id]>div:has(>iframe) { max-width: 800px }
+.site-main section[id] { padding: 112px var(--gx) 0; container-type: normal }
+.site-main section[id]>* { max-width: 1000px; box-sizing: border-box; margin-left: auto !important; margin-right: auto !important }
+.site-main section[id]>.breakout, .site-main section[id]>.cm-figgap, .site-main section[id]>figure, .site-main section[id]>.hl-lap, .site-main section[id]>.hl-stats, .site-main section[id]>div:has(>figure), .site-main section[id]>div:has(>iframe) { max-width: 1000px }
 .cm-p, section[id]>p:not(.cm-lab):not(.cm-wp):not(.cm-fine) { font-size: 17px; line-height: 1.6 !important; margin-bottom: 24px }
 html body .cm-p, html body section[id]>p:not(.cm-lab):not(.cm-wp):not(.cm-fine) { font-weight: 500 !important; color: var(--body) !important }
 #overview .hero-l>.sum { margin: 28px 0 0; font-weight: 500; color: var(--body); max-width: none }
@@ -177,11 +177,11 @@ html body .cm-p, html body section[id]>p:not(.cm-lab):not(.cm-wp):not(.cm-fine) 
 
 /* impact band */
 #impact { margin: 112px 0 0; margin-top: 0; background: transparent }
-#impact>* { max-width: 800px }
+#impact>* { max-width: 1000px }
 html body { background-image: none }
 .p3-minw { min-width: 0; padding: 8px 0 }
 .site-main :is(.cm-lab,.cm-wp,#overview .hero-row>p) :is([style*="color"]) { color: var(--mute) !important }
-.site-main section[id]>div:has(.breakout), .site-main section[id]>div:has(iframe) { max-width: 800px }
+.site-main section[id]>div:has(.breakout), .site-main section[id]>div:has(iframe) { max-width: 1000px }
 
 @media (max-width:700px) {
   .site-main section[id] { padding-left: 20px; padding-right: 20px }
@@ -199,7 +199,7 @@ html body { background-image: none }
 
 /* v11: bands for project 03 (pale / deep theme blue), relay, progress bar, chips, records */
 .fx-band { margin: 72px auto; padding: 72px 0 }
-.fx-band .breakout:not(.fx-wide) { max-width: 800px; width: 100%; margin-left: auto; margin-right: auto; overflow: visible }
+.fx-band .breakout:not(.fx-wide) { max-width: 1000px; width: 100%; margin-left: auto; margin-right: auto; overflow: visible }
 .fx-band .cm-fig .p3-wrap { padding-top: 0; padding-bottom: 0 }
 .fx-mock .breakout + .breakout { margin-top: 56px }
 
@@ -367,7 +367,7 @@ html body .ws-s img { border-radius: 0 !important }
 @media (max-width:600px) {
   .site-main section#overview { padding-bottom: 40px }
 }
-.pillnav .lbl { max-width: clamp(100px,calc((100vw - 1040px)/2 - 64px),260px) }
+.pillnav .lbl { max-width: clamp(100px,calc((100vw - 1000px)/2 - 64px),260px) }
 .p3-in { display: flex; flex-direction: column }
 .p3-in .rp-grid { flex: 1; grid-auto-rows: 1fr }
 .p3-minw svg { overflow: visible }
